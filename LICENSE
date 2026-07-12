@@ -1,0 +1,38 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright (c) 2026 fnirs-flow-evidence contributors
+
+Except where otherwise noted, the original evidence tables, schemas,
+documentation, summaries, and validation materials in this repository are
+licensed under the Creative Commons Attribution 4.0 International Public
+License.
+
+Canonical license URL:
+https://creativecommons.org/licenses/by/4.0/
+
+Legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt the licensed material for any purpose, including
+commercial purposes, provided that you give appropriate credit, link to the
+license, and indicate whether changes were made.
+
+Recommended attribution:
+
+  fnirs-flow-evidence contributors (2026). fnirs-flow-evidence, version 2.1.0.
+  https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.
+
+License scope and third-party material
+--------------------------------------
+
+This license applies only to rights held by the fnirs-flow-evidence
+contributors. It does not relicense source articles, downloaded or OCR-derived
+full text, third-party software, trademarks, or third-party database content.
+Article titles, bibliographic identifiers, source metadata, and short evidence
+excerpts or summaries may remain subject to source terms, applicable database
+rights, copyright, and statutory exceptions or limitations.
+
+The related fnirs-flow software repository is licensed separately. Consult that
+repository for its software license and third-party notices.

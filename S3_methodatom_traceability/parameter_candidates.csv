@@ -1,0 +1,563 @@
+candidate_id,operation,parameter_name,value,unit,value_range,scenario,domain,target_flow_slot,evidence_refs,support_count,denominator_count,promote_to_default,default_scope,confidence,notes
+PC_sampling_rate_10,acquisition,sampling_rate_hz,10,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,61,1,conditional,,medium,Found in 61 studies | Promoted conditional: 61/1 studies reported this value
+PC_conn_NA,analysis,connectivity_metric,N.A.,,,resting_state,analysis,resting_connectivity_slot,analysis_methods:connectivity_metric,380,1,no,,medium,Found in 380 studies
+PC_sampling_rate_NA,acquisition,sampling_rate_hz,N.A.,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,362,1,no,,medium,Found in 362 studies
+PC_sampling_rate_78,acquisition,sampling_rate_hz,7.8,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_sd_dist_30_(long);_8_(short),acquisition,source_detector_distance_mm,30 (long); 8 (short),mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_filter_low_NA,preprocessing,filter_low_hz,N.A.,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,259,1,no,,medium,Found in 259 studies
+PC_filter_high_NA,preprocessing,filter_high_hz,N.A.,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,260,1,no,,medium,Found in 260 studies
+PC_sd_dist_30_(long),acquisition,source_detector_distance_mm,30 (long),mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_filter_low_20,preprocessing,filter_low_hz,2.0,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,2,1,no,,low,Found in 2 studies
+PC_filter_high_150,preprocessing,filter_high_hz,15.0,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,2,1,no,,low,Found in 2 studies
+PC_sd_dist_multi-distance_(NIRS,acquisition,source_detector_distance_mm,multi-distance (NIRS),mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_filter_low_03,preprocessing,filter_low_hz,0.3,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,2,1,no,,low,Found in 2 studies
+PC_filter_high_200,preprocessing,filter_high_hz,20.0,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_sd_dist_30,acquisition,source_detector_distance_mm,30,mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,174,1,conditional,,medium,Found in 174 studies | Promoted conditional: 174/1 studies reported this value
+PC_filter_low_various,preprocessing,filter_low_hz,various,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,1,1,no,,low,Found in 1 studies
+PC_filter_high_various,preprocessing,filter_high_hz,various,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_20_(fNIRS);_1000_(EE,acquisition,sampling_rate_hz,20 (fNIRS); 1000 (EEG),Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_filter_low_0005,preprocessing,filter_low_hz,0.005,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,4,1,conditional,,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_filter_high_03,preprocessing,filter_high_hz,0.3,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,3,1,conditional,,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_sampling_rate_3096,acquisition,sampling_rate_hz,3.096,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_filter_low_001,preprocessing,filter_low_hz,0.01,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,35,1,conditional,,medium,Found in 35 studies | Promoted conditional: 35/1 studies reported this value
+PC_filter_high_01,preprocessing,filter_high_hz,0.1,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,10,1,conditional,,medium,Found in 10 studies | Promoted conditional: 10/1 studies reported this value
+PC_sampling_rate_04_(DCS_correlation_,acquisition,sampling_rate_hz,0.4 (DCS correlation integration 2.5s),Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_sd_dist_30_(long),_10_(short",acquisition,source_detector_distance_mm,"30 (long), 10 (short)",mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_various,acquisition,sampling_rate_hz,various,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_sd_dist_15-35_mm,acquisition,source_detector_distance_mm,15-35 mm,mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_filter_high_02,preprocessing,filter_high_hz,0.2,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,10,1,conditional,,medium,Found in 10 studies | Promoted conditional: 10/1 studies reported this value
+PC_sampling_rate_78125,acquisition,sampling_rate_hz,7.8125,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,6,1,conditional,,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+PC_sd_dist_30_(long);_15_(short,acquisition,source_detector_distance_mm,30 (long); 15 (short),mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_filter_low_10,preprocessing,filter_low_hz,1.0,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,2,1,no,,low,Found in 2 studies
+PC_filter_high_800,preprocessing,filter_high_hz,80.0,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_181,acquisition,sampling_rate_hz,1.81,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,4,1,conditional,,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_sampling_rate_8138_(synthetic);_no,acquisition,sampling_rate_hz,8.138 (synthetic); not reported (real data),Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_filter_low_0009,preprocessing,filter_low_hz,0.009,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,3,1,conditional,,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_filter_high_008,preprocessing,filter_high_hz,0.08,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,4,1,conditional,,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_filter_high_450,preprocessing,filter_high_hz,45.0,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_2,acquisition,sampling_rate_hz,2,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,13,1,conditional,,medium,Found in 13 studies | Promoted conditional: 13/1 studies reported this value
+PC_sampling_rate_108,acquisition,sampling_rate_hz,10.8,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+"PC_sd_dist_16_(1st_NN),_36_(2nd",acquisition,source_detector_distance_mm,"16 (1st NN), 36 (2nd NN)",mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_filter_high_04,preprocessing,filter_high_hz,0.4,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,2,1,no,,low,Found in 2 studies
+PC_filter_high_125,preprocessing,filter_high_hz,1.25,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,2,1,no,,low,Found in 2 studies
+PC_filter_high_012,preprocessing,filter_high_hz,0.12,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_device-dependent,acquisition,sampling_rate_hz,device-dependent,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_sd_dist_device-dependent,acquisition,source_detector_distance_mm,device-dependent,mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_50,acquisition,sampling_rate_hz,50,Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,11,1,conditional,,medium,Found in 11 studies | Promoted conditional: 11/1 studies reported this value
+PC_sd_dist_35_(long);_10_(short,acquisition,source_detector_distance_mm,35 (long); 10 (short),mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_filter_high_07,preprocessing,filter_high_hz,0.7,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,2,1,no,,low,Found in 2 studies
+PC_filter_high_05,preprocessing,filter_high_hz,0.5,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,11,1,conditional,,medium,Found in 11 studies | Promoted conditional: 11/1 studies reported this value
+PC_filter_low_80,preprocessing,filter_low_hz,8.0,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,1,1,no,,low,Found in 1 studies
+PC_filter_high_120,preprocessing,filter_high_hz,12.0,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_filter_low_0015,preprocessing,filter_low_hz,0.015,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_10_(250Hz_downsample,acquisition,sampling_rate_hz,10 (250Hz downsampled to 10Hz),Hz,,,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_sd_dist_25_(shallow),_35_(de",acquisition,source_detector_distance_mm,"25 (shallow), 35 (deep)",mm,,,acquisition,acquisition_qc_slot,acquisition:source_detector_distance_mm,1,1,no,,low,Found in 1 studies
+PC_filter_low_05,preprocessing,filter_low_hz,0.5,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_low_hz,6,1,conditional,,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+PC_filter_high_25,preprocessing,filter_high_hz,2.5,Hz,,,preprocessing,filter_slot,preprocessing_methods:filter_high_hz,2,1,no,,low,Found in 2 studies
+PC_device_INVOS,acquisition,device,INVOS,,,general,acquisition,data_import_slot,acquisition:device,139,1,conditional,general,medium,Found in 139 studies | Promoted conditional: 139/1 studies reported this value
+PC_wavelengths_nm_950,acquisition,wavelengths_nm,950,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,20,1,conditional,general,medium,Found in 20 studies | Promoted conditional: 20/1 studies reported this value
+PC_sampling_rate_not_reported,acquisition,sampling_rate_hz,not_reported,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,895,1,no,,medium,Found in 895 studies
+PC_channels_n_not_reported,acquisition,channels_n,not_reported,,,general,acquisition,data_import_slot,acquisition:channels_n,743,1,no,,medium,Found in 743 studies
+PC_sd_distance_mm_not_reported,acquisition,sd_distance_mm,not_reported,mm,,general,acquisition,data_import_slot,acquisition:sd_distance_mm,1103,1,no,,medium,Found in 1103 studies
+PC_device_Nonin,acquisition,device,Nonin,,,general,acquisition,data_import_slot,acquisition:device,347,1,conditional,general,medium,Found in 347 studies | Promoted conditional: 347/1 studies reported this value
+PC_wavelengths_nm_not_reported,acquisition,wavelengths_nm,not_reported,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,391,1,no,,medium,Found in 391 studies
+PC_device_NIRO,acquisition,device,NIRO,,,general,acquisition,data_import_slot,acquisition:device,103,1,conditional,general,medium,Found in 103 studies | Promoted conditional: 103/1 studies reported this value
+PC_device_not_reported,acquisition,device,not_reported,,,general,acquisition,data_import_slot,acquisition:device,171,1,no,,medium,Found in 171 studies
+PC_wavelengths_nm_900,acquisition,wavelengths_nm,900,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,23,1,conditional,general,medium,Found in 23 studies | Promoted conditional: 23/1 studies reported this value
+PC_hrf_model_fir,analysis,hrf_model,fir,,,general,analysis,data_import_slot,acquisition:hrf_model,144,1,conditional,general,medium,Found in 144 studies | Promoted conditional: 144/1 studies reported this value
+PC_sd_distance_mm_10,acquisition,sd_distance_mm,10,mm,,general,acquisition,data_import_slot,acquisition:sd_distance_mm,4,1,conditional,general,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_wavelengths_nm_830,acquisition,wavelengths_nm,830,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,94,1,conditional,general,medium,Found in 94 studies | Promoted conditional: 94/1 studies reported this value
+PC_device_Oxymon,acquisition,device,Oxymon,,,general,acquisition,data_import_slot,acquisition:device,22,1,conditional,general,medium,Found in 22 studies | Promoted conditional: 22/1 studies reported this value
+PC_channels_n_16,acquisition,channels_n,16,,,general,acquisition,data_import_slot,acquisition:channels_n,36,1,conditional,general,medium,Found in 36 studies | Promoted conditional: 36/1 studies reported this value
+PC_wavelengths_nm_200,acquisition,wavelengths_nm,200,nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_hrf_model_canonical,analysis,hrf_model,canonical,,,ml_only,analysis,data_import_slot,acquisition:hrf_model,166,1,conditional,ml_only,medium,Found in 166 studies | Promoted conditional: 166/1 studies reported this value
+"PC_wavelengths_nm_000,761,830,832,900,",acquisition,wavelengths_nm,"000,761,830,832,900,904",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,064,100,267,600,",acquisition,wavelengths_nm,"000,064,100,267,600,630,670,680,700,760,800,810,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_20,acquisition,sd_distance_mm,20,mm,,general,acquisition,data_import_slot,acquisition:sd_distance_mm,5,1,conditional,general,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_device_NIRScout,acquisition,device,NIRScout,,,general,acquisition,data_import_slot,acquisition:device,77,1,conditional,general,medium,Found in 77 studies | Promoted conditional: 77/1 studies reported this value
+PC_sampling_rate_125,acquisition,sampling_rate_hz,12.5,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,5,1,conditional,general,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_channels_n_36,acquisition,channels_n,36,,,general,acquisition,data_import_slot,acquisition:channels_n,13,1,conditional,general,medium,Found in 13 studies | Promoted conditional: 13/1 studies reported this value
+"PC_wavelengths_nm_600,900,940",acquisition,wavelengths_nm,"600,900,940",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_device_NIRSport,acquisition,device,NIRSport,,,ml_only,acquisition,data_import_slot,acquisition:device,86,1,conditional,ml_only,medium,Found in 86 studies | Promoted conditional: 86/1 studies reported this value
+PC_channels_n_28,acquisition,channels_n,28,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,4,1,conditional,ml_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_device_ISS_CW,acquisition,device,ISS_CW,,,full_extraction,acquisition,data_import_slot,acquisition:device,30,1,conditional,full_extraction,medium,Found in 30 studies | Promoted conditional: 30/1 studies reported this value
+PC_channels_n_14,acquisition,channels_n,14,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,13,1,conditional,full_extraction,medium,Found in 13 studies | Promoted conditional: 13/1 studies reported this value
+PC_wavelengths_nm_500,acquisition,wavelengths_nm,500,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,3,1,conditional,qc_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_24,acquisition,channels_n,24,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,15,1,conditional,qc_only,medium,Found in 15 studies | Promoted conditional: 15/1 studies reported this value
+PC_channels_n_256,acquisition,channels_n,256,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,4,1,conditional,ml_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_wavelengths_nm_000,acquisition,wavelengths_nm,000,nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,21,1,conditional,methods_only,medium,Found in 21 studies | Promoted conditional: 21/1 studies reported this value
+PC_wavelengths_nm_850,acquisition,wavelengths_nm,850,nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,118,1,conditional,ml_only,medium,Found in 118 studies | Promoted conditional: 118/1 studies reported this value
+PC_channels_n_26,acquisition,channels_n,26,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,5,1,conditional,ml_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+"PC_wavelengths_nm_760,850",acquisition,wavelengths_nm,"760,850",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,43,1,conditional,ml_only,medium,Found in 43 studies | Promoted conditional: 43/1 studies reported this value
+PC_channels_n_20,acquisition,channels_n,20,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,26,1,conditional,ml_only,medium,Found in 26 studies | Promoted conditional: 26/1 studies reported this value
+PC_sampling_rate_100,acquisition,sampling_rate_hz,100,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,6,1,conditional,ml_only,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+PC_channels_n_48,acquisition,channels_n,48,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,19,1,conditional,ml_only,medium,Found in 19 studies | Promoted conditional: 19/1 studies reported this value
+PC_sampling_rate_11,acquisition,sampling_rate_hz,11,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,22,1,conditional,methods_only,medium,Found in 22 studies | Promoted conditional: 22/1 studies reported this value
+"PC_wavelengths_nm_000,600,730,830,850,",acquisition,wavelengths_nm,"000,600,730,830,850,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_30,acquisition,sd_distance_mm,30,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,27,1,conditional,qc_only,medium,Found in 27 studies | Promoted conditional: 27/1 studies reported this value
+PC_sampling_rate_781,acquisition,sampling_rate_hz,7.81,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,9,1,conditional,qc_only,medium,Found in 9 studies | Promoted conditional: 9/1 studies reported this value
+"PC_wavelengths_nm_200,805,850,900,950",acquisition,wavelengths_nm,"200,805,850,900,950",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_1000,acquisition,sampling_rate_hz,1000,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,10,1,conditional,ml_only,medium,Found in 10 studies | Promoted conditional: 10/1 studies reported this value
+PC_channels_n_62,acquisition,channels_n,62,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+PC_device_ETG-4000,acquisition,device,ETG-4000,,,methods_only,acquisition,data_import_slot,acquisition:device,60,1,conditional,methods_only,medium,Found in 60 studies | Promoted conditional: 60/1 studies reported this value
+"PC_wavelengths_nm_730,850",acquisition,wavelengths_nm,"730,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,23,1,conditional,methods_only,medium,Found in 23 studies | Promoted conditional: 23/1 studies reported this value
+PC_channels_n_22,acquisition,channels_n,22,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,22,1,conditional,methods_only,medium,Found in 22 studies | Promoted conditional: 22/1 studies reported this value
+PC_channels_n_39,acquisition,channels_n,39,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+PC_device_Artinis,acquisition,device,Artinis,,,methods_only,acquisition,data_import_slot,acquisition:device,15,1,conditional,methods_only,medium,Found in 15 studies | Promoted conditional: 15/1 studies reported this value
+PC_wavelengths_nm_843,acquisition,wavelengths_nm,843,nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,830",acquisition,wavelengths_nm,"690,830",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,29,1,conditional,methods_only,medium,Found in 29 studies | Promoted conditional: 29/1 studies reported this value
+PC_sampling_rate_20,acquisition,sampling_rate_hz,20,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,7,1,conditional,methods_only,medium,Found in 7 studies | Promoted conditional: 7/1 studies reported this value
+PC_channels_n_106,acquisition,channels_n,106,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,5,1,conditional,methods_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_channels_n_37,acquisition,channels_n,37,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_685,750,830,850",acquisition,wavelengths_nm,"685,750,830,850",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_device_Brite,acquisition,device,Brite,,,full_extraction,acquisition,data_import_slot,acquisition:device,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,760,830,850",acquisition,wavelengths_nm,"690,760,830,850",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_760,850,900",acquisition,wavelengths_nm,"760,850,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_76,acquisition,sampling_rate_hz,7.6,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_13,acquisition,channels_n,13,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,qc_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_device_Hamamatsu,acquisition,device,Hamamatsu,,,qc_only,acquisition,data_import_slot,acquisition:device,28,1,conditional,qc_only,medium,Found in 28 studies | Promoted conditional: 28/1 studies reported this value
+"PC_wavelengths_nm_740,850,855",acquisition,wavelengths_nm,"740,850,855",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_720,760,850,880,900",acquisition,wavelengths_nm,"720,760,850,880,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_102,acquisition,sampling_rate_hz,10.2,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_channels_n_4,acquisition,channels_n,4,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,9,1,conditional,qc_only,medium,Found in 9 studies | Promoted conditional: 9/1 studies reported this value
+"PC_wavelengths_nm_690,905",acquisition,wavelengths_nm,"690,905",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_265,acquisition,sd_distance_mm,26.5,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_830,850",acquisition,wavelengths_nm,"830,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,5,1,conditional,qc_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_device_FOIRE,acquisition,device,FOIRE,,,methods_only,acquisition,data_import_slot,acquisition:device,20,1,conditional,methods_only,medium,Found in 20 studies | Promoted conditional: 20/1 studies reported this value
+"PC_wavelengths_nm_780,805,830",acquisition,wavelengths_nm,"780,805,830",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,10,1,conditional,methods_only,medium,Found in 10 studies | Promoted conditional: 10/1 studies reported this value
+PC_channels_n_9,acquisition,channels_n,9,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_730,808,850",acquisition,wavelengths_nm,"730,808,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,6,1,conditional,methods_only,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+"PC_wavelengths_nm_850,950",acquisition,wavelengths_nm,"850,950",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,3,1,conditional,methods_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_830,850,900",acquisition,wavelengths_nm,"830,850,900",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_channels_n_53,acquisition,channels_n,53,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,methods_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_59,acquisition,channels_n,59,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_filter_low_1,preprocessing,filter_low_hz,1,Hz,,ml_only,preprocessing,filter_slot,acquisition:filter_low_hz,5,1,conditional,ml_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_filter_high_40,preprocessing,filter_high_hz,40,Hz,,ml_only,preprocessing,filter_slot,acquisition:filter_high_hz,5,1,conditional,ml_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_filter_type_bandpass,preprocessing,filter_type,bandpass,,,ml_only,preprocessing,filter_slot,acquisition:filter_type,41,1,conditional,ml_only,medium,Found in 41 studies | Promoted conditional: 41/1 studies reported this value
+"PC_wavelengths_nm_770,836,905,910,950,",acquisition,wavelengths_nm,"770,836,905,910,950,980",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_808,850",acquisition,wavelengths_nm,"808,850",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_channels_n_44,acquisition,channels_n,44,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,8,1,conditional,qc_only,medium,Found in 8 studies | Promoted conditional: 8/1 studies reported this value
+"PC_wavelengths_nm_850,880",acquisition,wavelengths_nm,"850,880",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_000,acquisition,sampling_rate_hz,000,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_470,570,900",acquisition,wavelengths_nm,"470,570,900",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_850,859",acquisition,wavelengths_nm,"850,859",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_15,acquisition,channels_n,15,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,4,1,conditional,ml_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_device_PortaLite,acquisition,device,PortaLite,,,qc_only,acquisition,data_import_slot,acquisition:device,14,1,conditional,qc_only,medium,Found in 14 studies | Promoted conditional: 14/1 studies reported this value
+PC_filter_high_015,preprocessing,filter_high_hz,0.15,Hz,,qc_only,preprocessing,filter_slot,acquisition:filter_high_hz,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_785,850",acquisition,wavelengths_nm,"785,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_channels_n_8,acquisition,channels_n,8,,,general,acquisition,data_import_slot,acquisition:channels_n,15,1,conditional,general,medium,Found in 15 studies | Promoted conditional: 15/1 studies reported this value
+PC_sampling_rate_104,acquisition,sampling_rate_hz,10.4,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,3,1,conditional,ml_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_72,acquisition,channels_n,72,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_735,850",acquisition,wavelengths_nm,"735,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_000,640,910",acquisition,wavelengths_nm,"000,640,910",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_12,acquisition,channels_n,12,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,13,1,conditional,ml_only,medium,Found in 13 studies | Promoted conditional: 13/1 studies reported this value
+PC_channels_n_115,acquisition,channels_n,115,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_100,acquisition,wavelengths_nm,100,nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_810,880",acquisition,wavelengths_nm,"810,880",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_810,900",acquisition,wavelengths_nm,"810,900",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_900,950",acquisition,wavelengths_nm,"900,950",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,850",acquisition,wavelengths_nm,"690,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_2000,acquisition,channels_n,2000,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_680,850",acquisition,wavelengths_nm,"680,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_3198,acquisition,channels_n,3198,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_channels_n_50,acquisition,channels_n,50,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,qc_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_2,acquisition,channels_n,2,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,12,1,conditional,ml_only,medium,Found in 12 studies | Promoted conditional: 12/1 studies reported this value
+PC_sd_distance_mm_13,acquisition,sd_distance_mm,13,mm,,ml_only,acquisition,data_import_slot,acquisition:sd_distance_mm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_780,850",acquisition,wavelengths_nm,"780,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,6,1,conditional,qc_only,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+PC_sampling_rate_8138,acquisition,sampling_rate_hz,8.138,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,9,1,conditional,qc_only,medium,Found in 9 studies | Promoted conditional: 9/1 studies reported this value
+PC_device_TechEn,acquisition,device,TechEn,,,methods_only,acquisition,data_import_slot,acquisition:device,5,1,conditional,methods_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_sampling_rate_7825,acquisition,sampling_rate_hz,7.825,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_1953,acquisition,sampling_rate_hz,19.53,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_104,acquisition,channels_n,104,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_device_LABNIRS,acquisition,device,LABNIRS,,,full_extraction,acquisition,data_import_slot,acquisition:device,20,1,conditional,full_extraction,medium,Found in 20 studies | Promoted conditional: 20/1 studies reported this value
+PC_sampling_rate_120,acquisition,sampling_rate_hz,120,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_channels_n_58,acquisition,channels_n,58,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_785,830",acquisition,wavelengths_nm,"785,830",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,6,1,conditional,ml_only,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+"PC_wavelengths_nm_690,830,900",acquisition,wavelengths_nm,"690,830,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_5,acquisition,sampling_rate_hz,5,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,5,1,conditional,qc_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+"PC_wavelengths_nm_000,750,850",acquisition,wavelengths_nm,"000,750,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,085,760,785,800,",acquisition,wavelengths_nm,"000,085,760,785,800,850,906,920",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_4,acquisition,sampling_rate_hz,4,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_660,860",acquisition,wavelengths_nm,"660,860",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_34,acquisition,channels_n,34,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,5,1,conditional,ml_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_wavelengths_nm_820,acquisition,wavelengths_nm,820,nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_256,acquisition,sampling_rate_hz,256,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,5,1,conditional,methods_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_channels_n_52,acquisition,channels_n,52,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,28,1,conditional,ml_only,medium,Found in 28 studies | Promoted conditional: 28/1 studies reported this value
+PC_sampling_rate_625,acquisition,sampling_rate_hz,6.25,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,6,1,conditional,qc_only,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+"PC_wavelengths_nm_000,100,200,350,650,",acquisition,wavelengths_nm,"000,100,200,350,650,690,705,750,760,780,800,805,830,834,850,867.5,874",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,200,435,500,638,",acquisition,wavelengths_nm,"000,200,435,500,638,700,900,901,956,960",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_810,acquisition,wavelengths_nm,810,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,16,1,conditional,qc_only,medium,Found in 16 studies | Promoted conditional: 16/1 studies reported this value
+PC_sampling_rate_1,acquisition,sampling_rate_hz,1,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,9,1,conditional,full_extraction,medium,Found in 9 studies | Promoted conditional: 9/1 studies reported this value
+PC_channels_n_42,acquisition,channels_n,42,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,7,1,conditional,full_extraction,medium,Found in 7 studies | Promoted conditional: 7/1 studies reported this value
+PC_wavelengths_nm_960,acquisition,wavelengths_nm,960,nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_device_ISS_Imagent,acquisition,device,ISS_Imagent,,,qc_only,acquisition,data_import_slot,acquisition:device,15,1,conditional,qc_only,medium,Found in 15 studies | Promoted conditional: 15/1 studies reported this value
+PC_sampling_rate_3974,acquisition,sampling_rate_hz,39.74,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_22,acquisition,sd_distance_mm,2.2,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+PC_channels_n_795,acquisition,channels_n,795,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_channels_n_302,acquisition,channels_n,302,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_730,810",acquisition,wavelengths_nm,"730,810",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_02,acquisition,sampling_rate_hz,0.2,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_770,850",acquisition,wavelengths_nm,"770,850",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_25,acquisition,sampling_rate_hz,25,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_800,840,950",acquisition,wavelengths_nm,"800,840,950",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_139,acquisition,channels_n,139,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_760,830",acquisition,wavelengths_nm,"760,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,4,1,conditional,qc_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_sampling_rate_25_204,acquisition,sampling_rate_hz,2.5,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_391,acquisition,sampling_rate_hz,3.91,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_500,acquisition,sampling_rate_hz,500,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,7,1,conditional,ml_only,medium,Found in 7 studies | Promoted conditional: 7/1 studies reported this value
+PC_channels_n_33,acquisition,channels_n,33,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_000,200,46596,50962,",acquisition,wavelengths_nm,"000,200,465.96,509.62,560,575.1,580,600,615.12,666.05,700,731.53,900,902,902.51",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_35,acquisition,sd_distance_mm,35,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,4,1,conditional,qc_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_wavelengths_nm_785,acquisition,wavelengths_nm,785,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,3,1,conditional,qc_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_device_fNIR,acquisition,device,fNIR,,,ml_only,acquisition,data_import_slot,acquisition:device,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,085,670,760,775,",acquisition,wavelengths_nm,"000,085,670,760,775,800,804,830,835,840,875",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,830,900,950",acquisition,wavelengths_nm,"690,830,900,950",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_64,acquisition,channels_n,64,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,8,1,conditional,full_extraction,medium,Found in 8 studies | Promoted conditional: 8/1 studies reported this value
+PC_sd_distance_mm_5,acquisition,sd_distance_mm,5,mm,,full_extraction,acquisition,data_import_slot,acquisition:sd_distance_mm,3,1,conditional,full_extraction,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_40,acquisition,channels_n,40,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,6,1,conditional,ml_only,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+"PC_wavelengths_nm_785,950",acquisition,wavelengths_nm,"785,950",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,3,1,conditional,methods_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_760,775,810,830,840,",acquisition,wavelengths_nm,"760,775,810,830,840,850,858,859",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_526,acquisition,sampling_rate_hz,5.26,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_filter_low_not_reported,preprocessing,filter_low_hz,not_reported,Hz,,general,preprocessing,filter_slot,acquisition:filter_low_hz,4,1,no,,medium,Found in 4 studies
+PC_filter_type_lowpass,preprocessing,filter_type,lowpass,,,general,preprocessing,filter_slot,acquisition:filter_type,4,1,conditional,general,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_sampling_rate_1955,acquisition,sampling_rate_hz,1.955,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_919,acquisition,sampling_rate_hz,9.19,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_760,800,850",acquisition,wavelengths_nm,"760,800,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_32,acquisition,channels_n,32,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,9,1,conditional,ml_only,medium,Found in 9 studies | Promoted conditional: 9/1 studies reported this value
+"PC_wavelengths_nm_650,830,950",acquisition,wavelengths_nm,"650,830,950",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_850,855,905,906",acquisition,wavelengths_nm,"850,855,905,906",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_714,acquisition,sampling_rate_hz,7.14,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_31,acquisition,channels_n,31,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+PC_channels_n_46,acquisition,channels_n,46,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,8,1,conditional,qc_only,medium,Found in 8 studies | Promoted conditional: 8/1 studies reported this value
+PC_wavelengths_nm_856,acquisition,wavelengths_nm,856,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_570,600",acquisition,wavelengths_nm,"570,600",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_device_Masimo,acquisition,device,Masimo,,,qc_only,acquisition,data_import_slot,acquisition:device,5,1,conditional,qc_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_sampling_rate_1041467,acquisition,sampling_rate_hz,10.41467,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_760,acquisition,wavelengths_nm,760,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,3,1,conditional,general,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_450,515,630,830",acquisition,wavelengths_nm,"450,515,630,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_760,830,850",acquisition,wavelengths_nm,"760,830,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_893,acquisition,sampling_rate_hz,8.93,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_906,acquisition,wavelengths_nm,906,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,4,1,conditional,qc_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_device_DYNOT,acquisition,device,DYNOT,,,full_extraction,acquisition,data_import_slot,acquisition:device,9,1,conditional,full_extraction,medium,Found in 9 studies | Promoted conditional: 9/1 studies reported this value
+"PC_wavelengths_nm_830,950",acquisition,wavelengths_nm,"830,950",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,4,1,conditional,full_extraction,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_sampling_rate_18,acquisition,sampling_rate_hz,1.8,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,830",acquisition,wavelengths_nm,"000,830",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,3,1,conditional,ml_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_690,785,830,950",acquisition,wavelengths_nm,"690,785,830,950",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_7,acquisition,sampling_rate_hz,7,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_800,acquisition,wavelengths_nm,800,nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,9,1,conditional,methods_only,medium,Found in 9 studies | Promoted conditional: 9/1 studies reported this value
+"PC_wavelengths_nm_760,785,786,795,800,",acquisition,wavelengths_nm,"760,785,786,795,800,845,850,980",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_29,acquisition,sd_distance_mm,29,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,2,1,no,,low,Found in 2 studies
+PC_sd_distance_mm_25,acquisition,sd_distance_mm,25,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,4,1,conditional,qc_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+"PC_wavelengths_nm_000,532,569,578,605,",acquisition,wavelengths_nm,"000,532,569,578,605,620,805",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_140,acquisition,channels_n,140,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,full_extraction,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_686,786,830",acquisition,wavelengths_nm,"686,786,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_750,850",acquisition,wavelengths_nm,"750,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,9,1,conditional,methods_only,medium,Found in 9 studies | Promoted conditional: 9/1 studies reported this value
+"PC_wavelengths_nm_000,690,830",acquisition,wavelengths_nm,"000,690,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,5,1,conditional,qc_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+"PC_wavelengths_nm_730,805,850,900",acquisition,wavelengths_nm,"730,805,850,900",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_125_256,acquisition,sampling_rate_hz,125,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_760,870",acquisition,wavelengths_nm,"760,870",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_1,acquisition,channels_n,1,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,ml_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_sd_distance_mm_125,acquisition,sd_distance_mm,12.5,mm,,ml_only,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_830,900",acquisition,wavelengths_nm,"830,900",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,4,1,conditional,methods_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_sampling_rate_05,acquisition,sampling_rate_hz,0.5,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,3,1,conditional,qc_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_785,825",acquisition,wavelengths_nm,"785,825",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_010,690,830",acquisition,wavelengths_nm,"010,690,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_channels_n_30,acquisition,channels_n,30,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,5,1,conditional,full_extraction,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+"PC_wavelengths_nm_735,805,850,900",acquisition,wavelengths_nm,"735,805,850,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_54,acquisition,channels_n,54,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,full_extraction,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_11,acquisition,channels_n,11,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+PC_channels_n_88,acquisition,channels_n,88,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_695,830",acquisition,wavelengths_nm,"695,830",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,19,1,conditional,ml_only,medium,Found in 19 studies | Promoted conditional: 19/1 studies reported this value
+"PC_wavelengths_nm_665,690,785,800,830",acquisition,wavelengths_nm,"665,690,785,800,830",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_63,acquisition,channels_n,63,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,full_extraction,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_27,acquisition,channels_n,27,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,full_extraction,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_55,acquisition,channels_n,55,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_760,850,950",acquisition,wavelengths_nm,"760,850,950",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,4,1,conditional,full_extraction,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_channels_n_19,acquisition,channels_n,19,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,4,1,conditional,full_extraction,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+"PC_wavelengths_nm_690,900",acquisition,wavelengths_nm,"690,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_38,acquisition,channels_n,38,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,4,1,conditional,qc_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_sampling_rate_39063,acquisition,sampling_rate_hz,3.9063,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_064,785",acquisition,wavelengths_nm,"064,785",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_43,acquisition,channels_n,43,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_channels_n_128,acquisition,channels_n,128,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,qc_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_5,acquisition,channels_n,5,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_660,689,700,828,830,",acquisition,wavelengths_nm,"660,689,700,828,830,860",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_19,acquisition,sampling_rate_hz,19,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_channels_n_71,acquisition,channels_n,71,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_8,acquisition,sd_distance_mm,8,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_000,064,532,755,766,",acquisition,wavelengths_nm,"000,064,532,755,766,780,830,850,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_15,acquisition,sd_distance_mm,15,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,650",acquisition,wavelengths_nm,"000,650",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_41,acquisition,channels_n,41,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_650,740,750,805,820,",acquisition,wavelengths_nm,"650,740,750,805,820,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_18,acquisition,channels_n,18,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,10,1,conditional,full_extraction,medium,Found in 10 studies | Promoted conditional: 10/1 studies reported this value
+PC_channels_n_77,acquisition,channels_n,77,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,850",acquisition,wavelengths_nm,"000,850",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,6,1,conditional,ml_only,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+"PC_wavelengths_nm_000,600,760,850",acquisition,wavelengths_nm,"000,600,760,850",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_850,900",acquisition,wavelengths_nm,"850,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,6,1,conditional,qc_only,medium,Found in 6 studies | Promoted conditional: 6/1 studies reported this value
+"PC_wavelengths_nm_690,830,950",acquisition,wavelengths_nm,"690,830,950",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,5,1,conditional,full_extraction,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_sampling_rate_37,acquisition,sampling_rate_hz,3.7,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_76,acquisition,channels_n,76,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_filter_high_50,preprocessing,filter_high_hz,50,Hz,,ml_only,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_750,808,850",acquisition,wavelengths_nm,"750,808,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_730,850,900",acquisition,wavelengths_nm,"730,850,900",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_108,acquisition,channels_n,108,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+PC_channels_n_35,acquisition,channels_n,35,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,full_extraction,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_740,850",acquisition,wavelengths_nm,"740,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_channels_n_47,acquisition,channels_n,47,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,full_extraction,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_wavelengths_nm_855,acquisition,wavelengths_nm,855,nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_800,900",acquisition,wavelengths_nm,"800,900",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_200,acquisition,sampling_rate_hz,200,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,4,1,conditional,ml_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_channels_n_45,acquisition,channels_n,45,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,ml_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_channels_n_17,acquisition,channels_n,17,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_133,acquisition,sampling_rate_hz,13.3,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,4,1,conditional,ml_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_channels_n_6,acquisition,channels_n,6,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,5,1,conditional,full_extraction,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_filter_low_0013,preprocessing,filter_low_hz,0.013,Hz,,full_extraction,preprocessing,filter_slot,acquisition:filter_low_hz,1,1,no,,low,Found in 1 studies
+PC_filter_high_not_reported,preprocessing,filter_high_hz,not_reported,Hz,,full_extraction,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_filter_type_highpass,preprocessing,filter_type,highpass,,,full_extraction,preprocessing,filter_slot,acquisition:filter_type,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_639,acquisition,wavelengths_nm,639,nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_51,acquisition,channels_n,51,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,4,1,conditional,full_extraction,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+"PC_wavelengths_nm_000,730,808,850",acquisition,wavelengths_nm,"000,730,808,850",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_39,acquisition,sampling_rate_hz,3.9,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_650,670,780,808,850,",acquisition,wavelengths_nm,"650,670,780,808,850,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_27,acquisition,sampling_rate_hz,27,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_700,850",acquisition,wavelengths_nm,"700,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_filter_low_01,preprocessing,filter_low_hz,0.1,Hz,,ml_only,preprocessing,filter_slot,acquisition:filter_low_hz,5,1,conditional,ml_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+"PC_wavelengths_nm_533,690,700",acquisition,wavelengths_nm,"533,690,700",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_158,acquisition,sampling_rate_hz,1.58,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_450,acquisition,wavelengths_nm,450,nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_800,850",acquisition,wavelengths_nm,"800,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_filter_high_2,preprocessing,filter_high_hz,2,Hz,,qc_only,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_70,acquisition,channels_n,70,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,690,830",acquisition,wavelengths_nm,"100,690,830",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_hrf_model_not_reported,analysis,hrf_model,not_reported,,,full_extraction,analysis,data_import_slot,acquisition:hrf_model,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_1562,acquisition,sampling_rate_hz,15.62,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_840,acquisition,wavelengths_nm,840,nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,4,1,conditional,full_extraction,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+"PC_wavelengths_nm_100,200,300,799,808,",acquisition,wavelengths_nm,"100,200,300,799,808,900,980",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_660,850",acquisition,wavelengths_nm,"660,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_1024,acquisition,sampling_rate_hz,1024,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_687,830",acquisition,wavelengths_nm,"687,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_380,acquisition,wavelengths_nm,380,nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_557,690,730,800,830,",acquisition,wavelengths_nm,"557,690,730,800,830,900,950",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_160,acquisition,channels_n,160,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_758,759,761,841,842",acquisition,wavelengths_nm,"758,759,761,841,842",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,600,690,830",acquisition,wavelengths_nm,"100,600,690,830",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_filter_high_15,preprocessing,filter_high_hz,1.5,Hz,,qc_only,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_13568,acquisition,sampling_rate_hz,13.568,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_045,430,433,532,558,",acquisition,wavelengths_nm,"045,430,433,532,558,560,580,755,810,950",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,150,180,300,600,",acquisition,wavelengths_nm,"000,150,180,300,600,850",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_840,850",acquisition,wavelengths_nm,"840,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_730,800,850",acquisition,wavelengths_nm,"730,800,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,420,450,635,700,",acquisition,wavelengths_nm,"100,420,450,635,700,725,740,790,800,823,860,900",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_700,800,900",acquisition,wavelengths_nm,"700,800,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_37_352,acquisition,sampling_rate_hz,37,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_850,925",acquisition,wavelengths_nm,"850,925",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_509,acquisition,sampling_rate_hz,5.09,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_780,830",acquisition,wavelengths_nm,"780,830",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_1333,acquisition,sampling_rate_hz,13.33,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_channels_n_21,acquisition,channels_n,21,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_769,850,900",acquisition,wavelengths_nm,"769,850,900",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_3,acquisition,channels_n,3,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_100,350,705,750,768,",acquisition,wavelengths_nm,"100,350,705,750,768,805,808,875",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_680,acquisition,wavelengths_nm,680,nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_750,840,850",acquisition,wavelengths_nm,"750,840,850",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_1025,acquisition,sampling_rate_hz,10.25,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_67,acquisition,channels_n,67,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_700,830",acquisition,wavelengths_nm,"700,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_050,830,900",acquisition,wavelengths_nm,"050,830,900",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_50863,acquisition,sampling_rate_hz,5.0863,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_695,760,830,850",acquisition,wavelengths_nm,"695,760,830,850",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_400,acquisition,channels_n,400,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_750,830",acquisition,wavelengths_nm,"750,830",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_250,acquisition,sampling_rate_hz,250,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_device_PortaMon,acquisition,device,PortaMon,,,qc_only,acquisition,data_import_slot,acquisition:device,4,1,conditional,qc_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+PC_channels_n_186,acquisition,channels_n,186,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_010,750,850",acquisition,wavelengths_nm,"010,750,850",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_28,acquisition,sampling_rate_hz,28,Hz,,methods_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_769,acquisition,sampling_rate_hz,7.69,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_filter_low_10_377,preprocessing,filter_low_hz,10,Hz,,full_extraction,preprocessing,filter_slot,acquisition:filter_low_hz,1,1,no,,low,Found in 1 studies
+PC_filter_high_500,preprocessing,filter_high_hz,500,Hz,,full_extraction,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,720,730,830",acquisition,wavelengths_nm,"000,720,730,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_759,796,835",acquisition,wavelengths_nm,"759,796,835",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_68,acquisition,channels_n,68,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_channels_n_273,acquisition,channels_n,273,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_channels_n_138,acquisition,channels_n,138,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_filter_high_100,preprocessing,filter_high_hz,100,Hz,,ml_only,preprocessing,filter_slot,acquisition:filter_high_hz,3,1,conditional,ml_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_sd_distance_mm_36,acquisition,sd_distance_mm,36,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_000,695,830",acquisition,wavelengths_nm,"000,695,830",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_90,acquisition,channels_n,90,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,670,680,710,770,",acquisition,wavelengths_nm,"100,670,680,710,770,830,840,850,870,900,911",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_670,830",acquisition,wavelengths_nm,"670,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_15625,acquisition,sampling_rate_hz,15.625,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,3,1,conditional,ml_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_650,700,740,805,850,",acquisition,wavelengths_nm,"650,700,740,805,850,900",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_filter_high_6,preprocessing,filter_high_hz,6,Hz,,methods_only,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_424,468,505,554,598,",acquisition,wavelengths_nm,"424,468,505,554,598,638,680,785,805,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_780,785",acquisition,wavelengths_nm,"780,785",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_851,acquisition,wavelengths_nm,851,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_750,820",acquisition,wavelengths_nm,"750,820",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_43597,acquisition,sampling_rate_hz,4.3597,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_384,acquisition,channels_n,384,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_30,acquisition,sampling_rate_hz,30,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_684,828",acquisition,wavelengths_nm,"684,828",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_800,850,950",acquisition,wavelengths_nm,"800,850,950",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_1429,acquisition,sampling_rate_hz,14.29,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_filter_high_30,preprocessing,filter_high_hz,30,Hz,,ml_only,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_6,acquisition,sd_distance_mm,6,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+PC_channels_n_204,acquisition,channels_n,204,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,3,1,conditional,ml_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_803,808",acquisition,wavelengths_nm,"803,808",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_09,acquisition,sampling_rate_hz,0.9,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_805,acquisition,wavelengths_nm,805,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,5,1,conditional,qc_only,medium,Found in 5 studies | Promoted conditional: 5/1 studies reported this value
+PC_filter_low_004,preprocessing,filter_low_hz,0.04,Hz,,full_extraction,preprocessing,filter_slot,acquisition:filter_low_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,100,200,880",acquisition,wavelengths_nm,"000,100,200,880",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,720,730,770,808,",acquisition,wavelengths_nm,"000,720,730,770,808,920",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,650,830",acquisition,wavelengths_nm,"000,650,830",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,780,850",acquisition,wavelengths_nm,"000,780,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_813,acquisition,sampling_rate_hz,8.13,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_133,acquisition,channels_n,133,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_filter_high_35,preprocessing,filter_high_hz,35,Hz,,full_extraction,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,670,710,720,730,",acquisition,wavelengths_nm,"000,670,710,720,730,780,800,830,910,920",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_995,acquisition,channels_n,995,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_60,acquisition,sd_distance_mm,60,mm,,methods_only,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_835,905",acquisition,wavelengths_nm,"835,905",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_880,acquisition,wavelengths_nm,880,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,3,1,conditional,qc_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+PC_sampling_rate_300,acquisition,sampling_rate_hz,300,Hz,,qc_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_692,735,810,834,850,",acquisition,wavelengths_nm,"692,735,810,834,850,870",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_420,465,484,515,530,",acquisition,wavelengths_nm,"420,465,484,515,530,560,682,760,834",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_500,785,829,850",acquisition,wavelengths_nm,"500,785,829,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,767,785,808,850,",acquisition,wavelengths_nm,"100,767,785,808,850,852",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_257,acquisition,sampling_rate_hz,25.7,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_25,acquisition,channels_n,25,,,methods_only,acquisition,data_import_slot,acquisition:channels_n,2,1,no,,low,Found in 2 studies
+PC_channels_n_10,acquisition,channels_n,10,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,4,1,conditional,ml_only,medium,Found in 4 studies | Promoted conditional: 4/1 studies reported this value
+"PC_wavelengths_nm_750,810,850,870",acquisition,wavelengths_nm,"750,810,850,870",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,064,100,400,440,",acquisition,wavelengths_nm,"000,064,100,400,440,500,700,750,785,800,810,811,830,850,980",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_780,850,950",acquisition,wavelengths_nm,"780,850,950",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_2004,acquisition,sampling_rate_hz,2.004,Hz,,ml_only,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_195,acquisition,sampling_rate_hz,19.5,Hz,,full_extraction,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_channels_n_100,acquisition,channels_n,100,,,full_extraction,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,690,720,730,770,",acquisition,wavelengths_nm,"000,690,720,730,770,830,920",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_484,529,557,570,576,",acquisition,wavelengths_nm,"484,529,557,570,576,630,652",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_870,acquisition,wavelengths_nm,870,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_filter_high_30_439,preprocessing,filter_high_hz,3.0,Hz,,methods_only,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_805,830",acquisition,wavelengths_nm,"805,830",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_142,acquisition,channels_n,142,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_810,850",acquisition,wavelengths_nm,"810,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,100,600,700,850",acquisition,wavelengths_nm,"000,100,600,700,850",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_60,acquisition,channels_n,60,,,ml_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_730,805",acquisition,wavelengths_nm,"730,805",nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_910,acquisition,wavelengths_nm,910,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_50,acquisition,sd_distance_mm,50,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_730,830,850",acquisition,wavelengths_nm,"730,830,850",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_660,687,826",acquisition,wavelengths_nm,"660,687,826",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_764,858",acquisition,wavelengths_nm,"764,858",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_40,acquisition,sd_distance_mm,40,mm,,qc_only,acquisition,data_import_slot,acquisition:sd_distance_mm,3,1,conditional,qc_only,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_785,824",acquisition,wavelengths_nm,"785,824",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_162,acquisition,channels_n,162,,,qc_only,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_834,acquisition,wavelengths_nm,834,nm,,ml_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,830,870,880",acquisition,wavelengths_nm,"690,830,870,880",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_770,acquisition,wavelengths_nm,770,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,750,790,850,860",acquisition,wavelengths_nm,"690,750,790,850,860",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,650,730,805",acquisition,wavelengths_nm,"000,650,730,805",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_064,675,715,760,800,",acquisition,wavelengths_nm,"064,675,715,760,800,832",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_826,acquisition,wavelengths_nm,826,nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,680,980",acquisition,wavelengths_nm,"100,680,980",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_808,acquisition,wavelengths_nm,808,nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_000,760,850",acquisition,wavelengths_nm,"000,760,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,681,783,823,850",acquisition,wavelengths_nm,"000,681,783,823,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_650,850,900,950",acquisition,wavelengths_nm,"650,850,900,950",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_filter_low_00016,preprocessing,filter_low_hz,0.0016,Hz,,methods_only,preprocessing,filter_slot,acquisition:filter_low_hz,1,1,no,,low,Found in 1 studies
+PC_filter_high_080,preprocessing,filter_high_hz,0.80,Hz,,methods_only,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_600,830",acquisition,wavelengths_nm,"600,830",nm,,methods_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_700,730,850",acquisition,wavelengths_nm,"700,730,850",nm,,qc_only,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_165,260,310,800,830",acquisition,wavelengths_nm,"165,260,310,800,830",nm,,full_extraction,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_filter_low_005,preprocessing,filter_low_hz,0.05,Hz,,methods_only,preprocessing,filter_slot,acquisition:filter_low_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_700,735,760,850",acquisition,wavelengths_nm,"700,735,760,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_266,acquisition,sampling_rate_hz,266,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_050,350,637,785,801,",acquisition,wavelengths_nm,"050,350,637,785,801,825,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_980,acquisition,wavelengths_nm,980,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,500,750,760,780,",acquisition,wavelengths_nm,"000,500,750,760,780,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_025,acquisition,sampling_rate_hz,0.25,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_000,180,659,685,690,",acquisition,wavelengths_nm,"000,180,659,685,690,785,795,805,826,830,849,850,852,853,905,940,978",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_70,acquisition,sd_distance_mm,70,mm,,general,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,770,850",acquisition,wavelengths_nm,"100,770,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_22,acquisition,sampling_rate_hz,22,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+PC_filter_high_70,preprocessing,filter_high_hz,70,Hz,,general,preprocessing,filter_slot,acquisition:filter_high_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,810,900",acquisition,wavelengths_nm,"000,810,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_940,acquisition,wavelengths_nm,940,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+PC_sampling_rate_3125,acquisition,sampling_rate_hz,31.25,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_wavelengths_nm_796,acquisition,wavelengths_nm,796,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_840,904",acquisition,wavelengths_nm,"840,904",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_067,acquisition,sampling_rate_hz,0.67,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_064,735,850",acquisition,wavelengths_nm,"064,735,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_26666,acquisition,sampling_rate_hz,266.66,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_760,805,850,900",acquisition,wavelengths_nm,"760,805,850,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,025,081,800,850,",acquisition,wavelengths_nm,"000,025,081,800,850,906",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,050,064,100,200,",acquisition,wavelengths_nm,"000,050,064,100,200,400,500,650,765,785,800,808,850,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_75,acquisition,channels_n,75,,,general,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_796,833",acquisition,wavelengths_nm,"796,833",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_760,830,852",acquisition,wavelengths_nm,"760,830,852",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_28,acquisition,sd_distance_mm,28,mm,,general,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_770,785,800,850,900",acquisition,wavelengths_nm,"770,785,800,850,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_033,acquisition,sampling_rate_hz,0.33,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,2,1,no,,low,Found in 2 studies
+PC_wavelengths_nm_860,acquisition,wavelengths_nm,860,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_703,760,785,805,810,",acquisition,wavelengths_nm,"703,760,785,805,810,900,909,957,970",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_650,950",acquisition,wavelengths_nm,"650,950",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,2,1,no,,low,Found in 2 studies
+"PC_wavelengths_nm_000,685,830",acquisition,wavelengths_nm,"000,685,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,400,800",acquisition,wavelengths_nm,"000,400,800",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_750,900",acquisition,wavelengths_nm,"750,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_685,830",acquisition,wavelengths_nm,"685,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_064,650,800,830,890,",acquisition,wavelengths_nm,"064,650,800,830,890,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_71,acquisition,sampling_rate_hz,7.1,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,650,835,845,850,",acquisition,wavelengths_nm,"100,650,835,845,850,870,871,885,897,900,901,906,910,918,920",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,700,760,850",acquisition,wavelengths_nm,"000,700,760,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,760,785,820,830",acquisition,wavelengths_nm,"690,760,785,820,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_010,670,685,830",acquisition,wavelengths_nm,"010,670,685,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_785,917",acquisition,wavelengths_nm,"785,917",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,824",acquisition,wavelengths_nm,"690,824",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,808,850,900",acquisition,wavelengths_nm,"000,808,850,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,085,800",acquisition,wavelengths_nm,"000,085,800",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,785,808,839",acquisition,wavelengths_nm,"000,785,808,839",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_15,acquisition,sampling_rate_hz,15,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_730,810,813,830,850",acquisition,wavelengths_nm,"730,810,813,830,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_530,770,810,850",acquisition,wavelengths_nm,"530,770,810,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,350,600,660,670,",acquisition,wavelengths_nm,"000,350,600,660,670,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,085,800,845",acquisition,wavelengths_nm,"000,085,800,845",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,010,650,690,800,",acquisition,wavelengths_nm,"000,010,650,690,800,830,870,875,888,900,906,912.5,913,950",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_692,700,800,870,880,",acquisition,wavelengths_nm,"692,700,800,870,880,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_786,850",acquisition,wavelengths_nm,"786,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_20177,acquisition,channels_n,20177,,,general,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_100,660,688,828,850",acquisition,wavelengths_nm,"100,660,688,828,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_600,660,690,785,830",acquisition,wavelengths_nm,"600,660,690,785,830",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,820",acquisition,wavelengths_nm,"690,820",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sampling_rate_128,acquisition,sampling_rate_hz,128,Hz,,general,acquisition,data_import_slot,acquisition:sampling_rate_hz,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,068,504,780,807,",acquisition,wavelengths_nm,"000,068,504,780,807,830,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_45,acquisition,sd_distance_mm,45,mm,,general,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,064,100,200,400,",acquisition,wavelengths_nm,"000,064,100,200,400,600,740,750,830,840,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_300,acquisition,wavelengths_nm,300,nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,3,1,conditional,general,medium,Found in 3 studies | Promoted conditional: 3/1 studies reported this value
+"PC_wavelengths_nm_000,735,940",acquisition,wavelengths_nm,"000,735,940",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_068,850,900",acquisition,wavelengths_nm,"068,850,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,630,680,795,800,",acquisition,wavelengths_nm,"000,630,680,795,800,820,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_905,910",acquisition,wavelengths_nm,"905,910",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,809",acquisition,wavelengths_nm,"000,809",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_700,900",acquisition,wavelengths_nm,"700,900",nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_050,200,350,560,804,",acquisition,wavelengths_nm,"050,200,350,560,804,830",nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,700,803",acquisition,wavelengths_nm,"000,700,803",nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,827",acquisition,wavelengths_nm,"000,827",nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,805",acquisition,wavelengths_nm,"000,805",nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_650,830,840,850,856,",acquisition,wavelengths_nm,"650,830,840,850,856,859,900",nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_895,950",acquisition,wavelengths_nm,"895,950",nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_805,950",acquisition,wavelengths_nm,"805,950",nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_wavelengths_nm_925,acquisition,wavelengths_nm,925,nm,,review,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_channels_n_136,acquisition,channels_n,136,,,review,acquisition,data_import_slot,acquisition:channels_n,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_695,830,850",acquisition,wavelengths_nm,"695,830,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_860,895",acquisition,wavelengths_nm,"860,895",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,860",acquisition,wavelengths_nm,"000,860",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,800,860",acquisition,wavelengths_nm,"000,800,860",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,775,780,850",acquisition,wavelengths_nm,"690,775,780,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_sd_distance_mm_37,acquisition,sd_distance_mm,37,mm,,general,acquisition,data_import_slot,acquisition:sd_distance_mm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_680,905",acquisition,wavelengths_nm,"680,905",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,775,906",acquisition,wavelengths_nm,"000,775,906",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_750,950",acquisition,wavelengths_nm,"750,950",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+PC_device_ETG-100,acquisition,device,ETG-100,,,general,acquisition,data_import_slot,acquisition:device,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_830,840,850,859,900",acquisition,wavelengths_nm,"830,840,850,859,900",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_000,660,940",acquisition,wavelengths_nm,"000,660,940",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies
+"PC_wavelengths_nm_690,830,850",acquisition,wavelengths_nm,"690,830,850",nm,,general,acquisition,data_import_slot,acquisition:wavelengths_nm,1,1,no,,low,Found in 1 studies

@@ -1,0 +1,13 @@
+{
+  "snapshot_time": "2026-07-06T19:20:22+08:00",
+  "live_status_time": "2026-07-06T19:21:16+08:00",
+  "total_records": 1562,
+  "downloaded_full_text_html": 1547,
+  "missing_full_text_html": 15,
+  "manifest_rows": 1547,
+  "physical_html_files_verified": 1547,
+  "active_downloader_processes": 0,
+  "counts_consistent": true,
+  "source": "Sanitized public summary derived from outputs/organized/summary.json, live_status.json, tier1_downloaded_with_html.csv, tier1_html_manifest.csv, tier1_missing_html.csv, and the physical html file count.",
+  "excluded_from_public_repository": "Downloaded HTML full text and local filesystem paths"
+}

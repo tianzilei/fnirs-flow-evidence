@@ -1,0 +1,10 @@
+﻿module_id,module_label,pubmed_count,retrieved,search_date,methods_only_filter
+01_preprocessing_pipeline,Preprocessing pipeline,539,539,2026-07-06,false
+02_motion_artifacts,Motion artifacts and correction,404,404,2026-07-06,false
+03_short_channels_physiology,Short channels and systemic physiology,165,165,2026-07-06,false
+04_quality_control_signal_quality,Quality control and signal quality,2693,2693,2026-07-06,false
+05_statistical_modeling,Statistical modeling and multiple comparisons,602,602,2026-07-06,false
+06_resting_state_connectivity,Resting-state connectivity,3113,3113,2026-07-06,false
+07_machine_learning_validation,Machine learning and validation design,880,880,2026-07-06,false
+08_acquisition_probe_design,"Acquisition, probe design, and registration",2833,2833,2026-07-06,false
+09_reporting_reproducibility,Reporting and reproducibility,465,465,2026-07-06,false

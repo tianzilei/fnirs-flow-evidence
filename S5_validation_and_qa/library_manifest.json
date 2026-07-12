@@ -1,0 +1,70 @@
+{
+  "library_name": "fnirs_methodatom_library",
+  "version": "2.1.0",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "creation_date": "2026-07-09",
+  "update_date": "2026-07-11",
+  "public_snapshot": {
+    "repository": "https://github.com/tianzilei/fnirs-flow-evidence",
+    "snapshot_date": "2026-07-12",
+    "source_locators_sanitized": true,
+    "full_development_extraction_tables_included": false
+  },
+  "source_corpus_size": 1638,
+  "object_counts": {
+    "sources": 1638,
+    "method_atoms": 96,
+    "parameter_candidates": 562,
+    "adapter_definitions": 6,
+    "flow_slot_contracts": 45,
+    "risk_rule_candidates": 13,
+    "reporting_requirements": 16,
+    "templates": 5,
+    "atom_evidence_links": 3106,
+    "runtime_synced_method_atoms": 96,
+    "runtime_synced_evidence_links": 3106
+  },
+  "method_atom_domains": {
+    "analysis": 54,
+    "data_import": 2,
+    "deep_learning": 19,
+    "export": 1,
+    "machine_learning": 2,
+    "physiology": 1,
+    "preprocessing": 14,
+    "qc": 2,
+    "reporting": 1
+  },
+  "readiness_status_counts": {
+    "ready": 96
+  },
+  "scenarios": [
+    "classification",
+    "data_augmentation",
+    "general",
+    "interpretation",
+    "model_selection",
+    "preprocessing",
+    "representation_learning",
+    "resting_state",
+    "task_based",
+    "validation"
+  ],
+  "source_content_levels": {
+    "": 1,
+    "full_text": 1630,
+    "metadata_only": 7
+  },
+  "runtime_integration": {
+    "package_data_dir": "fnirs_flow/registry/methodatom_lib",
+    "method_atoms_csv": "fnirs_flow/registry/methodatom_lib/method_atoms.csv",
+    "atom_evidence_links_csv": "fnirs_flow/registry/methodatom_lib/atom_evidence_links.csv",
+    "loader_module": "fnirs_flow.registry.methodatom_library",
+    "template_export_module": "fnirs_flow.registry.atom_templates",
+    "template_id_strategy": "lowercase source atom_id with 'atom_' prefix",
+    "all_templates_include_literature_derived": true
+  },
+  "domain_focus": "functional near-infrared spectroscopy (fNIRS) preprocessing and analysis",
+  "notes": "v2.1: 96 synthesized MethodAtoms and 3106 AtomEvidenceLinks are synchronized into the application runtime as evidence-derived built-in MethodAtom templates. Handwritten templates are retained and literature-derived template IDs are prefixed to avoid overwriting existing templates."
+}

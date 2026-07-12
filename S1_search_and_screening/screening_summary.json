@@ -1,0 +1,25 @@
+{
+  "total_records": 151,
+  "decisions": {
+    "include": 107,
+    "exclude": 40,
+    "needs_review": 4
+  },
+  "roles": {
+    "core_methodology": 22,
+    "excluded": 40,
+    "relevant_methodology": 85,
+    "background": 4
+  },
+  "module_distribution": {
+    "1": 75,
+    "2": 50,
+    "3": 19,
+    "4": 6,
+    "5": 1
+  },
+  "included": 107,
+  "excluded": 40,
+  "needs_review": 4,
+  "included_for_fulltext": 107
+}

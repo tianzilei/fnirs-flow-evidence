@@ -1,0 +1,21 @@
+{
+  "audit_date": "2026-07-12",
+  "source_directory": "outputs/literature_extraction",
+  "counting_method": "CSV records parsed with Python csv.DictReader; header rows excluded",
+  "tables": {
+    "sources.csv": 1637,
+    "studies.csv": 1637,
+    "samples.csv": 1640,
+    "acquisition.csv": 1638,
+    "preprocessing_methods.csv": 1638,
+    "analysis_methods.csv": 1638,
+    "results_claims.csv": 1756,
+    "risk_register.csv": 1670,
+    "evidence_quotes.csv": 2106,
+    "agent_tasks.csv": 1637
+  },
+  "total_rows": 16997,
+  "previous_status_report_total": 17882,
+  "previous_total_matches_table_sum": false,
+  "resolution": "Use 16,997 as the verified total for this snapshot. The previous 17,882 value was an arithmetic/reporting error."
+}
