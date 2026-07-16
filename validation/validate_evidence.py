@@ -16,16 +16,20 @@ CSV_SPECS = {
     "S1_search_and_screening/neuroimage_toolbox_software_PMID.csv": (15, None),
     "S1_search_and_screening/query_index.csv": (9, "module_id"),
     "S1_search_and_screening/search_summary.csv": (9, "module_id"),
-    "S3_methodatom_traceability/sources.csv": (1638, "source_id"),
-    "S3_methodatom_traceability/method_atoms.csv": (96, "atom_id"),
+    "S3_methodatom_traceability/sources.csv": (1637, "source_id"),
+    "S3_methodatom_traceability/method_atoms.csv": (114, "atom_id"),
     "S3_methodatom_traceability/parameter_candidates.csv": (562, "candidate_id"),
-    "S3_methodatom_traceability/adapter_definitions.csv": (6, "adapter_id"),
-    "S3_methodatom_traceability/flow_slot_contracts.csv": (45, "slot_id"),
-    "S3_methodatom_traceability/templates.csv": (5, "template_id"),
-    "S3_methodatom_traceability/atom_evidence_links.csv": (3106, "link_id"),
-    "S4_risk_and_reporting_rules/risk_rule_candidates.csv": (13, "rule_id"),
-    "S4_risk_and_reporting_rules/reporting_requirements.csv": (16, "requirement_id"),
-    "S5_validation_and_qa/library_summary.csv": (10, "object_type"),
+    "S3_methodatom_traceability/adapter_definitions.csv": (9, "adapter_id"),
+    "S3_methodatom_traceability/flow_slot_contracts.csv": (22, "slot_id"),
+    "S3_methodatom_traceability/templates.csv": (8, "template_id"),
+    "S3_methodatom_traceability/atom_evidence_links.csv": (2108, "link_id"),
+    "S4_risk_and_reporting_rules/risk_rule_candidates.csv": (17, "rule_id"),
+    "S4_risk_and_reporting_rules/reporting_requirements.csv": (13, "requirement_id"),
+    "S5_validation_and_qa/library_summary.csv": (9, "object_type"),
+}
+
+ALLOWED_EXTERNAL_SOURCE_IDS = {
+    "SRC_NIRS_SPM_USER_GUIDE_V4",
 }
 
 JSON_FILES = (
@@ -79,7 +83,7 @@ def main() -> int:
     sources = read_csv("S3_methodatom_traceability/sources.csv")
     source_ids = {row["source_id"] for row in sources}
     links = read_csv("S3_methodatom_traceability/atom_evidence_links.csv")
-    missing_sources = sorted({row["source_id"] for row in links} - source_ids)
+    missing_sources = sorted({row["source_id"] for row in links} - source_ids - ALLOWED_EXTERNAL_SOURCE_IDS)
     if missing_sources:
         errors.append(f"atom_evidence_links.csv: {len(missing_sources)} unknown source_id values")
 
@@ -112,6 +116,8 @@ def main() -> int:
     print(f"- Runtime sources: {len(sources)}")
     print(f"- AtomEvidenceLinks: {len(links)}")
     print("- Source-link foreign keys: valid")
+    if ALLOWED_EXTERNAL_SOURCE_IDS:
+        print(f"- Allowed external method references: {len(ALLOWED_EXTERNAL_SOURCE_IDS)}")
     print("- Private absolute paths: none detected")
     return 0
 

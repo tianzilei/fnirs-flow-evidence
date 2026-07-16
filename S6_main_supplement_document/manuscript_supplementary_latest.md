@@ -1,10 +1,10 @@
 # Supplementary material for fnirs-flow
 
-**Manuscript:** fnirs-flow: An evidence-informed framework for auditable and reproducible fNIRS workflow design  
-**Evidence snapshot:** fnirs-flow-evidence 2.1.0, 2026-07-12  
-**Evidence repository:** <https://github.com/tianzilei/fnirs-flow-evidence>  
-**Software repository:** <https://github.com/tianzilei/fnirs-flow>  
-**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
+**Manuscript:** fnirs-flow: An evidence-informed framework for auditable and reproducible fNIRS workflow design
+**Evidence snapshot:** fnirs-flow-evidence 2.0.0, 2026-07-16
+**Evidence repository:** <https://github.com/tianzilei/fnirs-flow-evidence>
+**Software repository:** <https://github.com/tianzilei/fnirs-flow>
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 **Archived release DOI:** pending
 
 ## Supplementary overview
@@ -28,20 +28,19 @@ Literature frequency was not treated as evidence for a universal default. Parame
 
 ### S1.2 Public source index
 
-The public runtime source index contains 1,638 rows. Public DOI, PubMed, or PMC locators replace local extraction paths.
+The public runtime source index contains 1,637 rows. Public DOI, PubMed, or PMC locators replace local extraction paths.
 
 | Content level | Rows |
 |---|---:|
 | Full text used during development | 1,630 |
 | Metadata only | 7 |
-| Unspecified | 1 |
-| **Total** | **1,638** |
+| **Total** | **1,637** |
 
 The source index is a runtime provenance table rather than a publication-quality bibliography. Some records retain incomplete title or year metadata but can be resolved through PMID, PMCID, or DOI identifiers.
 
 ### S1.3 Search and screening boundary
 
-The development evidence base was PubMed-centered. A record-level audit of the 10 core development CSV tables counted 16,997 rows. An earlier status report stated 17,882 rows, but the per-table counts in that report sum to 16,997; the public count audit therefore treats 17,882 as an arithmetic/reporting error. The runtime synchronization snapshot contains 1,638 source rows, compared with 1,637 source and study rows in the development extraction tables. These denominators refer to different synchronized objects and are reported separately.
+The development evidence base was PubMed-centered. A record-level audit of the 10 core development CSV tables counted 16,997 rows. An earlier status report stated 17,882 rows, but the per-table counts in that report sum to 16,997; the public count audit therefore treats 17,882 as an arithmetic/reporting error. The runtime synchronization snapshot contains 1,637 source rows and is reported separately from the complete row count of the development extraction tables.
 
 The repository contains the exact 2026-07-06 PubMed module queries, search URLs, module counts, and a 151-record screening-decision summary. It does not contain a complete full-text exclusion table or finalized PRISMA flow and therefore cannot support claims of exhaustive literature coverage or a completed systematic review. `S1_search_and_screening/neuroimage_toolbox_software_PMID.csv` is a 15-record comparator corpus used to examine NeuroImage software-paper conventions, not a systematic review of neuroimaging software.
 
@@ -91,25 +90,25 @@ The schema includes fields for machine-readable workflow reconstruction, includi
 
 | Object type | Public file | Rows | Ready | Needs attention | Blocked |
 |---|---|---:|---:|---:|---:|
-| Sources | `S3_methodatom_traceability/sources.csv` | 1,638 | 1,638 | 0 | 0 |
-| MethodAtoms | `S3_methodatom_traceability/method_atoms.csv` | 96 | 96 | 0 | 0 |
+| Sources | `S3_methodatom_traceability/sources.csv` | 1,637 | 1,637 | 0 | 0 |
+| MethodAtoms | `S3_methodatom_traceability/method_atoms.csv` | 114 | 114 | 0 | 0 |
 | ParameterCandidates | `S3_methodatom_traceability/parameter_candidates.csv` | 562 | 562 | 0 | 0 |
-| AdapterDefinitions | `S3_methodatom_traceability/adapter_definitions.csv` | 6 | 6 | 0 | 0 |
-| FlowSlotContracts | `S3_methodatom_traceability/flow_slot_contracts.csv` | 45 | 45 | 0 | 0 |
-| FlowTemplates | `S3_methodatom_traceability/templates.csv` | 5 | 4 | 1 | 0 |
-| AtomEvidenceLinks | `S3_methodatom_traceability/atom_evidence_links.csv` | 3,106 | 3,106 | 0 | 0 |
-| RiskRuleCandidates | `S4_risk_and_reporting_rules/risk_rule_candidates.csv` | 13 | 13 | 0 | 0 |
-| ReportingRequirements | `S4_risk_and_reporting_rules/reporting_requirements.csv` | 16 | 16 | 0 | 0 |
+| AdapterDefinitions | `S3_methodatom_traceability/adapter_definitions.csv` | 9 | 9 | 0 | 0 |
+| FlowSlotContracts | `S3_methodatom_traceability/flow_slot_contracts.csv` | 22 | 22 | 0 | 0 |
+| FlowTemplates | `S3_methodatom_traceability/templates.csv` | 8 | 2 | 6 | 0 |
+| AtomEvidenceLinks | `S3_methodatom_traceability/atom_evidence_links.csv` | 2,108 | 2,108 | 0 | 0 |
+| RiskRuleCandidates | `S4_risk_and_reporting_rules/risk_rule_candidates.csv` | 17 | 17 | 0 | 0 |
+| ReportingRequirements | `S4_risk_and_reporting_rules/reporting_requirements.csv` | 13 | 13 | 0 | 0 |
 
 ### S3.2 MethodAtom domains
 
-The 96 MethodAtoms comprise 54 analysis, 19 deep-learning, 14 preprocessing, 2 data-import, 2 quality-control, 2 machine-learning, 1 physiology, 1 reporting, and 1 export object.
+The 114 MethodAtoms comprise 62 analysis, 20 preprocessing, 19 deep-learning, 3 quality-control, 3 machine-learning, 2 data-import, 2 simulation, 1 physiology, 1 reporting, and 1 export object.
 
 ### S3.3 Evidence linkage
 
-The snapshot contains 3,106 AtomEvidenceLinks. Each row includes an evidence reference, target type and identifier, evidence use, confidence, source identifier, and short quote or summary. All link-level `source_id` values resolve to the public runtime source index.
+The snapshot contains 2,108 AtomEvidenceLinks. Each row includes an evidence reference, target type and identifier, evidence use, confidence, source identifier, and short quote or summary. Link-level `source_id` values resolve to the public runtime source index, except for one explicitly allowed external NIRS-SPM user-guide reference used by the spatial-registration MethodAtom.
 
-Direct-link coverage is not uniform. The QA report records direct `ATOM_*` target links for 33 synthesized MethodAtoms. MethodAtoms without a direct target row retain provenance through the `evidence_refs` field in `method_atoms.csv`. This fallback is a traceability mechanism, not equivalent to a manually adjudicated one-to-one evidence link.
+Direct-link coverage is not uniform. MethodAtoms without a direct target row retain provenance through the `evidence_refs` field in `method_atoms.csv`. This fallback is a traceability mechanism, not equivalent to a manually adjudicated one-to-one evidence link.
 
 ### S3.4 ParameterCandidate boundary
 
@@ -129,8 +128,8 @@ The versioned manifest and QA report are provided in `S5_validation_and_qa/`. Th
 |---|---:|
 | Errors | 0 |
 | Warnings | 1 |
-| Runtime-synchronized MethodAtoms | 96 |
-| Runtime-synchronized evidence links | 3,106 |
+| Runtime-synchronized MethodAtoms | 114 |
+| Runtime-synchronized evidence links | 2,108 |
 
 The warning concerns expert review before ParameterCandidate promotion. Structural QA checks object counts, identifier uniqueness, readiness fields, evidence-link availability, and runtime synchronization. It does not validate the scientific optimality of parameter values or replace source-level expert review.
 
@@ -148,7 +147,7 @@ The two repositories should be cited with version-specific release identifiers. 
 
 ## S7. Limitations
 
-This evidence snapshot has five principal limitations. First, the evidence base is PubMed-centered and is not an exhaustive survey of fNIRS methodology. Second, the public snapshot omits the full 10-table development extraction corpus. Third, some runtime source records contain incomplete bibliographic metadata even though a PMID, PMCID, or DOI remains available. Fourth, only 33 synthesized MethodAtoms have direct `ATOM_*` target rows; other MethodAtoms use `evidence_refs` fallback provenance. Fifth, candidate parameters and rules require expert review before use as authoritative defaults or universal recommendations.
+This evidence snapshot has five principal limitations. First, the evidence base is PubMed-centered and is not an exhaustive survey of fNIRS methodology. Second, the public snapshot omits the full 10-table development extraction corpus. Third, some runtime source records contain incomplete bibliographic metadata even though a PMID, PMCID, or DOI remains available. Fourth, direct MethodAtom evidence-link coverage is not uniform; some MethodAtoms use `evidence_refs` fallback provenance, and one NIRS-SPM method atom also cites an external software manual. Fifth, candidate parameters and rules require expert review before use as authoritative defaults or universal recommendations.
 
 These limitations constrain the supported interpretation to software-object provenance and runtime traceability. The package is not a meta-analysis, a method-ranking study, or proof that any listed pipeline is optimal.
 

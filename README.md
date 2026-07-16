@@ -4,8 +4,8 @@ Public evidence snapshot supporting the manuscript **“fnirs-flow: An evidence-
 
 - Evidence repository: <https://github.com/tianzilei/fnirs-flow-evidence>
 - Software repository: <https://github.com/tianzilei/fnirs-flow>
-- Evidence-library version: `2.1.0`
-- Snapshot date: 2026-07-12
+- Evidence-library version: `2.0.0`
+- Snapshot date: 2026-07-16
 
 ## Scope
 
@@ -44,15 +44,15 @@ shasum -a 256 -c MANIFEST.sha256
 
 | Object | Rows |
 |---|---:|
-| Runtime sources | 1,638 |
-| MethodAtoms | 96 |
+| Runtime sources | 1,637 |
+| MethodAtoms | 114 |
 | ParameterCandidates | 562 |
-| AdapterDefinitions | 6 |
-| FlowSlotContracts | 45 |
-| RiskRuleCandidates | 13 |
-| ReportingRequirements | 16 |
-| FlowTemplates | 5 |
-| AtomEvidenceLinks | 3,106 |
+| AdapterDefinitions | 9 |
+| FlowSlotContracts | 22 |
+| RiskRuleCandidates | 17 |
+| ReportingRequirements | 13 |
+| FlowTemplates | 8 |
+| AtomEvidenceLinks | 2,108 |
 
 The QA report records one interpretive warning: parameter candidates require manual expert review before promotion to defaults.
 
@@ -65,7 +65,7 @@ To inspect the support for a MethodAtom:
 3. Resolve the link's `source_id` in `S3_methodatom_traceability/sources.csv`.
 4. Use the DOI, PMID, PMCID, or `source_path_or_url` field to inspect the public bibliographic record.
 
-Only 33 synthesized MethodAtoms have direct `ATOM_*` target rows in `atom_evidence_links.csv`. Other MethodAtoms retain provenance through the `evidence_refs` field. This distinction is preserved in the QA report and must not be described as uniform direct-link coverage.
+The v2.0.0 snapshot records method-atom evidence links directly where available and also retains fallback provenance through the `evidence_refs` field. One NIRS-SPM spatial-registration atom uses an external software-manual reference in addition to the indexed spatial-registration review; this external manual is reported separately rather than counted as a PubMed source row.
 
 ## Public-release boundaries
 
@@ -83,4 +83,4 @@ Except where otherwise noted, original evidence tables, schemas, documentation, 
 
 Recommended attribution:
 
-> fnirs-flow-evidence contributors (2026). fnirs-flow-evidence, version 2.1.0. https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.
+> fnirs-flow-evidence contributors (2026). fnirs-flow-evidence, version 2.0.0. https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.

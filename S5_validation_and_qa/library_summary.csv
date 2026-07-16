@@ -1,11 +1,10 @@
 object_type,file,rows,unique_ids,ready,needs_attention,blocked,evidence_linked,review_required,notes
-sources,sources.csv,1638,1638,1638,0,0,1638,0,1630 full_text sources
-method_atoms,method_atoms.csv,96,96,96,0,0,33,96,Synchronized to fnirs_flow.registry.methodatom_lib and loaded as evidence-derived built-in templates
-parameter_candidates,parameter_candidates.csv,562,562,562,0,0,562,0,"Parameter candidates remain provenance records, not automatic defaults"
-adapter_definitions,adapter_definitions.csv,6,6,6,0,0,0,0,Schema transformation adapters
-flow_slot_contracts,flow_slot_contracts.csv,45,45,45,0,0,45,0,Flow slot contracts for synthesized atoms
-risk_rule_candidates,risk_rule_candidates.csv,13,13,13,0,0,13,8,Candidate validation rules
-reporting_requirements,reporting_requirements.csv,16,16,16,0,0,16,0,Reporting checklist candidates
-templates,templates.csv,5,5,4,1,0,5,0,Scenario templates
-atom_evidence_links,atom_evidence_links.csv,3106,3106,3106,0,0,3106,0,Links cover 33 synthesized ATOM_* targets
-runtime_method_atom_templates,fnirs_flow/registry/methodatom_lib/method_atoms.csv,96,96,96,0,0,33,96,Loaded by fnirs_flow.registry.methodatom_library
+sources,sources.csv,1637,1637,1637,0,0,0,0,All extracted papers included
+method_atoms,method_atoms.csv,114,114,114,0,0,114,0,"Canonical: 0, Variants: 0"
+parameter_candidates,parameter_candidates.csv,562,562,562,0,0,562,0,"Deduplicated by (parameter_name, value); all promote_to_default='no'"
+adapter_definitions,adapter_definitions.csv,9,9,9,0,0,0,0,Schema transformation adapters
+flow_slot_contracts,flow_slot_contracts.csv,22,22,22,0,0,0,0,Consolidated P0 slot contracts
+risk_rule_candidates,risk_rule_candidates.csv,17,17,17,0,0,0,15,Deduplicated by condition
+reporting_requirements,reporting_requirements.csv,13,13,13,0,0,0,0,Deduplicated by requirement text
+templates,templates.csv,8,8,2,6,0,0,0,4 scenario templates
+atom_evidence_links,atom_evidence_links.csv,2108,2108,2108,0,0,2108,0,Evidence links from extraction quotes
