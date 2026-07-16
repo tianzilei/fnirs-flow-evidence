@@ -11,6 +11,7 @@ The following materials were incorporated into the public snapshot:
 - A sanitized download audit derived from `outputs/organized/summary.json`, `live_status.json`, CSV manifests, and the physical HTML-file count.
 - A record-level count audit for the 10 core extraction tables.
 - The curated MethodAtom runtime library, evidence links, candidate risks, reporting requirements, and QA outputs from `outputs/methodatom_library/`.
+- A sanitized task-GLM execution snapshot archive in `release_assets/`. This archive preserves the selected five-run execution evidence without raw SNIRF files or machine-local paths.
 
 ## Excluded
 
@@ -27,4 +28,4 @@ The following materials were incorporated into the public snapshot:
 
 ## Release rule
 
-When execution evidence is added, it should come from one immutable run and include the exact flow, software version, data hashes, sanitized run table, execution summary, artifact manifest, provenance log, and source data used for every manuscript table and figure. All manuscript numbers must be generated from that same run.
+When execution evidence is added, it should come from one immutable run and include the exact flow, software version, data hashes, sanitized run table, execution summary, artifact manifest, provenance log, and source data used for every manuscript table and figure. All manuscript numbers must be generated from that same run. The `release_assets/fnirs-flow-task-glm-execution-snapshot-v1.2.0-20260716.zip` archive is prepared for attachment to the current GitHub Release without creating a new tag.

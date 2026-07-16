@@ -36,6 +36,7 @@ shasum -a 256 -c MANIFEST.sha256
 | `S4_risk_and_reporting_rules/` | Candidate risk rules and reporting requirements |
 | `S5_validation_and_qa/` | Versioned manifest, object counts, and QA report |
 | `S6_main_supplement_document/` | Narrative supplementary document |
+| `release_assets/` | Sanitized archive assets prepared for attachment to the current GitHub Release |
 | `validation/` | Read-only integrity and privacy checks for the public snapshot |
 
 `OUTPUTS_SELECTION.md` records which development outputs were incorporated or excluded and why.
@@ -75,7 +76,7 @@ The runtime source index is included, but the complete 10-table extraction corpu
 
 ## Citation and archiving
 
-Until an archived release DOI is available, cite the repository URL and the exact Git commit used. After Zenodo archiving, replace the pending DOI note in the manuscript and supplement with the version-specific DOI.
+Until an archived release DOI is available, cite the repository URL, the exact Git commit used, and any GitHub Release asset names used for execution evidence. After Zenodo archiving, replace the pending DOI note in the manuscript and supplement with the version-specific DOI.
 
 ## Licensing
 
