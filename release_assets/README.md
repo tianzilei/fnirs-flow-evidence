@@ -7,6 +7,7 @@ This directory contains release-ready archive assets that can be attached to the
 - Asset: `fnirs-flow-task-glm-execution-snapshot-v1.2.0-20260716.zip`
 - Checksum: `fnirs-flow-task-glm-execution-snapshot-v1.2.0-20260716.zip.sha256`
 - Software release: `tianzilei/fnirs-flow` tag `v1.2.0`
+- Software commit: `8180d124c3f0e6ed69829a6c6104ac22c51e4354`
 - Public dataset: BIDS-NIRS-Tapping, DOI `10.5281/zenodo.5529797`
 
 The archive freezes the five-run task-GLM execution snapshot used by the manuscript-facing execution-evidence package. It includes compile artifacts, execution summaries, source-data CSV files, and generated reviewer/reproducibility/submission packages. It does not redistribute raw SNIRF files.

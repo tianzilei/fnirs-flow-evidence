@@ -4,6 +4,8 @@
 **Evidence snapshot:** fnirs-flow-evidence 2.0.0, 2026-07-16
 **Evidence repository:** <https://github.com/tianzilei/fnirs-flow-evidence>
 **Software repository:** <https://github.com/tianzilei/fnirs-flow>
+**Software commit used for the v1.2.0 execution snapshot:** `8180d124c3f0e6ed69829a6c6104ac22c51e4354`
+**Current software repository version checked:** v1.2.1, commit `8b3a3cd94e928f5c076d63dbebb79bb75d5d5f5b`
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 **Archived release DOI:** pending
 
@@ -106,7 +108,7 @@ The 114 MethodAtoms comprise 62 analysis, 20 preprocessing, 19 deep-learning, 3 
 
 ### S3.3 Evidence linkage
 
-The snapshot contains 2,108 AtomEvidenceLinks. Each row includes an evidence reference, target type and identifier, evidence use, confidence, source identifier, and short quote or summary. Link-level `source_id` values resolve to the public runtime source index, except for one explicitly allowed external NIRS-SPM user-guide reference used by the spatial-registration MethodAtom.
+The evidence snapshot contains 2,108 AtomEvidenceLinks. Each row includes an evidence reference, target type and identifier, evidence use, confidence, source identifier, and short quote or summary. Link-level `source_id` values resolve to the public runtime source index, except for one explicitly allowed external NIRS-SPM user-guide reference used by the spatial-registration MethodAtom. The current software checkout's bundled `atom_evidence_links.csv` contains 3,108 data rows; the evidence snapshot and current code checkout therefore represent related but non-identical snapshots and should not be treated as byte-identical exports.
 
 Direct-link coverage is not uniform. MethodAtoms without a direct target row retain provenance through the `evidence_refs` field in `method_atoms.csv`. This fallback is a traceability mechanism, not equivalent to a manually adjudicated one-to-one evidence link.
 
@@ -128,8 +130,8 @@ The versioned manifest and QA report are provided in `S5_validation_and_qa/`. Th
 |---|---:|
 | Errors | 0 |
 | Warnings | 1 |
-| Runtime-synchronized MethodAtoms | 114 |
-| Runtime-synchronized evidence links | 2,108 |
+| Evidence-snapshot MethodAtoms | 114 |
+| Evidence-snapshot links | 2,108 |
 
 The warning concerns expert review before ParameterCandidate promotion. Structural QA checks object counts, identifier uniqueness, readiness fields, evidence-link availability, and runtime synchronization. It does not validate the scientific optimality of parameter values or replace source-level expert review.
 
@@ -141,9 +143,9 @@ python validation/validate_evidence.py
 
 ## S6. Relationship to the software repository
 
-The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. The software repository contains the runtime copies of the MethodAtom library and the loader that exposes them to fnirs-flow. This evidence repository contains the public traceability snapshot and narrative supplement.
+The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. The v1.2.0 commit identified above is the software state used for the five-run execution asset; the current v1.2.1 repository was checked separately for implementation and release-state changes. The software repository contains runtime copies of the MethodAtom library and the loader that exposes them to fnirs-flow, while this evidence repository contains the public v2.0.0 traceability snapshot and narrative supplement. The two repositories should not be assumed to contain byte-identical CSV exports.
 
-The two repositories should be cited with version-specific release identifiers. Until an archive DOI is assigned, the manuscript should report the repository URLs and exact Git commits. A Zenodo DOI should replace the pending archive field after release archiving.
+The two repositories should be cited with version-specific release identifiers. The reported five-run execution is pinned to the v1.2.0 asset and software commit above. The v1.2.1 process-backend and release-gate changes were not part of that execution snapshot. Until an archive DOI is assigned, the manuscript should report the repository URLs and exact Git commits. A Zenodo DOI should replace the pending archive field after release archiving.
 
 ## S7. Limitations
 
@@ -162,4 +164,4 @@ These limitations constrain the supported interpretation to software-object prov
 - [x] Repository licensed under CC BY 4.0, with third-party scope limitations stated.
 - [ ] Versioned GitHub release created.
 - [ ] Zenodo archive DOI assigned and inserted into the manuscript and supplement.
-- [ ] Main manuscript synchronized to the evidence snapshot and software release versions.
+- [x] Main manuscript synchronized to the evidence snapshot and software release versions.
