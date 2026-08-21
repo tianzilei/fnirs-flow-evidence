@@ -1,0 +1,41 @@
+{
+  "title": "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods",
+  "description": "A versioned public archive of source identifiers, evidence-linked fNIRS workflow objects, candidate parameters, risk and reporting rules, validation records, and portable execution evidence generated with fnirs-flow.",
+  "creators": [
+    {
+      "name": "Tian, Zilei",
+      "orcid": "0000-0002-6897-8473",
+      "affiliation": "Chengdu University of Traditional Chinese Medicine, No. 1166 Liutai Avenue, Wenjiang District, Chengdu 611137, Sichuan, China"
+    }
+  ],
+  "version": "2.1.0",
+  "publication_date": "2026-08-21",
+  "license": "cc-by-4.0",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "keywords": [
+    "fNIRS",
+    "functional near-infrared spectroscopy",
+    "evidence traceability",
+    "reproducibility",
+    "workflow provenance",
+    "MethodAtom"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/tianzilei/fnirs-flow",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.5529797",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds007738.v1.0.0",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}

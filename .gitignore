@@ -5,3 +5,5 @@ __pycache__/
 .pytest_cache/
 .tmp/
 *.zip
+!release_assets/fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip
+!release_assets/ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip

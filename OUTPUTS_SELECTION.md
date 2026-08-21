@@ -12,6 +12,15 @@ The following materials were incorporated into the public snapshot:
 - A record-level count audit for the 10 core extraction tables.
 - The curated MethodAtom runtime library, evidence links, candidate risks, reporting requirements, and QA outputs from `outputs/methodatom_library/`.
 - A sanitized task-GLM execution snapshot archive in `release_assets/`. This archive preserves the selected five-run execution evidence without raw SNIRF files or machine-local paths.
+- A fresh v1.2.3 five-run task-GLM execution archive with run outputs,
+  provenance, verified package profiles, input inventory, and exact public
+  wheel/release identity.
+- A v1.2.3 reproducibility-profile `.fnirsflow.zip` for OpenNeuro ds007738.
+  It records 1,024 discovered files and 223 BIDS runs through portable
+  `external-data://ds007738/` URIs without redistributing the 40 GB dataset.
+- Versioned execution source-data tables derived from the v1.2.3
+  execution archive, including run-level QC, GLM, pipeline, and explicit
+  artifact-record counts.
 
 ## Excluded
 
@@ -21,11 +30,17 @@ The following materials were incorporated into the public snapshot:
 | `outputs/PDF2MD0708/`, `outputs/PDF2MD0709/` | OCR-derived or converted article text may contain copyrighted full text. |
 | `outputs/NeuroImage_toolbox_software_studies/` | Contains OCR-derived article content; only the bibliographic comparator CSV is retained. |
 | Full `outputs/literature_extraction/` tables | The source and evidence tables contain development paths and longer excerpts that require a separate public-release transformation. The verified row-count audit is included instead. |
-| `outputs/evidence_run/` | This execution snapshot differs from the numerical snapshot currently cited by the manuscript in GLM degrees of freedom and condition/contrast definitions. It should be archived only after the manuscript and execution snapshot are reconciled. |
+| `outputs/evidence_run/` | Superseded execution snapshot with different GLM degrees of freedom and condition/contrast definitions; excluded in favor of the canonical v1.2.3 archive. |
 | `outputs/demo_*`, `outputs/compiled_flow/`, `outputs/acceptance/` | Intermediate or overlapping compilation snapshots that do not add evidence beyond a selected, versioned execution package. |
-| `outputs/local_tapping_analysis/` | Exploratory analysis outputs are not part of the manuscript's currently defined evidence snapshot. |
-| `outputs/skills/` | Tooling archives are development artifacts, not manuscript evidence. |
+| `outputs/local_tapping_analysis/` | Exploratory analysis outputs are outside the defined evidence-release scope. |
+| `outputs/skills/` | Tooling archives are development artifacts, not evidence records. |
 
 ## Release rule
 
-When execution evidence is added, it should come from one immutable run and include the exact flow, software version, data hashes, sanitized run table, execution summary, artifact manifest, provenance log, and source data used for every manuscript table and figure. All manuscript numbers must be generated from that same run. The `release_assets/fnirs-flow-task-glm-execution-snapshot-v1.2.0-20260716.zip` archive is prepared for attachment to the current GitHub Release without creating a new tag.
+Canonical execution evidence must come from one immutable execution
+archive and include the exact flow, software version, portable input inventory,
+run table, execution summary, artifact manifest, provenance log, and source
+data used for reported metrics and visualizations. The v1.2.3 five-run snapshot is the
+current canonical execution evidence. Its source data distinguish manifest
+records, file-backed records, and in-memory records. The v1.2.0 snapshot is
+historical release material and must not be mixed with v1.2.3 numerical claims.

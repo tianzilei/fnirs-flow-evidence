@@ -1,15 +1,55 @@
 # Release assets
 
-This directory contains release-ready archive assets that can be attached to the current GitHub Release without creating a new tag.
+This directory contains versioned execution and reproducibility archive assets.
 
-## Task-GLM execution snapshot
+## Canonical v1.2.3 five-run Task-GLM execution snapshot
+
+- Asset: `fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip`
+- Software release: `tianzilei/fnirs-flow` tag `v1.2.3`
+- Public dataset: BIDS-NIRS-Tapping, DOI `10.5281/zenodo.5529797`
+- Result: 5 total, 5 successful, 0 failed, 0 skipped
+- Completed steps: 11 per run
+- Design: 3 conditions and 1 contrast (`bilateral_tapping_vs_control`)
+
+This is a fresh execution from the public v1.2.3 wheel. It contains the
+compiled flow, portable input inventory, five-run outputs and logs, provenance,
+dependency versions, and verified package profiles. Raw SNIRF files are not
+duplicated.
+
+The artifact manifest contains 105 records across the five runs. Of these, 55
+have persistent `project://` URIs and 50 represent in-memory results. Thus each
+run contributes 21 manifest records: 11 file-backed records and 10 in-memory
+records. These are manifest-record counts, not a claim that 105 files were
+written. No ROI summary was produced because ROI mapping was not configured.
+
+Source-data tables derived from this archive are stored in
+`../execution_evidence/v1.2.3/source_data/`. Run
+`python validation/validate_execution_evidence.py` from the repository root to
+cross-check the tables against the archive.
+
+## ds007738 fnirs-flow archive
+
+- Asset: `ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip`
+- Software release: `tianzilei/fnirs-flow` tag `v1.2.3`
+- Dataset: OpenNeuro ds007738 v1.0.0, DOI
+  `10.18112/openneuro.ds007738.v1.0.0`, CC0
+- Inventory discovered: 1,024 files and 223 BIDS runs
+
+This reproducibility-profile `.fnirsflow.zip` stores the ds007738 covert-GLM
+flow, plan, execution DAG, risk and reporting outputs, and a portable
+`external-data://ds007738/` manifest. It does not copy the 40,309,234,988-byte
+source dataset. Importing it with v1.2.3 and binding the local ds007738 root
+passed package integrity and relink checks with zero quarantined files.
+
+## Historical v1.2.0 snapshot
 
 - Asset: `fnirs-flow-task-glm-execution-snapshot-v1.2.0-20260716.zip`
-- Checksum: `fnirs-flow-task-glm-execution-snapshot-v1.2.0-20260716.zip.sha256`
 - Software release: `tianzilei/fnirs-flow` tag `v1.2.0`
-- Software commit: `8180d124c3f0e6ed69829a6c6104ac22c51e4354`
 - Public dataset: BIDS-NIRS-Tapping, DOI `10.5281/zenodo.5529797`
 
-The archive freezes the five-run task-GLM execution snapshot used by the manuscript-facing execution-evidence package. It includes compile artifacts, execution summaries, source-data CSV files, and generated reviewer/reproducibility/submission packages. It does not redistribute raw SNIRF files.
+The archive freezes an earlier five-run task-GLM execution snapshot. It is
+retained only as historical release material, is not part of the canonical
+v2.1.0 execution evidence, and must not be combined with the v1.2.3 source-data
+tables. It does not redistribute raw SNIRF files.
 
-All dataset paths inside `compiled/data_manifest.json` and `compiled/run_table.csv` were sanitized before packaging. Machine-local paths were replaced with `dataset://bids-nirs-tapping/...` URIs and dataset-relative paths. The archive also contains `SANITIZED_RELEASE_MANIFEST.sha256` for the files inside the payload.
+All dataset paths inside that archive were sanitized before packaging.

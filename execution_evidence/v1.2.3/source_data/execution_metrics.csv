@@ -1,0 +1,22 @@
+metric,value,unit,definition
+software_release,v1.2.3,release,fnirs-flow release used for execution
+total_runs,5,runs,SNIRF runs submitted
+successful_runs,5,runs,Runs with completed status
+failed_runs,0,runs,Runs with failed status
+skipped_runs,0,runs,Runs skipped at batch level
+completed_steps_per_run,11,steps,Completed analytical or output steps per run
+manifest_records_total,105,records,All artifact-manifest records
+file_backed_records_total,55,records,Manifest records with persistent project URIs
+in_memory_records_total,50,records,Manifest records without persistent URIs
+manifest_records_per_run,21,records,All artifact-manifest records per run
+file_backed_records_per_run,11,records,File-backed manifest records per run
+in_memory_records_per_run,10,records,In-memory manifest records per run
+channels_per_run,56,channels,Imported channels per run
+sampling_frequency,7.8125,Hz,Imported sampling frequency
+sci_mean_min,0.661168017108282,SCI,Minimum run-level mean SCI
+sci_mean_max,0.9227539926565507,SCI,Maximum run-level mean SCI
+bad_channels_min,4,channels,Minimum run-level count at SCI threshold 0.8
+bad_channels_max,30,channels,Maximum run-level count at SCI threshold 0.8
+glm_df_min,18822,df,Minimum first-level GLM degrees of freedom
+glm_df_max,23175,df,Maximum first-level GLM degrees of freedom
+roi_summaries,0,summaries,ROI summaries produced without an ROI mapping

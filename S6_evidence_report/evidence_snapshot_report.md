@@ -1,17 +1,16 @@
-# Supplementary material for fnirs-flow
+# fnirs-flow-evidence archive report
 
-**Manuscript:** fnirs-flow: An evidence-informed framework for auditable and reproducible fNIRS workflow design
-**Evidence snapshot:** fnirs-flow-evidence 2.0.0, 2026-07-16
+**Repository release:** fnirs-flow-evidence v2.1.0, 2026-08-21
+**Included evidence-library snapshot:** v2.0.0, 2026-07-16
 **Evidence repository:** <https://github.com/tianzilei/fnirs-flow-evidence>
 **Software repository:** <https://github.com/tianzilei/fnirs-flow>
-**Software commit used for the v1.2.0 execution snapshot:** `8180d124c3f0e6ed69829a6c6104ac22c51e4354`
-**Current software repository version checked:** v1.2.1, commit `8b3a3cd94e928f5c076d63dbebb79bb75d5d5f5b`
+**Software release used for canonical execution evidence:** v1.2.3
+**Historical execution snapshot:** v1.2.0
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
-**Archived release DOI:** pending
 
-## Supplementary overview
+## Archive overview
 
-This supplement documents the public evidence snapshot used to support the manuscript's software-traceability claims. The snapshot connects structured source identifiers to MethodAtoms, ParameterCandidates, FlowSlotContracts, RiskRuleCandidates, ReportingRequirements, templates, and runtime integration metadata. It does not redistribute downloaded articles, publisher full text, or OCR-derived full text.
+This report documents the scope, interpretation, validation, and release boundaries of the public evidence archive. The archive connects structured source identifiers to MethodAtoms, ParameterCandidates, FlowSlotContracts, RiskRuleCandidates, ReportingRequirements, templates, and runtime integration metadata. It also contains versioned execution and reproducibility records. It does not redistribute downloaded articles, publisher full text, OCR-derived full text, or raw research data.
 
 The evidence package supports a bounded claim: fnirs-flow's runtime method objects and candidate rules were derived from structured literature records and retain inspectable provenance identifiers. It does not establish that the literature search was exhaustive, that a parameter is optimal, or that every candidate object has completed expert validation.
 
@@ -114,11 +113,11 @@ Direct-link coverage is not uniform. MethodAtoms without a direct target row ret
 
 ### S3.4 ParameterCandidate boundary
 
-ParameterCandidates record reported or inferred values and configuration options. They remain provenance records rather than automatic defaults. The library QA warning—manual expert review is required before treating parameter candidates as defaults—is therefore an interpretive safeguard, not a structural failure.
+ParameterCandidates record reported or inferred values and configuration options. They remain provenance records rather than automatic defaults. The library QA warning—manual expert review is required before treating parameter candidates as defaults—is an interpretive safeguard, not a structural failure.
 
 ## S4. Candidate risks and reporting requirements
 
-RiskRuleCandidates encode conditions that can trigger workflow warnings, including unspecified QC thresholds, missing motion documentation, unclear physiology handling, absent multiple-comparison control, and ML leakage risks. ReportingRequirements identify information needed to interpret or reproduce a workflow, such as dataset provenance, acquisition metadata, QC rules, preprocessing parameters, GLM specifications, validation units, software versions, and package hashes.
+RiskRuleCandidates encode conditions that can trigger workflow warnings, including unspecified QC thresholds, missing motion documentation, unclear physiology handling, absent multiple-comparison control, and ML leakage risks. ReportingRequirements identify information needed to interpret or reproduce a workflow, such as dataset provenance, acquisition metadata, QC rules, preprocessing parameters, GLM specifications, validation units, and software versions.
 
 These objects are candidate governance rules. A warning identifies an under-specified or potentially risky condition; it does not establish that every workflow satisfying the rule is scientifically valid.
 
@@ -141,11 +140,33 @@ The repository-level command below checks CSV row counts and unique identifiers,
 python validation/validate_evidence.py
 ```
 
-## S6. Relationship to the software repository
+The command below additionally cross-checks the canonical v1.2.3 CSV
+tables against the archived execution outputs:
 
-The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. The v1.2.0 commit identified above is the software state used for the five-run execution asset; the current v1.2.1 repository was checked separately for implementation and release-state changes. The software repository contains runtime copies of the MethodAtom library and the loader that exposes them to fnirs-flow, while this evidence repository contains the public v2.0.0 traceability snapshot and narrative supplement. The two repositories should not be assumed to contain byte-identical CSV exports.
+```bash
+python validation/validate_execution_evidence.py
+```
 
-The two repositories should be cited with version-specific release identifiers. The reported five-run execution is pinned to the v1.2.0 asset and software commit above. The v1.2.1 process-backend and release-gate changes were not part of that execution snapshot. Until an archive DOI is assigned, the manuscript should report the repository URLs and exact Git commits. A Zenodo DOI should replace the pending archive field after release archiving.
+## S6. Execution evidence and relationship to the software repository
+
+The canonical execution evidence is the v1.2.3 five-run
+task-GLM snapshot. All five runs completed, with 11 completed analytical or
+output steps per run. Each run contained 56 channels sampled at 7.8125 Hz. Mean
+SCI ranged from 0.661168 to 0.922754, and the SCI threshold of 0.8 identified
+4–30 bad channels per run. The first-level GLM used three conditions
+(`Tapping/Left`, `Tapping/Right`, and `Control`) and one contrast
+(`bilateral_tapping_vs_control`); degrees of freedom ranged from 18,822 to
+23,175. ROI mapping was not configured, so no ROI summary was produced.
+
+The artifact manifest contains 105 records: 55 file-backed records with
+persistent URIs and 50 in-memory records without persistent URIs. Each run has
+21 records (11 file-backed and 10 in-memory). The source-data tables preserve
+all three counts so that manifest records are not misreported as generated
+files.
+
+The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. The software repository contains runtime copies of the MethodAtom library and the loader that exposes them to fnirs-flow, while this evidence repository contains the public v2.0.0 traceability snapshot, archive report, versioned execution source data, and release assets. The two repositories should not be assumed to contain byte-identical CSV exports.
+
+The v1.2.0 execution archive is historical release material and is not part of the canonical v2.1.0 numerical record. The release-assets directory also contains a v1.2.3 reproducibility-profile `.fnirsflow.zip` for OpenNeuro ds007738. That package represents 1,024 discovered files and 223 BIDS runs with portable external-data URIs; import and relinking succeeded without embedding the 40 GB raw dataset. Repository release v2.1.0, evidence-library snapshot v2.0.0, software release v1.2.3, and exact asset names identify the archived layers independently.
 
 ## S7. Limitations
 
@@ -153,15 +174,12 @@ This evidence snapshot has five principal limitations. First, the evidence base 
 
 These limitations constrain the supported interpretation to software-object provenance and runtime traceability. The package is not a meta-analysis, a method-ranking study, or proof that any listed pipeline is optimal.
 
-## S8. Public-release checklist
+## S8. Release readiness
 
-- [x] Evidence repository URL specified.
-- [x] Software repository URL specified.
-- [x] Local absolute paths removed from the runtime source index.
-- [x] Downloaded and OCR-derived article full text excluded.
-- [x] Object counts and evidence-link foreign keys machine-checkable.
-- [x] ParameterCandidate review boundary stated.
-- [x] Repository licensed under CC BY 4.0, with third-party scope limitations stated.
-- [ ] Versioned GitHub release created.
-- [ ] Zenodo archive DOI assigned and inserted into the manuscript and supplement.
-- [x] Main manuscript synchronized to the evidence snapshot and software release versions.
+Repository and software URLs, component versions, creator metadata, licensing,
+and third-party boundaries are recorded in the release files. Automated checks
+cover object counts, identifier uniqueness, evidence-link foreign keys,
+execution source-data consistency, archive readability, private-path patterns,
+version layers, and release metadata. `RELEASE_CHECKLIST.md` records the
+operational GitHub Release and Zenodo steps, which occur after the immutable
+release commit and tag are created.
