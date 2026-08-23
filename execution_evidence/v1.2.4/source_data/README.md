@@ -14,8 +14,17 @@ v1.2.4 (`aae97c79bcdea3d6668c71e674f1b216898b8459`).
 - `defect_case_results.csv` and `defect_truth_summary.json` record the curated
   26-case regression library. Messages and local paths were excluded from the
   public table.
+- `baseline_summary.json` and `run_level_summary.csv` record terminal-state
+  accounting for all 223 ds007738 SNIRF runs: 55 completed, 156 failed the SCI
+  gate, 11 were preprocessed without usable task events, and one had invalid
+  SNIRF structure.
 
 The 55 completed runs are the subset that passed the execution and QC gates.
 These tables do not establish equivalence for the 168 source runs that did not
 yield a usable GLM, general cross-software equivalence, independent-site
 reproducibility, or speed superiority.
+
+Together, these files support the terminal-state, scaling, all-completed
+operation-comparison, and curated defect/control evidence blocks. The
+operation comparison expands the earlier nine-run stratified audit to all 55
+completed Task-GLM runs.

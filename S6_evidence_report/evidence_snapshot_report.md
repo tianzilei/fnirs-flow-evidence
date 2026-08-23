@@ -1,6 +1,6 @@
 # fnirs-flow-evidence archive report
 
-**Repository release:** fnirs-flow-evidence v2.2.1, 2026-08-23
+**Repository release:** fnirs-flow-evidence v2.2.2, 2026-08-23
 **Included literature evidence-library snapshot:** v2.0.0, 2026-07-16
 **Included runtime MethodAtom snapshot:** fnirs-flow v1.2.4, commit `aae97c7`
 **Evidence repository:** <https://github.com/tianzilei/fnirs-flow-evidence>
@@ -175,7 +175,26 @@ files.
 
 The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. This release preserves both the public v2.0.0 literature traceability snapshot and a versioned, release-sanitized export derived from the runtime MethodAtom library bundled by fnirs-flow v1.2.4. Seven background-only rows replace an inherited placeholder wording with an explicit statement that no method quote was captured; identifiers, targets, and object counts are unchanged. The evidence export and software CSVs are therefore semantically aligned but not byte-identical. These layers have different curation and readiness purposes and should not be conflated.
 
-The v1.2.4 source data record all 55 completed ds007738 Task-GLM runs and 495 operation comparisons, with all comparisons inside `rtol=1e-10` and `atol=1e-12`. They also record 80 completed scaling cells and the curated 26-case defect/control library. The v1.2.0 and v1.2.3 archives remain historical material. Repository release v2.2.1, literature snapshot v2.0.0, runtime/software release v1.2.4, and exact asset names identify the layers independently.
+The v1.2.4 source data record terminal-state accounting for all 223 ds007738 runs, all 55 completed Task-GLM runs, and 495 operation comparisons, with all comparisons inside `rtol=1e-10` and `atol=1e-12`. They also record 80 completed scaling cells and the curated 26-case defect/control library. The v1.2.0 and v1.2.3 archives remain historical material. Repository release v2.2.2, literature snapshot v2.0.0, runtime/software release v1.2.4, and exact asset names identify the layers independently.
+
+### S6.1 Evaluation evidence map
+
+The evaluation combines four complementary evidence blocks while retaining a
+separate interpretation for each. All four are present in the v1.2.4 public
+source-data directory:
+
+| Evidence block | Evidence source | Result | Interpretation boundary |
+|---|---|---|---|
+| Terminal states | `execution_evidence/v1.2.4/source_data/baseline_summary.json` and `run_level_summary.csv` | 223 runs received terminal-state accounting: 55 completed, 156 SCI-gate failures, 11 without usable task events, and 1 invalid SNIRF | Exhaustive run accounting for ds007738 in one environment |
+| Scaling | `execution_evidence/v1.2.4/source_data/scaling_benchmark_summary.csv` and `scaling_benchmark_raw.csv` | All 80 prespecified cells completed; the 55-run median was 258.434 s with one worker and 44.954 s with eight workers | Workload-level repetitions; operating-system cache was not controlled |
+| Operation comparison | `execution_evidence/v1.2.4/source_data/equivalence_summary.json`, `equivalence_results.csv`, and `selected_runs.csv` | All nine operations met tolerance in all 55 completed runs, for 495 run-operation comparisons | Operation-level agreement for completed Task-GLM runs only, not whole-pipeline or cross-software equivalence |
+| Defect/control library | `execution_evidence/v1.2.4/source_data/defect_truth_summary.json` and `defect_case_results.csv` | 18 injected defects and 8 valid controls were classified correctly | Deliberately constructed regression cases, not sensitivity or specificity estimates for unseen defects |
+
+The operation-comparison block expands the earlier nine-run stratified audit
+to every completed Task-GLM run (22 covert, 22 overt, and 11 visualorient). The
+expanded coverage eliminates within-stratum sampling but does not extend
+equivalence claims to the 168 runs that did not yield a usable GLM, other
+datasets, or other software pipelines.
 
 ## S7. Limitations
 

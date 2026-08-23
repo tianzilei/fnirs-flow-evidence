@@ -49,6 +49,11 @@ def main() -> int:
             for info in bundle.infolist():
                 if not info.is_dir() and PRIVATE_PATH.search(bundle.read(info).decode("utf-8-sig", errors="ignore")):
                     errors.append(f"private path detected in archive member {info.filename}")
+            archive_names = set(bundle.namelist())
+            archive_root = "fnirs-flow-v1.2.4-evidence-source-data-20260823/source_data/"
+            for name in ("baseline_summary.json", "run_level_summary.csv"):
+                if archive_root + name not in archive_names:
+                    errors.append(f"v1.2.4 evidence archive is missing source_data/{name}")
     for name, (expected, key) in RUNTIME_TABLES.items():
         table = rows(RUNTIME / name)
         identifiers = [row.get(key, "") for row in table]
@@ -84,6 +89,25 @@ def main() -> int:
     if len(eq_rows) != 495 or not all(row.get("allclose") == "True" for row in eq_rows):
         errors.append("equivalence_results.csv must contain 495 passing comparisons")
 
+    baseline = json.loads((SOURCE / "baseline_summary.json").read_text(encoding="utf-8"))
+    expected_statuses = {
+        "completed": 55,
+        "preprocessed_no_glm": 11,
+        "qc_failed": 156,
+        "data_invalid": 1,
+    }
+    if baseline.get("total_runs") != 223 or baseline.get("status_counts") != expected_statuses:
+        errors.append("baseline summary terminal-state accounting is inconsistent")
+    run_summary = rows(SOURCE / "run_level_summary.csv")
+    status_counts: dict[str, int] = {}
+    for row in run_summary:
+        status = row.get("status", "")
+        status_counts[status] = status_counts.get(status, 0) + 1
+    if len(run_summary) != 223 or status_counts != expected_statuses:
+        errors.append("run-level terminal-state table must contain the expected 223 outcomes")
+    if len({row.get("run_id", "") for row in run_summary}) != 223:
+        errors.append("run-level terminal-state table contains missing or duplicate run IDs")
+
     scaling = rows(SOURCE / "scaling_benchmark_raw.csv")
     if len(scaling) != 80 or not all(row.get("status") == "completed" for row in scaling):
         errors.append("scaling benchmark must contain 80 completed cells")
@@ -118,6 +142,7 @@ def main() -> int:
     print("v1.2.4 evidence validation: PASS")
     print(f"- Software commit: {SOFTWARE_COMMIT}")
     print("- Runtime library: 114 MethodAtoms, 3,244 evidence links")
+    print("- Terminal-state accounting: 223/223 runs")
     print("- Numerical equivalence: 55 runs, 495/495 comparisons within tolerance")
     print("- Scaling: 80/80 cells completed")
     print("- Defect/control library: 18/18 defects and 8/8 controls classified correctly")

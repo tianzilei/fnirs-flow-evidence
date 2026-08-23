@@ -5,7 +5,7 @@ fnirs-flow execution records.
 
 - Evidence repository: <https://github.com/tianzilei/fnirs-flow-evidence>
 - Software repository: <https://github.com/tianzilei/fnirs-flow>
-- Repository release: `v2.2.1`, 2026-08-23
+- Repository release: `v2.2.2`, 2026-08-23
 - Included literature evidence-library snapshot: `v2.0.0`, 2026-07-16
 - Included runtime MethodAtom snapshot: `v1.2.4`, from fnirs-flow commit `aae97c7`
 - Included execution evidence: fnirs-flow `v1.2.4`, 2026-08-23
@@ -78,6 +78,23 @@ runs, 495 tolerance-defined operation comparisons, the post-fix scaling
 benchmark, and the curated defect/control summary. The v1.2.3 and v1.2.0
 archives remain historical layers and are not mixed with the v1.2.4 tables.
 
+## Evaluation claim-to-artifact map
+
+The v1.2.4 execution evidence combines four independently interpreted blocks.
+All source tables are public in `execution_evidence/v1.2.4/source_data/`:
+
+| Evidence block | Public source tables | Supported claim | Boundary |
+|---|---|---|---|
+| Terminal states | `baseline_summary.json`, `run_level_summary.csv` | Terminal states are accounted for all 223 SNIRF runs | Run-level accounting in one dataset and environment |
+| Scaling | `scaling_benchmark_summary.csv`, `scaling_benchmark_raw.csv` | 80 completed workload/worker/repetition cells; 55-run median decreased from 258.434 s to 44.954 s with 1 vs 8 workers | Workload timing with uncontrolled operating-system cache; no universal speed claim |
+| Operation comparison | `equivalence_summary.json`, `equivalence_results.csv`, `selected_runs.csv` | Nine selected operations met tolerance in all 55 completed runs (495 run-operation comparisons) | Covers the completed Task-GLM stratum only; the 168 other runs did not enter equivalence testing |
+| Defect/control library | `defect_truth_summary.json`, `defect_case_results.csv` | All 18 injected defects and eight valid controls were classified correctly | Curated regression library, not a population estimate |
+
+The operation-comparison block replaces the earlier nine-run stratified audit
+with all 55 runs that completed the Task-GLM path. This removes sampling within
+the completed stratum while preserving the stated operation-level,
+tolerance-defined, single-environment boundary.
+
 ## Traceability example
 
 To inspect the support for a MethodAtom:
@@ -97,7 +114,7 @@ The runtime source index is included, but the complete 10-table extraction corpu
 
 ## Citation and archiving
 
-Until an archived release DOI is available, cite repository release v2.2.1 and
+Until an archived release DOI is available, cite repository release v2.2.2 and
 the repository URL. For the new execution results, report fnirs-flow v1.2.4
 and commit `aae97c7`; historical five-run results retain their v1.2.3 asset
 name. `CITATION.cff` and `.zenodo.json`
@@ -110,4 +127,4 @@ Except where otherwise noted, original evidence tables, schemas, documentation, 
 
 Recommended attribution:
 
-> Tian, Z. (2026). fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods (Version 2.2.1). https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.
+> Tian, Z. (2026). fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods (Version 2.2.2). https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.

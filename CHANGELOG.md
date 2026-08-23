@@ -5,6 +5,17 @@ here. The repository release version is distinct from the version of an
 included evidence-library snapshot or the fnirs-flow software release used to
 generate execution records.
 
+## 2.2.2 - 2026-08-23
+
+- Added sanitized `baseline_summary.json` and `run_level_summary.csv` source
+  data for terminal-state accounting across all 223 ds007738 runs.
+- Added an evaluation claim-to-artifact map covering terminal states, scaling,
+  operation-level comparison, and the curated defect/control library.
+- Identified the all-completed comparison scope as 55 Task-GLM runs, nine
+  operations, and 495 tolerance-defined run-operation comparisons.
+- Rebuilt the v1.2.4 public evidence archive to include all four source-data
+  blocks and extended release validation accordingly.
+
 ## 2.2.1 - 2026-08-23
 
 - Clarified that the v1.2.4 runtime evidence export is release-sanitized and

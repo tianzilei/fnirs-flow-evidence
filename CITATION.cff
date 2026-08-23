@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this evidence archive, please cite the versioned release."
 title: "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods"
 type: dataset
-version: "2.2.1"
+version: "2.2.2"
 date-released: "2026-08-23"
 authors:
   - family-names: Tian

@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE_VERSION = "2.2.1"
+RELEASE_VERSION = "2.2.2"
 LIBRARY_VERSION = "2.0.0"
 RUNTIME_VERSION = "1.2.4"
 SOFTWARE_VERSION = "1.2.4"
@@ -36,6 +36,8 @@ REQUIRED_FILES = (
     "execution_evidence/v1.2.3/source_data/qc_run_summary.csv",
     "execution_evidence/v1.2.3/source_data/execution_metrics.csv",
     "execution_evidence/v1.2.4/source_data/equivalence_summary.json",
+    "execution_evidence/v1.2.4/source_data/baseline_summary.json",
+    "execution_evidence/v1.2.4/source_data/run_level_summary.csv",
     "runtime_snapshot/v1.2.4/library_manifest.json",
     "release_assets/fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip",
     "release_assets/ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip",
@@ -90,7 +92,7 @@ def main() -> int:
     creators = zenodo.get("creators", [])
     expected_creator = {"name": ZENODO_CREATOR, "orcid": ORCID, "affiliation": AFFILIATION}
     if zenodo.get("version") != RELEASE_VERSION:
-        errors.append(".zenodo.json: release version is not 2.2.1")
+        errors.append(f".zenodo.json: release version is not {RELEASE_VERSION}")
     if zenodo.get("title") != TITLE:
         errors.append(".zenodo.json: title does not match CITATION.cff")
     if zenodo.get("publication_date") != RELEASE_DATE:
@@ -119,7 +121,7 @@ def main() -> int:
 
     readme = read("README.md")
     for expected, label in (
-        ("Repository release: `v2.2.1`", "repository release"),
+        (f"Repository release: `v{RELEASE_VERSION}`", "repository release"),
         ("Included literature evidence-library snapshot: `v2.0.0`", "library snapshot"),
         ("Included runtime MethodAtom snapshot: `v1.2.4`", "runtime snapshot"),
         ("fnirs-flow `v1.2.4`", "software execution release"),
