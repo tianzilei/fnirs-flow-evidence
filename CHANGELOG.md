@@ -5,6 +5,20 @@ here. The repository release version is distinct from the version of an
 included evidence-library snapshot or the fnirs-flow software release used to
 generate execution records.
 
+## 2.2.0 - 2026-08-23
+
+- Added the `runtime_snapshot/v1.2.4/` export of the MethodAtom, adapter,
+  FlowSlot, risk, reporting, template, and source assets bundled by public
+  fnirs-flow v1.2.4 (`aae97c7`).
+- Added `execution_evidence/v1.2.4/source_data/` with 55-run numerical-
+  equivalence results, scaling benchmark tables, and a curated defect/control
+  summary.
+- Public v1.2.4 source tests passed: 1,287 passed, 13 skipped; all 55
+  completed ds007738 runs and 495 operation comparisons passed the prespecified
+  `rtol=1e-10`, `atol=1e-12` tolerances.
+- The literature evidence snapshot remains v2.0.0; the v1.2.3 five-run assets
+  remain available as historical release material.
+
 ## 2.1.0 - 2026-08-21
 
 - Added the canonical five-run task-GLM execution archive generated with

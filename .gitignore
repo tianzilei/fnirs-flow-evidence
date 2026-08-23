@@ -7,3 +7,4 @@ __pycache__/
 *.zip
 !release_assets/fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip
 !release_assets/ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip
+!release_assets/fnirs-flow-v1.2.4-evidence-source-data-20260823.zip

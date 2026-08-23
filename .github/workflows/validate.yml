@@ -24,3 +24,5 @@ jobs:
         run: python validation/validate_execution_evidence.py
       - name: Validate release metadata and decoupling
         run: python validation/validate_release_metadata.py
+      - name: Validate fnirs-flow v1.2.4 runtime and execution evidence
+        run: python validation/validate_v124_evidence.py

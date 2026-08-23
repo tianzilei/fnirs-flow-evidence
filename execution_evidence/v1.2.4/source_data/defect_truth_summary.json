@@ -1,0 +1,12 @@
+{
+  "n_cases": 26,
+  "defect_cases": 18,
+  "valid_controls": 8,
+  "tp": 18,
+  "fn": 0,
+  "tn": 8,
+  "fp": 0,
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "scope": "curated regression truth library; cases are not a random sample of all possible defects"
+}

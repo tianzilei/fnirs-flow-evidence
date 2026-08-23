@@ -2,6 +2,19 @@
 
 This directory contains versioned execution and reproducibility archive assets.
 
+## v1.2.4 evidence source-data archive
+
+- Asset: `fnirs-flow-v1.2.4-evidence-source-data-20260823.zip`
+- Software release: `tianzilei/fnirs-flow` tag `v1.2.4`, commit `aae97c7`
+- Contents: runtime MethodAtom snapshot plus 55-run equivalence, scaling, and
+  curated defect/control source data
+- Raw SNIRF data included: no
+- SHA-256: `1af7b15af25e1a683ef8b2b0a4c3ec60fa20a124d16aeecbb9141f5e679bb9a9`
+
+This archive is generated from `runtime_snapshot/v1.2.4/` and
+`execution_evidence/v1.2.4/source_data/`. It contains no downloaded articles,
+raw research data, or local absolute paths.
+
 ## Canonical v1.2.3 five-run Task-GLM execution snapshot
 
 - Asset: `fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip`
@@ -48,8 +61,7 @@ passed package integrity and relink checks with zero quarantined files.
 - Public dataset: BIDS-NIRS-Tapping, DOI `10.5281/zenodo.5529797`
 
 The archive freezes an earlier five-run task-GLM execution snapshot. It is
-retained only as historical release material, is not part of the canonical
-v2.1.0 execution evidence, and must not be combined with the v1.2.3 source-data
+retained only as historical release material and must not be combined with the v1.2.3 source-data
 tables. It does not redistribute raw SNIRF files.
 
 All dataset paths inside that archive were sanitized before packaging.

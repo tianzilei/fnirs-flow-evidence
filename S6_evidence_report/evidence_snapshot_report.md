@@ -1,10 +1,12 @@
 # fnirs-flow-evidence archive report
 
-**Repository release:** fnirs-flow-evidence v2.1.0, 2026-08-21
-**Included evidence-library snapshot:** v2.0.0, 2026-07-16
+**Repository release:** fnirs-flow-evidence v2.2.0, 2026-08-23
+**Included literature evidence-library snapshot:** v2.0.0, 2026-07-16
+**Included runtime MethodAtom snapshot:** fnirs-flow v1.2.4, commit `aae97c7`
 **Evidence repository:** <https://github.com/tianzilei/fnirs-flow-evidence>
 **Software repository:** <https://github.com/tianzilei/fnirs-flow>
-**Software release used for canonical execution evidence:** v1.2.3
+**Software release used for the new execution evidence:** v1.2.4
+**Historical five-run execution snapshot:** v1.2.3
 **Historical execution snapshot:** v1.2.0
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
@@ -147,9 +149,16 @@ tables against the archived execution outputs:
 python validation/validate_execution_evidence.py
 ```
 
+The v1.2.4 runtime snapshot, 55-run equivalence results, scaling tables, and
+defect/control summary are checked separately:
+
+```bash
+python validation/validate_v124_evidence.py
+```
+
 ## S6. Execution evidence and relationship to the software repository
 
-The canonical execution evidence is the v1.2.3 five-run
+The historical five-run execution evidence is the v1.2.3
 task-GLM snapshot. All five runs completed, with 11 completed analytical or
 output steps per run. Each run contained 56 channels sampled at 7.8125 Hz. Mean
 SCI ranged from 0.661168 to 0.922754, and the SCI threshold of 0.8 identified
@@ -164,9 +173,9 @@ persistent URIs and 50 in-memory records without persistent URIs. Each run has
 all three counts so that manifest records are not misreported as generated
 files.
 
-The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. The software repository contains runtime copies of the MethodAtom library and the loader that exposes them to fnirs-flow, while this evidence repository contains the public v2.0.0 traceability snapshot, archive report, versioned execution source data, and release assets. The two repositories should not be assumed to contain byte-identical CSV exports.
+The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. This release preserves both the public v2.0.0 literature traceability snapshot and a separate byte-level export of the runtime MethodAtom library bundled by fnirs-flow v1.2.4. These layers have different curation and readiness purposes and should not be conflated.
 
-The v1.2.0 execution archive is historical release material and is not part of the canonical v2.1.0 numerical record. The release-assets directory also contains a v1.2.3 reproducibility-profile `.fnirsflow.zip` for OpenNeuro ds007738. That package represents 1,024 discovered files and 223 BIDS runs with portable external-data URIs; import and relinking succeeded without embedding the 40 GB raw dataset. Repository release v2.1.0, evidence-library snapshot v2.0.0, software release v1.2.3, and exact asset names identify the archived layers independently.
+The v1.2.4 source data record all 55 completed ds007738 Task-GLM runs and 495 operation comparisons, with all comparisons inside `rtol=1e-10` and `atol=1e-12`. They also record 80 completed scaling cells and the curated 26-case defect/control library. The v1.2.0 and v1.2.3 archives remain historical material. Repository release v2.2.0, literature snapshot v2.0.0, runtime/software release v1.2.4, and exact asset names identify the layers independently.
 
 ## S7. Limitations
 

@@ -7,7 +7,8 @@ replace the terms of the related resources listed below.
 ## fnirs-flow
 
 - Repository: <https://github.com/tianzilei/fnirs-flow>
-- Software release used for canonical execution evidence: v1.2.3
+- Software release used for the new runtime and execution evidence: v1.2.4
+- Historical five-run execution release: v1.2.3
 - License: MIT
 
 The execution archive records outputs, environment metadata, and portable
@@ -30,7 +31,8 @@ there.
 - Title: Whole-Head Cocktail Party fNIRS
 - DOI: <https://doi.org/10.18112/openneuro.ds007738.v1.0.0>
 - License reported by the dataset: CC0
-- Use in this archive: portable reproducibility-profile `.fnirsflow.zip`
+- Use in this archive: portable reproducibility-profile `.fnirsflow.zip` and
+  bounded v1.2.4 numerical, scaling, and defect-validation source data
 - Raw data included here: no
 
 The package records 1,024 discovered files and 223 BIDS runs through

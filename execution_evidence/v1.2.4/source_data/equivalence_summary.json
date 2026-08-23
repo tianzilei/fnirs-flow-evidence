@@ -1,0 +1,58 @@
+{
+  "n_runs": 55,
+  "tasks": {
+    "covert": 22,
+    "overt": 22,
+    "visualorient": 11
+  },
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "by_step": {
+    "beer_lambert_isolated": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 0.0
+    },
+    "contrast_vs_mne_nirs": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 9.05478220614847e-19
+    },
+    "filter_vs_mne_raw_fir": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 0.0
+    },
+    "glm_beta_vs_mne_nirs": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 5.637851296924623e-18
+    },
+    "glm_beta_vs_numpy_lstsq": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 3.469446951953614e-18
+    },
+    "hb_after_filter_fir": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 0.0
+    },
+    "optical_density": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 0.0
+    },
+    "sci": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 0.0
+    },
+    "tddr": {
+      "n_runs": 55,
+      "allclose_runs": 55,
+      "max_abs_diff": 0.0
+    }
+  },
+  "scope": "all completed Task-GLM operation and pipeline numerical comparison in one environment"
+}
