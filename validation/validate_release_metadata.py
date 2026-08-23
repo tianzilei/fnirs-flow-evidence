@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE_VERSION = "2.2.0"
+RELEASE_VERSION = "2.2.1"
 LIBRARY_VERSION = "2.0.0"
 RUNTIME_VERSION = "1.2.4"
 SOFTWARE_VERSION = "1.2.4"
@@ -90,7 +90,7 @@ def main() -> int:
     creators = zenodo.get("creators", [])
     expected_creator = {"name": ZENODO_CREATOR, "orcid": ORCID, "affiliation": AFFILIATION}
     if zenodo.get("version") != RELEASE_VERSION:
-        errors.append(".zenodo.json: release version is not 2.2.0")
+        errors.append(".zenodo.json: release version is not 2.2.1")
     if zenodo.get("title") != TITLE:
         errors.append(".zenodo.json: title does not match CITATION.cff")
     if zenodo.get("publication_date") != RELEASE_DATE:
@@ -119,7 +119,7 @@ def main() -> int:
 
     readme = read("README.md")
     for expected, label in (
-        ("Repository release: `v2.2.0`", "repository release"),
+        ("Repository release: `v2.2.1`", "repository release"),
         ("Included literature evidence-library snapshot: `v2.0.0`", "library snapshot"),
         ("Included runtime MethodAtom snapshot: `v1.2.4`", "runtime snapshot"),
         ("fnirs-flow `v1.2.4`", "software execution release"),

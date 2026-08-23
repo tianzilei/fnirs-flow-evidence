@@ -5,6 +5,13 @@ here. The repository release version is distinct from the version of an
 included evidence-library snapshot or the fnirs-flow software release used to
 generate execution records.
 
+## 2.2.1 - 2026-08-23
+
+- Clarified that the v1.2.4 runtime evidence export is release-sanitized and
+  semantically aligned with, but not byte-identical to, the software CSVs.
+- Documented the seven background-only summary substitutions; identifiers,
+  targets, counts, and validation results are unchanged.
+
 ## 2.2.0 - 2026-08-23
 
 - Added the `runtime_snapshot/v1.2.4/` export of the MethodAtom, adapter,

@@ -1,6 +1,6 @@
 # fnirs-flow-evidence archive report
 
-**Repository release:** fnirs-flow-evidence v2.2.0, 2026-08-23
+**Repository release:** fnirs-flow-evidence v2.2.1, 2026-08-23
 **Included literature evidence-library snapshot:** v2.0.0, 2026-07-16
 **Included runtime MethodAtom snapshot:** fnirs-flow v1.2.4, commit `aae97c7`
 **Evidence repository:** <https://github.com/tianzilei/fnirs-flow-evidence>
@@ -173,9 +173,9 @@ persistent URIs and 50 in-memory records without persistent URIs. Each run has
 all three counts so that manifest records are not misreported as generated
 files.
 
-The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. This release preserves both the public v2.0.0 literature traceability snapshot and a separate byte-level export of the runtime MethodAtom library bundled by fnirs-flow v1.2.4. These layers have different curation and readiness purposes and should not be conflated.
+The software implementation is maintained separately at <https://github.com/tianzilei/fnirs-flow>. This release preserves both the public v2.0.0 literature traceability snapshot and a versioned, release-sanitized export derived from the runtime MethodAtom library bundled by fnirs-flow v1.2.4. Seven background-only rows replace an inherited placeholder wording with an explicit statement that no method quote was captured; identifiers, targets, and object counts are unchanged. The evidence export and software CSVs are therefore semantically aligned but not byte-identical. These layers have different curation and readiness purposes and should not be conflated.
 
-The v1.2.4 source data record all 55 completed ds007738 Task-GLM runs and 495 operation comparisons, with all comparisons inside `rtol=1e-10` and `atol=1e-12`. They also record 80 completed scaling cells and the curated 26-case defect/control library. The v1.2.0 and v1.2.3 archives remain historical material. Repository release v2.2.0, literature snapshot v2.0.0, runtime/software release v1.2.4, and exact asset names identify the layers independently.
+The v1.2.4 source data record all 55 completed ds007738 Task-GLM runs and 495 operation comparisons, with all comparisons inside `rtol=1e-10` and `atol=1e-12`. They also record 80 completed scaling cells and the curated 26-case defect/control library. The v1.2.0 and v1.2.3 archives remain historical material. Repository release v2.2.1, literature snapshot v2.0.0, runtime/software release v1.2.4, and exact asset names identify the layers independently.
 
 ## S7. Limitations
 

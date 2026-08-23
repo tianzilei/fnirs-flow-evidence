@@ -5,7 +5,7 @@ fnirs-flow execution records.
 
 - Evidence repository: <https://github.com/tianzilei/fnirs-flow-evidence>
 - Software repository: <https://github.com/tianzilei/fnirs-flow>
-- Repository release: `v2.2.0`, 2026-08-23
+- Repository release: `v2.2.1`, 2026-08-23
 - Included literature evidence-library snapshot: `v2.0.0`, 2026-07-16
 - Included runtime MethodAtom snapshot: `v1.2.4`, from fnirs-flow commit `aae97c7`
 - Included execution evidence: fnirs-flow `v1.2.4`, 2026-08-23
@@ -97,7 +97,7 @@ The runtime source index is included, but the complete 10-table extraction corpu
 
 ## Citation and archiving
 
-Until an archived release DOI is available, cite repository release v2.2.0 and
+Until an archived release DOI is available, cite repository release v2.2.1 and
 the repository URL. For the new execution results, report fnirs-flow v1.2.4
 and commit `aae97c7`; historical five-run results retain their v1.2.3 asset
 name. `CITATION.cff` and `.zenodo.json`
@@ -110,4 +110,4 @@ Except where otherwise noted, original evidence tables, schemas, documentation, 
 
 Recommended attribution:
 
-> Tian, Z. (2026). fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods (Version 2.2.0). https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.
+> Tian, Z. (2026). fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods (Version 2.2.1). https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.

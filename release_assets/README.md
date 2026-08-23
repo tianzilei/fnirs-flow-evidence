@@ -9,7 +9,7 @@ This directory contains versioned execution and reproducibility archive assets.
 - Contents: runtime MethodAtom snapshot plus 55-run equivalence, scaling, and
   curated defect/control source data
 - Raw SNIRF data included: no
-- SHA-256: `1af7b15af25e1a683ef8b2b0a4c3ec60fa20a124d16aeecbb9141f5e679bb9a9`
+- SHA-256: `2fd4deba5fcfc6d8bebcb40c379819435c25721777e89929291bc201f9f9b835`
 
 This archive is generated from `runtime_snapshot/v1.2.4/` and
 `execution_evidence/v1.2.4/source_data/`. It contains no downloaded articles,
