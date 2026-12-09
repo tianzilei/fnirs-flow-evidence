@@ -1,6 +1,0 @@
-run_id,n_channels,n_conditions,conditions,n_regressors,df,data_quality_status,contrast
-sub-01,56,3,Tapping/Left|Tapping/Right|Control,64,23175,passed,bilateral_tapping_vs_control
-sub-02,56,3,Tapping/Left|Tapping/Right|Control,53,18825,passed,bilateral_tapping_vs_control
-sub-03,56,3,Tapping/Left|Tapping/Right|Control,53,18822,passed,bilateral_tapping_vs_control
-sub-04,56,3,Tapping/Left|Tapping/Right|Control,64,23057,passed,bilateral_tapping_vs_control
-sub-05,56,3,Tapping/Left|Tapping/Right|Control,63,22944,passed,bilateral_tapping_vs_control

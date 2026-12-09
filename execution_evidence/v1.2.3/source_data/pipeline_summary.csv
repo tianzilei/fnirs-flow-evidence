@@ -1,2 +1,0 @@
-batch_id,software_release,total_runs,successful_runs,failed_runs,skipped_runs,completed_steps_per_run,manifest_records,file_backed_records,in_memory_records,n_conditions,n_contrasts,conditions,contrast,preprocessing,analysis,roi_summaries
-evidence-v123-5run,v1.2.3,5,5,0,0,11,105,55,50,3,1,Tapping/Left|Tapping/Right|Control,bilateral_tapping_vs_control,Optical density|SCI QC threshold 0.8|TDDR|Band-pass 0.01-0.2 Hz|MBLL PPF 6.0,First-level GLM|Glover HRF|AR(1),0

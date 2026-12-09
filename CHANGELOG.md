@@ -5,6 +5,12 @@ here. The repository release version is distinct from the version of an
 included evidence-library snapshot or the fnirs-flow software release used to
 generate execution records.
 
+## Repository update - 2026-12-09
+
+- Added the v1.3.1 study execution, figure and model-evaluation records.
+- Removed the earlier execution archives and their source tables from the
+  current repository tree. The literature evidence library remains v2.0.0.
+
 ## 2.2.2 - 2026-08-23
 
 - Added sanitized `baseline_summary.json` and `run_level_summary.csv` source

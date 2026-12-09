@@ -5,6 +5,8 @@ __pycache__/
 .pytest_cache/
 .tmp/
 *.zip
-!release_assets/fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip
-!release_assets/ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip
-!release_assets/fnirs-flow-v1.2.4-evidence-source-data-20260823.zip
+!execution_evidence/v1.3.1/ds007738_batch_source_data.zip
+!execution_evidence/v1.3.1/ds007738_qc_rerun_source_data.zip
+!execution_evidence/v1.3.1/fnirs-flow-v1.3.1-figure-source-data.zip
+!execution_evidence/v1.3.1/fnirs-flow-v1.3.1-finger-tapping.zip
+!execution_evidence/v1.3.1/fnirs-flow-v1.3.1-model-evaluations.zip

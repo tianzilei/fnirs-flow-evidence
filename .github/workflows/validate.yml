@@ -1,4 +1,4 @@
-name: Validate evidence release
+name: Validate public evidence
 
 on:
   push:
@@ -20,9 +20,7 @@ jobs:
           python-version: "3.11"
       - name: Validate evidence tables and privacy boundaries
         run: python validation/validate_evidence.py
-      - name: Cross-check execution source data and archives
+      - name: Cross-check v1.3.1 execution and evaluation archives
         run: python validation/validate_execution_evidence.py
       - name: Validate release metadata and decoupling
         run: python validation/validate_release_metadata.py
-      - name: Validate fnirs-flow v1.2.4 runtime and execution evidence
-        run: python validation/validate_v124_evidence.py

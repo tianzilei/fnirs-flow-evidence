@@ -6,38 +6,20 @@ replace the terms of the related resources listed below.
 
 ## fnirs-flow
 
-- Repository: <https://github.com/tianzilei/fnirs-flow>
-- Software release used for the new runtime and execution evidence: v1.2.4
-- Historical five-run execution release: v1.2.3
+- Software: [fnirs-flow v1.3.1](https://github.com/tianzilei/fnirs-flow/releases/tag/v1.3.1)
 - License: MIT
 
-The execution archive records outputs, environment metadata, and portable
-fnirs-flow packages generated with that software. The fnirs-flow source code is
-maintained and licensed separately.
+The software and its bundled runtime library are maintained separately.
 
-## BIDS-NIRS finger-tapping dataset
+## Original recordings
 
-- DOI: <https://doi.org/10.5281/zenodo.5529797>
-- Use in this archive: five SNIRF inputs referenced by the v1.2.3 execution
-  evidence
-- Raw data included here: no
+- BIDS-NIRS Finger Tapping: [Zenodo](https://doi.org/10.5281/zenodo.5529797)
+- Whole-Head Cocktail Party fNIRS v1.0.0:
+  [OpenNeuro](https://doi.org/10.18112/openneuro.ds007738.v1.0.0)
 
-The evidence archive records portable relative paths and byte sizes. Users must
-obtain the dataset from its authoritative record and follow the terms stated
-there.
-
-## OpenNeuro ds007738 v1.0.0
-
-- Title: Whole-Head Cocktail Party fNIRS
-- DOI: <https://doi.org/10.18112/openneuro.ds007738.v1.0.0>
-- License reported by the dataset: CC0
-- Use in this archive: portable reproducibility-profile `.fnirsflow.zip` and
-  bounded v1.2.4 numerical, scaling, and defect-validation source data
-- Raw data included here: no
-
-The package records 1,024 discovered files and 223 BIDS runs through
-`external-data://ds007738/` references. Users must retrieve the dataset
-separately.
+The execution archives contain derived results, relative input references
+and the settings used with these datasets. Obtain the recordings from their
+original repositories and follow the stated terms.
 
 ## Bibliographic metadata and evidence summaries
 

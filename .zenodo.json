@@ -1,6 +1,6 @@
 {
   "title": "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods",
-  "description": "A versioned public archive of source identifiers, evidence-linked fNIRS workflow objects, candidate parameters, risk and reporting rules, validation records, and portable execution evidence generated with fnirs-flow.",
+  "description": "Literature evidence and traceability records for fNIRS workflow methods, with execution and evaluation materials for the fnirs-flow v1.3.1 study.",
   "creators": [
     {
       "name": "Tian, Zilei",
@@ -8,8 +8,6 @@
       "affiliation": "Chengdu University of Traditional Chinese Medicine, No. 1166 Liutai Avenue, Wenjiang District, Chengdu 611137, Sichuan, China"
     }
   ],
-  "version": "2.2.2",
-  "publication_date": "2026-08-23",
   "license": "cc-by-4.0",
   "upload_type": "dataset",
   "access_right": "open",

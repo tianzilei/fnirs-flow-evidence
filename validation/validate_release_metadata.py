@@ -10,12 +10,8 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE_VERSION = "2.2.2"
 LIBRARY_VERSION = "2.0.0"
-RUNTIME_VERSION = "1.2.4"
-SOFTWARE_VERSION = "1.2.4"
-SOFTWARE_COMMIT = "aae97c7"
-RELEASE_DATE = "2026-08-23"
+SOFTWARE_VERSION = "1.3.1"
 TITLE = "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods"
 CREATOR = "Zilei Tian"
 ZENODO_CREATOR = "Tian, Zilei"
@@ -33,19 +29,16 @@ REQUIRED_FILES = (
     "RELEASE_CHECKLIST.md",
     ".github/workflows/validate.yml",
     "S6_evidence_report/evidence_snapshot_report.md",
-    "execution_evidence/v1.2.3/source_data/qc_run_summary.csv",
-    "execution_evidence/v1.2.3/source_data/execution_metrics.csv",
-    "execution_evidence/v1.2.4/source_data/equivalence_summary.json",
-    "execution_evidence/v1.2.4/source_data/baseline_summary.json",
-    "execution_evidence/v1.2.4/source_data/run_level_summary.csv",
-    "runtime_snapshot/v1.2.4/library_manifest.json",
-    "release_assets/fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip",
-    "release_assets/ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip",
+    "execution_evidence/v1.3.1/README.md",
+    "execution_evidence/v1.3.1/group_reference_comparison.csv",
 )
 FORBIDDEN_PATHS = (
     "S6_main_supplement_document/manuscript_supplementary_latest.md",
     "manuscript_source_data",
-    "execution_evidence/v1.3.1",
+    "execution_evidence/v1.2.3",
+    "execution_evidence/v1.2.4",
+    "release_assets",
+    "runtime_snapshot/v1.2.4",
 )
 FORBIDDEN_COUPLING = re.compile(
     r"\bmanuscript(?:-facing)?\b|\bsupplementary\s+(?:material|table)\b|"
@@ -73,8 +66,6 @@ def main() -> int:
     citation = read("CITATION.cff")
     citation_checks = (
         (f'title: "{TITLE}"', "CITATION title"),
-        (f'version: "{RELEASE_VERSION}"', "CITATION release version"),
-        (f'date-released: "{RELEASE_DATE}"', "CITATION release date"),
         ("given-names: Zilei", "CITATION given name"),
         ("family-names: Tian", "CITATION family name"),
         (ORCID, "CITATION ORCID"),
@@ -92,12 +83,8 @@ def main() -> int:
         zenodo = {}
     creators = zenodo.get("creators", [])
     expected_creator = {"name": ZENODO_CREATOR, "orcid": ORCID, "affiliation": AFFILIATION}
-    if zenodo.get("version") != RELEASE_VERSION:
-        errors.append(f".zenodo.json: release version is not {RELEASE_VERSION}")
     if zenodo.get("title") != TITLE:
         errors.append(".zenodo.json: title does not match CITATION.cff")
-    if zenodo.get("publication_date") != RELEASE_DATE:
-        errors.append(".zenodo.json: publication date is not 2026-08-23")
     if zenodo.get("license") != "cc-by-4.0":
         errors.append(".zenodo.json: license is not cc-by-4.0")
     if zenodo.get("upload_type") != "dataset":
@@ -122,10 +109,9 @@ def main() -> int:
 
     readme = read("README.md")
     for expected, label in (
-        (f"Public evidence snapshot: `v{RELEASE_VERSION}`", "public evidence snapshot"),
-        ("Included literature evidence-library snapshot: `v2.0.0`", "library snapshot"),
-        ("Included runtime MethodAtom snapshot: `v1.2.4`", "runtime snapshot"),
-        ("fnirs-flow `v1.2.4`", "software execution release"),
+        (f"fnirs-flow v{SOFTWARE_VERSION}", "software version"),
+        ("literature evidence library is snapshot v2.0.0", "literature library snapshot"),
+        ("execution_evidence/v1.3.1/README.md", "execution evidence index"),
     ):
         if expected not in readme:
             errors.append(f"README: missing {label}")
@@ -162,12 +148,11 @@ def main() -> int:
         return 1
 
     print("Release metadata validation: PASS")
-    print(f"- Repository release: v{RELEASE_VERSION}")
     print(f"- Included literature evidence-library snapshot: v{LIBRARY_VERSION}")
-    print(f"- Runtime/software release: v{RUNTIME_VERSION} (commit {SOFTWARE_COMMIT})")
+    print(f"- Software used for the execution evidence: v{SOFTWARE_VERSION}")
     print(f"- Creator: {CREATOR} ({ORCID})")
     print("- Manuscript-specific paths and figure/table coupling: none detected")
-    print("- Required release metadata and archive assets: present")
+    print("- Required citation metadata and evidence index: present")
     return 0
 
 

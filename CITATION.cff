@@ -1,9 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this evidence archive, cite the snapshot and the repository revision you used."
+message: "If you use this evidence archive, cite the repository and identify the evidence files used."
 title: "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods"
 type: dataset
-version: "2.2.2"
-date-released: "2026-08-23"
 authors:
   - family-names: Tian
     given-names: Zilei
@@ -19,4 +17,4 @@ keywords:
   - reproducibility
   - workflow provenance
   - MethodAtom
-abstract: "A versioned public archive of source identifiers, evidence-linked fNIRS workflow objects, candidate parameters, risk and reporting rules, validation records, and portable execution evidence generated with fnirs-flow."
+abstract: "A versioned public archive of source identifiers, evidence-linked fNIRS workflow objects, candidate parameters, risk and reporting rules, and execution and evaluation records for the fnirs-flow v1.3.1 study."

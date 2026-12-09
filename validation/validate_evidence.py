@@ -26,12 +26,6 @@ CSV_SPECS = {
     "S4_risk_and_reporting_rules/risk_rule_candidates.csv": (17, "rule_id"),
     "S4_risk_and_reporting_rules/reporting_requirements.csv": (13, "requirement_id"),
     "S5_validation_and_qa/library_summary.csv": (9, "object_type"),
-    "execution_evidence/v1.2.3/source_data/qc_run_summary.csv": (5, "run_id"),
-    "execution_evidence/v1.2.3/source_data/execution_metrics.csv": (21, "metric"),
-    "execution_evidence/v1.2.3/source_data/run_summary.csv": (5, "run_id"),
-    "execution_evidence/v1.2.3/source_data/artifact_summary.csv": (5, "run_id"),
-    "execution_evidence/v1.2.3/source_data/glm_results.csv": (5, "run_id"),
-    "execution_evidence/v1.2.3/source_data/pipeline_summary.csv": (1, "batch_id"),
 }
 
 ALLOWED_EXTERNAL_SOURCE_IDS = {

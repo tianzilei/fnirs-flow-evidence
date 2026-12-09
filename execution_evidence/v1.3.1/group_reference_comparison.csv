@@ -1,0 +1,5 @@
+reference,rule,acceptable_recommendations,answerable,appropriate_abstentions,unanswerable
+raw_model_consensus,comparator,6,10,7,14
+raw_model_consensus,joint_evidence,4,10,14,14
+evidence_checked_consensus,comparator,4,4,11,20
+evidence_checked_consensus,joint_evidence,4,4,20,20
