@@ -10,12 +10,12 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE_VERSION = "2.2.2"
+RELEASE_VERSION = "2.3.0"
 LIBRARY_VERSION = "2.0.0"
 RUNTIME_VERSION = "1.2.4"
 SOFTWARE_VERSION = "1.2.4"
 SOFTWARE_COMMIT = "aae97c7"
-RELEASE_DATE = "2026-08-23"
+RELEASE_DATE = "2026-12-09"
 TITLE = "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods"
 CREATOR = "Zilei Tian"
 ZENODO_CREATOR = "Tian, Zilei"
@@ -39,6 +39,8 @@ REQUIRED_FILES = (
     "execution_evidence/v1.2.4/source_data/baseline_summary.json",
     "execution_evidence/v1.2.4/source_data/run_level_summary.csv",
     "runtime_snapshot/v1.2.4/library_manifest.json",
+    "execution_evidence/v1.3.1/README.md",
+    "execution_evidence/v1.3.1/group_reference_comparison.csv",
     "release_assets/fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip",
     "release_assets/ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip",
 )
@@ -96,7 +98,7 @@ def main() -> int:
     if zenodo.get("title") != TITLE:
         errors.append(".zenodo.json: title does not match CITATION.cff")
     if zenodo.get("publication_date") != RELEASE_DATE:
-        errors.append(".zenodo.json: publication date is not 2026-08-23")
+        errors.append(f".zenodo.json: publication date is not {RELEASE_DATE}")
     if zenodo.get("license") != "cc-by-4.0":
         errors.append(".zenodo.json: license is not cc-by-4.0")
     if zenodo.get("upload_type") != "dataset":
@@ -124,7 +126,7 @@ def main() -> int:
         (f"Repository release: `v{RELEASE_VERSION}`", "repository release"),
         ("Included literature evidence-library snapshot: `v2.0.0`", "library snapshot"),
         ("Included runtime MethodAtom snapshot: `v1.2.4`", "runtime snapshot"),
-        ("fnirs-flow `v1.2.4`", "software execution release"),
+        ("Included execution evidence: fnirs-flow `v1.2.4` and `v1.3.1`", "software execution releases"),
     ):
         if expected not in readme:
             errors.append(f"README: missing {label}")

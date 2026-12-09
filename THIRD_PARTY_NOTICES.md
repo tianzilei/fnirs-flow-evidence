@@ -7,7 +7,7 @@ replace the terms of the related resources listed below.
 ## fnirs-flow
 
 - Repository: <https://github.com/tianzilei/fnirs-flow>
-- Software release used for the new runtime and execution evidence: v1.2.4
+- Software releases represented in execution evidence: v1.2.3, v1.2.4 and v1.3.1
 - Historical five-run execution release: v1.2.3
 - License: MIT
 
@@ -18,7 +18,7 @@ maintained and licensed separately.
 ## BIDS-NIRS finger-tapping dataset
 
 - DOI: <https://doi.org/10.5281/zenodo.5529797>
-- Use in this archive: five SNIRF inputs referenced by the v1.2.3 execution
+- Use in this archive: five SNIRF inputs referenced by the v1.2.3 and v1.3.1 execution
   evidence
 - Raw data included here: no
 
@@ -32,7 +32,7 @@ there.
 - DOI: <https://doi.org/10.18112/openneuro.ds007738.v1.0.0>
 - License reported by the dataset: CC0
 - Use in this archive: portable reproducibility-profile `.fnirsflow.zip` and
-  bounded v1.2.4 numerical, scaling, and defect-validation source data
+  v1.2.4 numerical, scaling and defect-validation source data, and v1.3.1 initial and adjusted batch outputs
 - Raw data included here: no
 
 The package records 1,024 discovered files and 223 BIDS runs through

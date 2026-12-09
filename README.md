@@ -5,10 +5,10 @@ fnirs-flow execution records.
 
 - Evidence repository: <https://github.com/tianzilei/fnirs-flow-evidence>
 - Software repository: <https://github.com/tianzilei/fnirs-flow>
-- Repository release: `v2.2.2`, 2026-08-23
+- Repository release: `v2.3.0`, 2026-12-09
 - Included literature evidence-library snapshot: `v2.0.0`, 2026-07-16
 - Included runtime MethodAtom snapshot: `v1.2.4`, from fnirs-flow commit `aae97c7`
-- Included execution evidence: fnirs-flow `v1.2.4`, 2026-08-23
+- Included execution evidence: fnirs-flow `v1.2.4` and `v1.3.1`
 
 ## Scope
 
@@ -17,6 +17,8 @@ This repository documents how structured literature records were converted into 
 This snapshot supports **software traceability**, not a systematic review or meta-analysis of method effectiveness. ParameterCandidates are evidence-linked configuration options and must not be interpreted as expert-approved or universally appropriate defaults.
 
 ## Start here
+
+For the current guided and batch examples, use the [v1.3.1 evidence index](execution_evidence/v1.3.1/). It links the derived outputs, figures, scripts and evaluation records for the v1.3.1 workflow.
 
 1. Read the archive report in [`S6_evidence_report/evidence_snapshot_report.md`](S6_evidence_report/evidence_snapshot_report.md).
 2. Inspect object counts and validation status in [`S5_validation_and_qa/qa_report.md`](S5_validation_and_qa/qa_report.md).
@@ -38,6 +40,7 @@ This snapshot supports **software traceability**, not a systematic review or met
 | `release_assets/` | Versioned software-execution and portable fnirs-flow archives |
 | `execution_evidence/v1.2.3/source_data/` | Versioned tables derived from the canonical v1.2.3 five-run execution |
 | `execution_evidence/v1.2.4/source_data/` | Public v1.2.4 equivalence, scaling, and defect-validation source data |
+| `execution_evidence/v1.3.1/` | v1.3.1 execution, figure and model-evaluation data downloads |
 | `runtime_snapshot/v1.2.4/` | Runtime MethodAtom and governance assets bundled by fnirs-flow v1.2.4 |
 | `validation/` | Read-only integrity and privacy checks for the public snapshot |
 
@@ -114,12 +117,7 @@ The runtime source index is included, but the complete 10-table extraction corpu
 
 ## Citation and archiving
 
-Until an archived release DOI is available, cite repository release v2.2.2 and
-the repository URL. For the new execution results, report fnirs-flow v1.2.4
-and commit `aae97c7`; historical five-run results retain their v1.2.3 asset
-name. `CITATION.cff` and `.zenodo.json`
-provide machine-readable citation and archival metadata. After Zenodo ingests
-the GitHub Release, use the version-specific DOI shown on the Zenodo record.
+Cite [evidence release v2.3.0](https://github.com/tianzilei/fnirs-flow-evidence/releases/tag/v2.3.0) for the v1.3.1 output and evaluation records. Earlier results retain their original software and archive versions. `CITATION.cff` and `.zenodo.json` provide machine-readable citation and archival metadata.
 
 ## Licensing
 
@@ -127,4 +125,4 @@ Except where otherwise noted, original evidence tables, schemas, documentation, 
 
 Recommended attribution:
 
-> Tian, Z. (2026). fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods (Version 2.2.2). https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.
+> Tian, Z. (2026). fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods (Version 2.3.0). https://github.com/tianzilei/fnirs-flow-evidence. Licensed under CC BY 4.0.

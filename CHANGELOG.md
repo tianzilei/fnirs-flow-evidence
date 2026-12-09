@@ -5,6 +5,16 @@ here. The repository release version is distinct from the version of an
 included evidence-library snapshot or the fnirs-flow software release used to
 generate execution records.
 
+## 2.3.0 - 2026-12-09
+
+- Added the fnirs-flow v1.3.1 finger-tapping and whole-head batch materials,
+  including the initial and first-sample-adjusted contrast exports.
+- Published figure source data, controlled recovery records and offline
+  model-evaluation archives.
+- Added a fixed-rule comparison of raw and evidence-checked references for
+  24 held-out group-analysis cases.
+- Retained the earlier execution and runtime snapshots under their own versions.
+
 ## 2.2.2 - 2026-08-23
 
 - Added sanitized `baseline_summary.json` and `run_level_summary.csv` source
