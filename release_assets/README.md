@@ -1,10 +1,10 @@
-# Release assets
+# Execution archives
 
-This directory contains versioned execution and reproducibility archive assets.
+Download the versioned execution and reproducibility archives from this directory.
 
 ## v1.2.4 evidence source-data archive
 
-- Asset: `fnirs-flow-v1.2.4-evidence-source-data-20260823.zip`
+- Archive: [v1.2.4 evidence source data](fnirs-flow-v1.2.4-evidence-source-data-20260823.zip)
 - Software release: `tianzilei/fnirs-flow` tag `v1.2.4`, commit `aae97c7`
 - Contents: runtime MethodAtom snapshot plus 55-run equivalence, scaling, and
   curated defect/control source data
@@ -23,7 +23,7 @@ does not convert the 168 other terminal states into equivalence observations.
 
 ## Canonical v1.2.3 five-run Task-GLM execution snapshot
 
-- Asset: `fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip`
+- Archive: [v1.2.3 five-run execution](fnirs-flow-task-glm-execution-snapshot-v1.2.3-20260821.zip)
 - Software release: `tianzilei/fnirs-flow` tag `v1.2.3`
 - Public dataset: BIDS-NIRS-Tapping, DOI `10.5281/zenodo.5529797`
 - Result: 5 total, 5 successful, 0 failed, 0 skipped
@@ -48,7 +48,7 @@ cross-check the tables against the archive.
 
 ## ds007738 fnirs-flow archive
 
-- Asset: `ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip`
+- Archive: [ds007738 covert-GLM workflow](ds007738-covert-glm-v1.2.3-20260821.fnirsflow.zip)
 - Software release: `tianzilei/fnirs-flow` tag `v1.2.3`
 - Dataset: OpenNeuro ds007738 v1.0.0, DOI
   `10.18112/openneuro.ds007738.v1.0.0`, CC0
@@ -62,7 +62,7 @@ passed package integrity and relink checks with zero quarantined files.
 
 ## Historical v1.2.0 snapshot
 
-- Asset: `fnirs-flow-task-glm-execution-snapshot-v1.2.0-20260716.zip`
+- Archive: [v1.2.0 five-run execution](fnirs-flow-task-glm-execution-snapshot-v1.2.0-20260716.zip)
 - Software release: `tianzilei/fnirs-flow` tag `v1.2.0`
 - Public dataset: BIDS-NIRS-Tapping, DOI `10.5281/zenodo.5529797`
 

@@ -202,12 +202,13 @@ This evidence snapshot has five principal limitations. First, the evidence base 
 
 These limitations constrain the supported interpretation to software-object provenance and runtime traceability. The package is not a meta-analysis, a method-ranking study, or proof that any listed pipeline is optimal.
 
-## S8. Release readiness
+## S8. Public snapshot validation
 
 Repository and software URLs, component versions, creator metadata, licensing,
 and third-party boundaries are recorded in the release files. Automated checks
 cover object counts, identifier uniqueness, evidence-link foreign keys,
 execution source-data consistency, archive readability, private-path patterns,
-version layers, and release metadata. `RELEASE_CHECKLIST.md` records the
-operational GitHub Release and Zenodo steps, which occur after the immutable
-release commit and tag are created.
+version layers, and snapshot metadata. The
+[public evidence checklist](../RELEASE_CHECKLIST.md) describes the checks for
+repository updates, and the [archive index](../release_assets/README.md)
+links to the execution downloads.
