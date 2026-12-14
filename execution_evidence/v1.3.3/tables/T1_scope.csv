@@ -1,0 +1,8 @@
+tool,interface_examined,coverage,scope,evidence
+Homer3,CFG import and JSON re-import,4 operations,Parameter mapping only,source_data/adapters/homer3_mapping_report.md
+AnalyzIR,Adapter-generated R-style text,4 operations,Parsed by fnirs-flow only,source_data/adapters/analyzir_export_report.md
+NIRS-SPM v4 r1,Reference coordinates and voxel table,8 projected and 58 supplied positions,Direct atlas counts and repeated projections,tables/S12_atlas.csv
+MNE and MNE-NIRS,Independent Python script,5 task GLMs,Shared preprocessing library,source_data/independent/run.json
+Cedalion,Python worker and separate OD transfer,5 OD series,OD boundary only,source_data/od_comparison.csv
+Nipype / CWL / Boutiques,No test in this study,Not assessed,No inference about feature availability,
+fnirs-flow 1.3.3,"WebUI, CLI and local HTTP","Tapping, batch adapters, branch reuse and scoped confirmation",Task-specific replay and synthetic fixtures,tables/T3_validation.csv

@@ -1,0 +1,67 @@
+{
+  "rejected": [
+    {
+      "case": "reduce_formal",
+      "response": {
+        "detail": {
+          "code": "TASK_CONFIRMATION_STALE",
+          "message": "The model or execution scope changed. Read the plan and confirm again.",
+          "stage": "guided_task",
+          "recoverable": true,
+          "suggested_action": "Read the effective plan and confirm the data and analysis again",
+          "next_request": {
+            "action": "read_task_plan",
+            "method": "GET",
+            "path": "/api/projects/4c979c23cbce/guided-task/plan",
+            "arguments": {
+              "view": "receipt"
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "switch_preview",
+      "response": {
+        "detail": {
+          "code": "TASK_CONFIRMATION_STALE",
+          "message": "The model or execution scope changed. Read the plan and confirm again.",
+          "stage": "guided_task",
+          "recoverable": true,
+          "suggested_action": "Read the effective plan and confirm the data and analysis again",
+          "next_request": {
+            "action": "read_task_plan",
+            "method": "GET",
+            "path": "/api/projects/4c979c23cbce/guided-task/plan",
+            "arguments": {
+              "view": "receipt"
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "change_short",
+      "response": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "short_channel"
+            ],
+            "type": "extra_forbidden",
+            "msg": "Extra inputs are not permitted"
+          }
+        ]
+      }
+    }
+  ],
+  "unchanged": [
+    [
+      "attempt-20261213T072349321023-53c80cb8"
+    ],
+    [
+      "attempt-20261213T072351852426-549ddc86"
+    ]
+  ]
+}

@@ -1,0 +1,2 @@
+# Preserve byte-for-byte matches with the archived CSV exports and SHA-256 inventory.
+execution_evidence/v1.3.3/** -text

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "commit_id": "2e959b469d27dbed9f86904a61662408296681d6f6dda86f3188cf30228ae1e4",
+  "parents": [
+    "bd053597554365f150b5101a963cafce84b4569f42ff0d3599807dde2647afad"
+  ],
+  "design_object_id": "dbad098157c870dfd1a590c5f69209606324ed7e783811798388803a8a75fccf",
+  "semantic_flow_hash": "7ada74dac3f1d3eb951d398796b2d7622df2e1c20fd47c3c05990759f86b2c42",
+  "message": "Test ar1",
+  "author": {
+    "id": "local-user",
+    "display_name": "Researcher"
+  },
+  "created_at": "2026-12-13T07:21:48.786431+00:00",
+  "reason": "manual_design_commit",
+  "metadata": {}
+}

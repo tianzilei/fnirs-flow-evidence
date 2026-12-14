@@ -1,0 +1,36 @@
+field,value,member,start_line,end_line,excerpt
+formal_recording_count,5,derivatives/group/channel_group_summary.csv,2,2,"channel_output,0,hbo,guided_task_contrast,5,1.630829578019864e-08,8.02041542801169e-09,participant_id,include,group"
+preview_participant,"""sub-01""",plan.json,25,25,"          ""record_id"": ""sub-01_task-tapping"","
+filter_low_hz,0.01,plan.json,268,268,"        ""l_freq"": 0.01,"
+filter_high_hz,0.2,plan.json,269,269,"        ""h_freq"": 0.2,"
+short_channel_threshold_m,0.01,plan.json,320,320,"        ""short_channel_threshold"": 0.01,"
+noise_model,"""ols""",plan.json,348,348,"        ""noise_model"": ""ols"","
+contrast_weights,"[0, -1, 0, 1]",plan.json,110,115,"      ""weights"": [
+        0,
+        -1,
+        0,
+        1
+      ]"
+condition_order,"[""15.0"", ""Control"", ""Tapping/Right"", ""Tapping/Left""]",plan.json,104,109,"      ""conditions"": [
+        ""15.0"",
+        ""Control"",
+        ""Tapping/Right"",
+        ""Tapping/Left""
+      ],"
+python_version,"""3.10.22""",environment_manifest.json,2,2,"  ""python_version"": ""3.10.22"","
+sub01_channel0_beta,1.4795291334959154e-08,derivatives/channel/sub-01_task-tapping_channel_results.csv,2,2,"0,hbo,1.4795291334959154e-08,channel_output"
+group_channel0_mean,1.630829578019864e-08,derivatives/group/channel_group_summary.csv,2,2,"channel_output,0,hbo,guided_task_contrast,5,1.630829578019864e-08,8.02041542801169e-09,participant_id,include,group"
+sub01_input_files,"[""sub-01_task-tapping_nirs.snirf"", ""sub-01_task-tapping_events.tsv""]",data_manifest.json,303,316,"      ""subject"": ""01"",
+      ""session"": """",
+      ""run"": """",
+      ""task"": ""tapping"",
+      ""path"": ""external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_nirs.snirf"",
+      ""uri"": ""external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_nirs.snirf"",
+      ""relative_path"": ""sub-01/nirs/sub-01_task-tapping_nirs.snirf"",
+      ""size_bytes"": 10765840,
+      ""modified_at"": ""2026-12-13T07:17:56.975558+00:00"",
+      ""source_file_role"": ""raw_snirf"",
+      ""events_path"": ""external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_events.tsv"",
+      ""events_uri"": ""external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_events.tsv""
+    },
+    {"

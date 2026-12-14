@@ -1,0 +1,9 @@
+section,mechanism,data,result,artifact
+3.1,Task GLM,5 public recordings,280/280 channel estimates and 112/112 group statistics identical. Independent fit max |Δβ| 8.4e-20 M,source_data/tapping_channels.csv
+3.2,Batch recovery,"223 entries, 199 unique signals","SCI 66 to 210. Exports 55 to 183, covering 159 distinct signals. All 55 prior exports unchanged.",tables/S8_S9_batch.csv
+3.3,Cache and replay,4 paired rounds of 5 recordings,Warm second branch 1.96×. Total 1.22×. 6/6 CSV files identical after relinking.,tables/S12_cache.csv
+3.1 / 3.3,Noise model and regression,5 recordings and synthetic data,"AR(1) bound 12/280. Sequential vs joint 48/280 exactly equal, max difference 5.891e-8 M.",tables/S4_sensitivity.csv
+3.4,Interoperability,"Configuration tests, public signals, template data","4/4 operations per mapping, 280/280 OD-bridge contrasts equal, 264/264 atlas counts equal.",tables/T4_interoperability.csv
+3.5,Extended analyses,Public signals and synthetic fixtures,"14040 H1 intervals, 12 DOT steps, 120 ComBat participants, 252 processed-Hb contrasts.",tables/S7_ComBat.csv
+3.6,Evidence ranking,"Frozen judgments, offline replay",Gated reference 20/20 abstentions and 4/4 hits. Raw votes 14/14 and 4/10.,tables/S7C_group.json
+3.6,Local recovery,Scripted HTTP client,4/4 interruption and 4/4 receipt recovery trials. Control 0/4. Deterministic audit 12/12.,tables/S5_recovery.csv

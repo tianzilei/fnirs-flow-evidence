@@ -1,0 +1,6 @@
+analysis_version,subject_id,session_id,linked_record_id,fnirs_record_id,record_pair_id,window_id,expected_channel_count,valid_channel_count,valid_channel_fraction,fnirs_available,min_valid_channel_fraction
+vendor_processed_hb_v1,sub-01,ses-01,L1,F1,P1,t7,42,0,0.0,False,0.5
+vendor_processed_hb_v1,sub-01,ses-01,L1,F1,P1,t8,42,0,0.0,False,0.5
+vendor_processed_hb_v1,sub-01,ses-01,L1,F1,P1,t9,42,0,0.0,False,0.5
+vendor_processed_hb_v1,sub-01,ses-01,L1,F1,P1,t10,42,0,0.0,False,0.5
+vendor_processed_hb_v1,sub-01,ses-01,L1,F1,P1,t11,42,0,0.0,False,0.5

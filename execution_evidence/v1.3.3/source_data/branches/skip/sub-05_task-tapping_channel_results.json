@@ -1,0 +1,338 @@
+[
+  {
+    "channel_idx": 0,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 3.723775037967933e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 1,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.0987682885413913e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 2,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 2.0668964008514077e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 3,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -8.692970455525047e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 4,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 3.3505577031218726e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 5,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -2.798773166870958e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 6,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 1.1866147064993085e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 7,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -4.404600724399551e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 8,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 3.35473734221423e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 9,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": 1.0007488411286967e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 10,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 1.1878639379965665e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 11,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.0756429936142016e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 12,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": -3.0437539820098416e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 13,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.3982851832683843e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 14,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 1.2013307350669021e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 15,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": 5.301570868670559e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 16,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 5.4042291277562716e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 17,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.6387295148381185e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 18,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 2.100041511077569e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 19,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.3253096388679839e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 20,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 7.26436834829642e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 21,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -3.6320547615101396e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 22,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 2.699647566115761e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 23,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.5351161672300742e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 24,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 4.976556461442819e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 25,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -3.071650605185209e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 26,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": -3.4492816578912034e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 27,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -8.169633861428444e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 28,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 3.510785022553857e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 29,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.3027360584693865e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 30,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 3.935719013719555e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 31,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -4.540498803768413e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 32,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 2.083024280855688e-07,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 33,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -8.26647787344605e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 34,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 6.242123286751992e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 35,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.7199539412019534e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 36,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 3.648669163456629e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 37,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -6.475161483219134e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 38,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 1.0185167948849141e-07,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 39,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -3.751229423797213e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 40,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 5.6262718411981687e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 41,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -2.2341293870077606e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 42,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 8.643944651060416e-10,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 43,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -5.491165632550909e-09,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 44,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 1.2368728991028246e-07,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 45,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.915598072742153e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 46,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 9.50002027449366e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 47,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -3.3346629273954964e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 48,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 1.0588565851921702e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 49,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -1.6689300387804424e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 50,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 1.0843508907602903e-07,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 51,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -4.32287070835282e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 52,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 1.0540782269671351e-07,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 53,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -4.891877577711249e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 54,
+    "chromophore": "hbo",
+    "guided_task_contrast_beta": 4.6805086837065416e-08,
+    "source_atom_id": "channel_output"
+  },
+  {
+    "channel_idx": 55,
+    "chromophore": "hbr",
+    "guided_task_contrast_beta": -5.774411110881469e-09,
+    "source_atom_id": "channel_output"
+  }
+]

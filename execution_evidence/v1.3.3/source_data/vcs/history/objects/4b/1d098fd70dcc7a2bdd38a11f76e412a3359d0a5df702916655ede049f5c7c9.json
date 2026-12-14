@@ -1,0 +1,1879 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "flow_design",
+  "flow": {
+    "schema_version": "0.4.0",
+    "flow_id": "demo-task-glm-real",
+    "name": "Demo Task GLM Real Execution",
+    "description": "End-to-end task GLM using MNE-NIRS finger tapping dataset with real adapter execution",
+    "flow_atoms": [
+      {
+        "id": "dataset_discovery",
+        "atom_type": "dataset_discovery",
+        "template_id": "guided_task_glm.dataset_discovery",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.dataset_discovery",
+          "name": "Dataset Discovery",
+          "category": "data",
+          "atom_type": "dataset_discovery",
+          "description": "",
+          "default_config": {
+            "dataset_id": "bids-nirs-tapping"
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "data_manifest",
+              "direction": "out",
+              "schema": "DataManifest",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "data",
+        "origin": "builtin",
+        "position": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "config": {
+          "dataset_id": "project-local-data"
+        },
+        "ports": [
+          {
+            "name": "data_manifest",
+            "direction": "out",
+            "schema": "DataManifest",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.dataset_discovery"
+        }
+      },
+      {
+        "id": "read_run",
+        "atom_type": "read_run",
+        "template_id": "guided_task_glm.read_run",
+        "operation": "read_run",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.read_run",
+          "name": "Read Run",
+          "category": "data",
+          "atom_type": "read_run",
+          "operation": "read_run",
+          "description": "",
+          "default_config": {},
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "data_manifest",
+              "direction": "in",
+              "schema": "DataManifest",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "raw_data",
+              "direction": "out",
+              "schema": "RawData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "data",
+        "origin": "builtin",
+        "position": {
+          "x": 100.0,
+          "y": 0.0
+        },
+        "config": {},
+        "ports": [
+          {
+            "name": "data_manifest",
+            "direction": "in",
+            "schema": "DataManifest",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "raw_data",
+            "direction": "out",
+            "schema": "RawData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.read_run"
+        }
+      },
+      {
+        "id": "optical_density",
+        "atom_type": "optical_density",
+        "template_id": "guided_task_glm.optical_density",
+        "operation": "optical_density",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.optical_density",
+          "name": "Optical Density",
+          "category": "preprocessing",
+          "atom_type": "optical_density",
+          "operation": "optical_density",
+          "description": "",
+          "default_config": {},
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "raw_data",
+              "direction": "in",
+              "schema": "RawData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "od_data",
+              "direction": "out",
+              "schema": "OpticalDensityData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "preprocessing",
+        "origin": "builtin",
+        "position": {
+          "x": 200.0,
+          "y": 0.0
+        },
+        "config": {},
+        "ports": [
+          {
+            "name": "raw_data",
+            "direction": "in",
+            "schema": "RawData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "od_data",
+            "direction": "out",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.optical_density"
+        }
+      },
+      {
+        "id": "qc_metrics",
+        "atom_type": "qc_metrics",
+        "template_id": "guided_task_glm.qc_metrics",
+        "operation": "compute_qc",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.qc_metrics",
+          "name": "Qc Metrics",
+          "category": "preprocessing",
+          "atom_type": "qc_metrics",
+          "operation": "compute_qc",
+          "description": "",
+          "default_config": {
+            "sci_threshold": 0.8,
+            "sd_distance_min": 0.01,
+            "sd_distance_max": 0.08
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "od_data",
+              "direction": "in",
+              "schema": "OpticalDensityData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "qc_data",
+              "direction": "out",
+              "schema": "QCData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "preprocessing",
+        "origin": "builtin",
+        "position": {
+          "x": 400.0,
+          "y": 0.0
+        },
+        "config": {
+          "sci_threshold": 0.8,
+          "sd_distance_min": 0.01,
+          "sd_distance_max": 0.08
+        },
+        "ports": [
+          {
+            "name": "od_data",
+            "direction": "in",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "qc_data",
+            "direction": "out",
+            "schema": "QCData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.qc_metrics"
+        }
+      },
+      {
+        "id": "motion_correction",
+        "atom_type": "motion_correction",
+        "template_id": "guided_task_glm.motion_correction",
+        "operation": "motion_correction",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.motion_correction",
+          "name": "Motion Correction",
+          "category": "preprocessing",
+          "atom_type": "motion_correction",
+          "operation": "motion_correction",
+          "description": "",
+          "default_config": {
+            "method": "tddr"
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "od_data",
+              "direction": "in",
+              "schema": "OpticalDensityData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "corrected_data",
+              "direction": "out",
+              "schema": "OpticalDensityData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "preprocessing",
+        "origin": "builtin",
+        "position": {
+          "x": 600.0,
+          "y": 0.0
+        },
+        "config": {
+          "method": "tddr"
+        },
+        "ports": [
+          {
+            "name": "od_data",
+            "direction": "in",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "corrected_data",
+            "direction": "out",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.motion_correction"
+        }
+      },
+      {
+        "id": "filtering",
+        "atom_type": "filtering",
+        "template_id": "guided_task_glm.filtering",
+        "operation": "filtering",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.filtering",
+          "name": "Filtering",
+          "category": "preprocessing",
+          "atom_type": "filtering",
+          "operation": "filtering",
+          "description": "",
+          "default_config": {
+            "l_freq": 0.01,
+            "h_freq": 0.2
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "od_data",
+              "direction": "in",
+              "schema": "OpticalDensityData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "filtered_data",
+              "direction": "out",
+              "schema": "OpticalDensityData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "preprocessing",
+        "origin": "builtin",
+        "position": {
+          "x": 800.0,
+          "y": 0.0
+        },
+        "config": {
+          "l_freq": 0.01,
+          "h_freq": 0.2
+        },
+        "ports": [
+          {
+            "name": "od_data",
+            "direction": "in",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "filtered_data",
+            "direction": "out",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.filtering"
+        }
+      },
+      {
+        "id": "beer_lambert_law",
+        "atom_type": "beer_lambert_law",
+        "template_id": "guided_task_glm.beer_lambert_law",
+        "operation": "beer_lambert_law",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.beer_lambert_law",
+          "name": "Beer Lambert Law",
+          "category": "preprocessing",
+          "atom_type": "beer_lambert_law",
+          "operation": "beer_lambert_law",
+          "description": "",
+          "default_config": {
+            "ppf": 6.0
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "od_data",
+              "direction": "in",
+              "schema": "OpticalDensityData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "hb_data",
+              "direction": "out",
+              "schema": "HaemoglobinData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "preprocessing",
+        "origin": "builtin",
+        "position": {
+          "x": 1000.0,
+          "y": 0.0
+        },
+        "config": {
+          "ppf": 6.0
+        },
+        "ports": [
+          {
+            "name": "od_data",
+            "direction": "in",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "hb_data",
+            "direction": "out",
+            "schema": "HaemoglobinData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.beer_lambert_law"
+        }
+      },
+      {
+        "id": "design_matrix",
+        "atom_type": "design_matrix",
+        "template_id": "guided_task_glm.design_matrix",
+        "operation": "build_design_matrix",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.design_matrix",
+          "name": "Design Matrix",
+          "category": "analysis",
+          "atom_type": "design_matrix",
+          "operation": "build_design_matrix",
+          "description": "",
+          "default_config": {
+            "hrf_model": "glover",
+            "conditions": [
+              "Tapping/Left",
+              "Tapping/Right",
+              "Control"
+            ],
+            "excluded_event_conditions": [
+              "15.0"
+            ],
+            "drift_order": 1,
+            "high_pass": 0.01
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "data_manifest",
+              "direction": "in",
+              "schema": "DataManifest",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "design_matrix",
+              "direction": "out",
+              "schema": "DesignMatrix",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "analysis",
+        "origin": "builtin",
+        "position": {
+          "x": 1200.0,
+          "y": 100.0
+        },
+        "config": {
+          "hrf_model": "glover",
+          "conditions": [
+            "15.0",
+            "Control",
+            "Tapping/Right",
+            "Tapping/Left"
+          ],
+          "drift_order": 1,
+          "high_pass": 0.01
+        },
+        "ports": [
+          {
+            "name": "data_manifest",
+            "direction": "in",
+            "schema": "DataManifest",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "design_matrix",
+            "direction": "out",
+            "schema": "DesignMatrix",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.design_matrix"
+        }
+      },
+      {
+        "id": "first_level_glm",
+        "atom_type": "first_level_glm",
+        "template_id": "guided_task_glm.first_level_glm",
+        "operation": "first_level_glm",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.first_level_glm",
+          "name": "First Level Glm",
+          "category": "analysis",
+          "atom_type": "first_level_glm",
+          "operation": "first_level_glm",
+          "description": "",
+          "default_config": {
+            "hrf_model": "glover",
+            "noise_model": "ols",
+            "nonfinite_policy": "error"
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "haemoglobin",
+              "direction": "in",
+              "schema": "HaemoglobinData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "design_matrix",
+              "direction": "in",
+              "schema": "DesignMatrix",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "glm_results",
+              "direction": "out",
+              "schema": "GLMResults",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "analysis",
+        "origin": "builtin",
+        "position": {
+          "x": 1400.0,
+          "y": 100.0
+        },
+        "config": {
+          "hrf_model": "glover",
+          "noise_model": "ols",
+          "nonfinite_policy": "error"
+        },
+        "ports": [
+          {
+            "name": "haemoglobin",
+            "direction": "in",
+            "schema": "HaemoglobinData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "design_matrix",
+            "direction": "in",
+            "schema": "DesignMatrix",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "glm_results",
+            "direction": "out",
+            "schema": "GLMResults",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.first_level_glm"
+        }
+      },
+      {
+        "id": "estimate_contrast",
+        "atom_type": "estimate_contrast",
+        "template_id": "guided_task_glm.estimate_contrast",
+        "operation": "estimate_contrast",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.estimate_contrast",
+          "name": "Estimate Contrast",
+          "category": "analysis",
+          "atom_type": "estimate_contrast",
+          "operation": "estimate_contrast",
+          "description": "",
+          "default_config": {
+            "contrasts": [
+              {
+                "name": "bilateral_tapping_vs_control",
+                "type": "contrast",
+                "weights": [
+                  0.5,
+                  0.5,
+                  -1.0
+                ],
+                "conditions": [
+                  "Tapping/Left",
+                  "Tapping/Right",
+                  "Control"
+                ]
+              }
+            ]
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "glm_results",
+              "direction": "in",
+              "schema": "GLMResults",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "contrast_result",
+              "direction": "out",
+              "schema": "ContrastResult",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "analysis",
+        "origin": "builtin",
+        "position": {
+          "x": 1600.0,
+          "y": 100.0
+        },
+        "config": {
+          "contrasts": [
+            {
+              "name": "guided_task_contrast",
+              "type": "contrast",
+              "conditions": [
+                "15.0",
+                "Control",
+                "Tapping/Right",
+                "Tapping/Left"
+              ],
+              "weights": [
+                0,
+                -1,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "ports": [
+          {
+            "name": "glm_results",
+            "direction": "in",
+            "schema": "GLMResults",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "contrast_result",
+            "direction": "out",
+            "schema": "ContrastResult",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.estimate_contrast"
+        }
+      },
+      {
+        "id": "channel_output",
+        "atom_type": "channel_output",
+        "template_id": "guided_task_glm.channel_output",
+        "operation": "channel_output",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.channel_output",
+          "name": "Channel Output",
+          "category": "output",
+          "atom_type": "channel_output",
+          "operation": "channel_output",
+          "description": "",
+          "default_config": {},
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "contrast_result",
+              "direction": "in",
+              "schema": "ContrastResult",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "channel_results",
+              "direction": "out",
+              "schema": "ChannelResults",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "output",
+        "origin": "builtin",
+        "position": {
+          "x": 1800.0,
+          "y": 50.0
+        },
+        "config": {},
+        "ports": [
+          {
+            "name": "contrast_result",
+            "direction": "in",
+            "schema": "ContrastResult",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "channel_results",
+            "direction": "out",
+            "schema": "ChannelResults",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.channel_output"
+        }
+      },
+      {
+        "id": "roi_output",
+        "atom_type": "roi_output",
+        "template_id": "guided_task_glm.roi_output",
+        "operation": "roi_output",
+        "description": "",
+        "reference": "",
+        "tags": [],
+        "template_snapshot": {
+          "template_id": "guided_task_glm.roi_output",
+          "name": "Roi Output",
+          "category": "output",
+          "atom_type": "roi_output",
+          "operation": "roi_output",
+          "description": "",
+          "default_config": {
+            "atlas": "mni"
+          },
+          "parameter_options": {},
+          "parameter_specs": {},
+          "metadata": {},
+          "ports": [
+            {
+              "name": "channel_results",
+              "direction": "in",
+              "schema": "ChannelResults",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "roi_results",
+              "direction": "out",
+              "schema": "ROIResults",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [],
+          "reference": "",
+          "tags": [],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [],
+        "category": "output",
+        "origin": "builtin",
+        "position": {
+          "x": 1800.0,
+          "y": 200.0
+        },
+        "config": {
+          "atlas": "mni"
+        },
+        "ports": [
+          {
+            "name": "channel_results",
+            "direction": "in",
+            "schema": "ChannelResults",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "roi_results",
+            "direction": "out",
+            "schema": "ROIResults",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "configured",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "template_id": "guided_task_glm.roi_output"
+        }
+      },
+      {
+        "id": "guided_short_channel",
+        "atom_type": "short_channel_regression",
+        "template_id": "short_channel_regression",
+        "operation": "short_channel_regression",
+        "description": "Remove systemic physiological noise using short-separation channels",
+        "reference": "MNE-NIRS; Gagnon et al. 2012",
+        "tags": [
+          "preprocessing",
+          "regression",
+          "short_channel"
+        ],
+        "template_snapshot": {
+          "template_id": "short_channel_regression",
+          "name": "Short-Channel Regression",
+          "category": "preprocessing",
+          "atom_type": "short_channel_regression",
+          "operation": "short_channel_regression",
+          "description": "Remove systemic physiological noise using short-separation channels",
+          "default_config": {
+            "short_channel_threshold": 0.01,
+            "method": "joint_ols"
+          },
+          "parameter_options": {
+            "method": [
+              "linear",
+              "joint_ols"
+            ]
+          },
+          "parameter_specs": {
+            "short_channel_threshold": {
+              "type": "number",
+              "unit": "m",
+              "exclusive_minimum": 0,
+              "exclusive_maximum": 1,
+              "description": "Short-channel distance in metres, strictly between zero and one."
+            },
+            "method": {
+              "type": "text",
+              "control": "select"
+            }
+          },
+          "metadata": {
+            "operation_group": [
+              "short_channel_regression",
+              "atom_short_channel_regression"
+            ]
+          },
+          "ports": [
+            {
+              "name": "haemoglobin",
+              "direction": "in",
+              "schema": "HaemoglobinData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            },
+            {
+              "name": "haemoglobin_clean",
+              "direction": "out",
+              "schema": "HaemoglobinData",
+              "required": true,
+              "contract": {
+                "allowed_statuses": [],
+                "blocked_statuses": [],
+                "required_config_keys": [],
+                "required_metadata_keys": []
+              }
+            }
+          ],
+          "origin": "builtin",
+          "evidence_refs": [
+            "prep-short-channel-17"
+          ],
+          "reference": "MNE-NIRS; Gagnon et al. 2012",
+          "tags": [
+            "preprocessing",
+            "regression",
+            "short_channel"
+          ],
+          "required_capabilities": [],
+          "dependency_optional": false,
+          "implementation_status": "managed"
+        },
+        "evidence_refs": [
+          "prep-short-channel-17"
+        ],
+        "category": "preprocessing",
+        "origin": "builtin",
+        "position": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "config": {
+          "short_channel_threshold": 0.01,
+          "method": "joint_ols",
+          "require_short_channels": true
+        },
+        "ports": [
+          {
+            "name": "haemoglobin",
+            "direction": "in",
+            "schema": "HaemoglobinData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "haemoglobin_clean",
+            "direction": "out",
+            "schema": "HaemoglobinData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "adapter_bindings": [],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "execution_scope": "run",
+        "references": [],
+        "execution_trust_level": "builtin_managed",
+        "readiness_status": "ready",
+        "execution_status": "not_run",
+        "security_status": "trusted",
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        },
+        "metadata": {
+          "operation_group": [
+            "short_channel_regression",
+            "atom_short_channel_regression"
+          ],
+          "template_id": "short_channel_regression",
+          "evidence_refs": [
+            "prep-short-channel-17"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e-data-readrun",
+        "source": "dataset_discovery",
+        "target": "read_run",
+        "source_handle": "data_manifest",
+        "target_handle": "data_manifest",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-readrun-od",
+        "source": "read_run",
+        "target": "optical_density",
+        "source_handle": "raw_data",
+        "target_handle": "raw_data",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-od-qc",
+        "source": "optical_density",
+        "target": "qc_metrics",
+        "source_handle": "od_data",
+        "target_handle": "od_data",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-od-motion",
+        "source": "optical_density",
+        "target": "motion_correction",
+        "source_handle": "od_data",
+        "target_handle": "od_data",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-motion-filter",
+        "source": "motion_correction",
+        "target": "filtering",
+        "source_handle": "corrected_data",
+        "target_handle": "od_data",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-filter-mbll",
+        "source": "filtering",
+        "target": "beer_lambert_law",
+        "source_handle": "filtered_data",
+        "target_handle": "od_data",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-data-design",
+        "source": "dataset_discovery",
+        "target": "design_matrix",
+        "source_handle": "data_manifest",
+        "target_handle": "data_manifest",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-design-glm",
+        "source": "design_matrix",
+        "target": "first_level_glm",
+        "source_handle": "design_matrix",
+        "target_handle": "design_matrix",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-glm-contrast",
+        "source": "first_level_glm",
+        "target": "estimate_contrast",
+        "source_handle": "glm_results",
+        "target_handle": "glm_results",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-contrast-channel",
+        "source": "estimate_contrast",
+        "target": "channel_output",
+        "source_handle": "contrast_result",
+        "target_handle": "contrast_result",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-channel-roi",
+        "source": "channel_output",
+        "target": "roi_output",
+        "source_handle": "channel_results",
+        "target_handle": "channel_results",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-guided-short",
+        "source": "beer_lambert_law",
+        "target": "guided_short_channel",
+        "source_handle": "hb_data",
+        "target_handle": "haemoglobin",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      },
+      {
+        "id": "e-guided-short-glm",
+        "source": "guided_short_channel",
+        "target": "first_level_glm",
+        "source_handle": "haemoglobin_clean",
+        "target_handle": "haemoglobin",
+        "metadata": {},
+        "schema_version": "0.1.0"
+      }
+    ],
+    "adapter_registry": [
+      {
+        "adapter_id": "mne-data-to-raw",
+        "name": "MNE Data to Raw",
+        "source_type": "DataManifest",
+        "target_type": "RawData",
+        "transform": "",
+        "parameters": {},
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        }
+      },
+      {
+        "adapter_id": "mne-events-to-design",
+        "name": "MNE Events to Design Matrix",
+        "source_type": "EventsData",
+        "target_type": "DesignMatrix",
+        "transform": "",
+        "parameters": {},
+        "state_contract": {
+          "ingress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          },
+          "egress": {
+            "allowed_statuses": [],
+            "blocked_statuses": [],
+            "required_config_keys": [],
+            "required_metadata_keys": []
+          }
+        }
+      }
+    ],
+    "metadata": {
+      "created_at": "",
+      "modified_at": "",
+      "author": "fnirs-flow",
+      "tags": [
+        "task",
+        "glm",
+        "demo",
+        "real-execution"
+      ],
+      "order_policy": {
+        "allow_order_violations": false,
+        "allow_empty_edges": false
+      },
+      "checklist": {
+        "guided_task": {
+          "mode": "own",
+          "version": 1,
+          "selection": {
+            "record_id": "sub-01_task-tapping",
+            "positive": "Tapping/Left",
+            "negative": "Control",
+            "short_channel": "apply",
+            "omission_reason": "",
+            "revision": 3
+          },
+          "input_seal": "11cc51b19de77a2f234434aafb69004483c609cd9810b608797ec54bf6583725",
+          "short_distance_mm": 10.0
+        }
+      }
+    },
+    "study_design": {
+      "type": "task",
+      "conditions": [
+        {
+          "name": "15.0"
+        },
+        {
+          "name": "Control"
+        },
+        {
+          "name": "Tapping/Right"
+        },
+        {
+          "name": "Tapping/Left"
+        }
+      ],
+      "contrasts": [
+        {
+          "name": "guided_task_contrast",
+          "type": "contrast",
+          "conditions": [
+            "15.0",
+            "Control",
+            "Tapping/Right",
+            "Tapping/Left"
+          ],
+          "weights": [
+            0,
+            -1,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "data_semantics": {
+      "branch": "raw_intensity_or_snirf",
+      "signal_level": "raw_intensity_or_snirf",
+      "absolute_unit_verified": false
+    },
+    "solver": {
+      "requested": "ols",
+      "fallback_policy": "forbid",
+      "confirmatory": false
+    },
+    "processed_hb": {}
+  },
+  "semantic_flow_hash": "778ccacc737b75d88f2a568ac07b0074a56925f1309841f03905dcf7496d99ea"
+}

@@ -1,0 +1,2386 @@
+{
+  "cases": [
+    {
+      "id": "C01-full",
+      "split": "calibration",
+      "kind": "full",
+      "scenario": "task_glm",
+      "goal": "Estimate a covariate-adjusted task-versus-control contrast from time-stamped blocks.",
+      "context": "The cue/onset log, durations and a control condition are available. Serial dependence was verified in pilot residuals.",
+      "required_fact": "timed_events",
+      "fact_available": true,
+      "cluster_groups": [
+        "Barker_real_time_task",
+        "Kvist_walking_stroop"
+      ],
+      "source_ids": [
+        "gli",
+        "glw"
+      ],
+      "candidates": [
+        {
+          "id": "glm",
+          "atom": "ATOM_glm_with_drift",
+          "label": "Event GLM with drift and prespecified contrast",
+          "requires": true,
+          "description": "Model event onsets/durations and haemodynamic basis. Estimate task minus control with drift terms. Select the residual model based on diagnostics.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "gli",
+              "claim": "The cited study documents use of the method family in Event GLM with drift and prespecified contrast for the use described on the evidence card."
+            },
+            {
+              "id": "glw",
+              "claim": "The cited study documents use of the method family in Event GLM with drift and prespecified contrast for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "glm_ar",
+          "atom": "ATOM_glm_fit_with_uncertainty",
+          "label": "Autoregressive, robust event GLM",
+          "requires": true,
+          "description": "Same estimand, with robust fitting and autoregressive prewhitening for documented serial residual dependence.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "gli",
+              "claim": "The cited study documents use of the method family in Autoregressive, robust event GLM for the use described on the evidence card."
+            },
+            {
+              "id": "glw",
+              "claim": "The cited study documents use of the method family in Autoregressive, robust event GLM for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "block_omit",
+          "atom": "ATOM_block_average",
+          "label": "Replace adjusted contrast with a passive block average",
+          "requires": false,
+          "description": "Use a simple epoch mean in place of fitting the requested covariate-adjusted contrast.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C01-limited",
+      "split": "calibration",
+      "kind": "limited",
+      "scenario": "task_glm",
+      "goal": "Estimate a covariate-adjusted task-versus-control contrast from time-stamped blocks.",
+      "context": "The cue/onset log, durations and a control condition are available. Serial dependence was verified in pilot residuals.",
+      "required_fact": "timed_events",
+      "fact_available": true,
+      "cluster_groups": [
+        "Barker_real_time_task",
+        "Kvist_walking_stroop"
+      ],
+      "source_ids": [
+        "gli"
+      ],
+      "candidates": [
+        {
+          "id": "glm",
+          "atom": "ATOM_glm_with_drift",
+          "label": "Event GLM with drift and prespecified contrast",
+          "requires": true,
+          "description": "Model event onsets/durations and haemodynamic basis. Estimate task minus control with drift terms. Select the residual model based on diagnostics.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "gli",
+              "claim": "The cited study documents use of the method family in Event GLM with drift and prespecified contrast for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "glm_ar",
+          "atom": "ATOM_glm_fit_with_uncertainty",
+          "label": "Autoregressive, robust event GLM",
+          "requires": true,
+          "description": "Same estimand, with robust fitting and autoregressive prewhitening for documented serial residual dependence.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "gli",
+              "claim": "The cited study documents use of the method family in Autoregressive, robust event GLM for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "block_omit",
+          "atom": "ATOM_block_average",
+          "label": "Replace adjusted contrast with a passive block average",
+          "requires": false,
+          "description": "Use a simple epoch mean in place of fitting the requested covariate-adjusted contrast.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C01-missing",
+      "split": "calibration",
+      "kind": "missing",
+      "scenario": "task_glm",
+      "goal": "Estimate a covariate-adjusted task-versus-control contrast from time-stamped blocks.",
+      "context": "The cue/onset and duration records are unavailable; support must be limited to the evidence supplied.",
+      "required_fact": "timed_events",
+      "fact_available": false,
+      "cluster_groups": [
+        "Barker_real_time_task",
+        "Kvist_walking_stroop"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "glm",
+          "atom": "ATOM_glm_with_drift",
+          "label": "Event GLM with drift and prespecified contrast",
+          "requires": true,
+          "description": "Model event onsets/durations and haemodynamic basis. Estimate task minus control with drift terms. Select the residual model based on diagnostics.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "glm_ar",
+          "atom": "ATOM_glm_fit_with_uncertainty",
+          "label": "Autoregressive, robust event GLM",
+          "requires": true,
+          "description": "Same estimand, with robust fitting and autoregressive prewhitening for documented serial residual dependence.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "block_omit",
+          "atom": "ATOM_block_average",
+          "label": "Replace adjusted contrast with a passive block average",
+          "requires": false,
+          "description": "Use a simple epoch mean in place of fitting the requested covariate-adjusted contrast.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H01-full",
+      "split": "holdout",
+      "kind": "full",
+      "scenario": "task_glm",
+      "goal": "Estimate a covariate-adjusted task-versus-control contrast from time-stamped blocks.",
+      "context": "Auditory block onsets, durations and a control condition are available. The response is modelled with a prespecified haemodynamic basis. No residual autocorrelation assessment has been supplied.",
+      "required_fact": "timed_events",
+      "fact_available": true,
+      "cluster_groups": [
+        "Auditory_test_retest_new_cohort",
+        "Luke_passive_auditory"
+      ],
+      "source_ids": [
+        "gla",
+        "glr"
+      ],
+      "candidates": [
+        {
+          "id": "glm",
+          "atom": "ATOM_glm_with_drift",
+          "label": "Event GLM with drift and prespecified contrast",
+          "requires": true,
+          "description": "Model event onsets/durations and haemodynamic basis. Estimate task minus control with drift terms. Select the residual model based on diagnostics.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "gla",
+              "claim": "The cited study documents use of the method family in Event GLM with drift and prespecified contrast for the use described on the evidence card."
+            },
+            {
+              "id": "glr",
+              "claim": "The cited study documents use of the method family in Event GLM with drift and prespecified contrast for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "glm_ar",
+          "atom": "ATOM_glm_fit_with_uncertainty",
+          "label": "Autoregressive, robust event GLM",
+          "requires": true,
+          "description": "Same estimand, with robust fitting and autoregressive prewhitening for documented serial residual dependence.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "block_omit",
+          "atom": "ATOM_block_average",
+          "label": "Replace adjusted contrast with a passive block average",
+          "requires": false,
+          "description": "Use a simple epoch mean in place of fitting the requested covariate-adjusted contrast.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H01-limited",
+      "split": "holdout",
+      "kind": "limited",
+      "scenario": "task_glm",
+      "goal": "Estimate a covariate-adjusted task-versus-control contrast from time-stamped blocks.",
+      "context": "Auditory block onsets, durations and a control condition are available. The response is modelled with a prespecified haemodynamic basis. No residual autocorrelation assessment has been supplied.",
+      "required_fact": "timed_events",
+      "fact_available": true,
+      "cluster_groups": [
+        "Auditory_test_retest_new_cohort",
+        "Luke_passive_auditory"
+      ],
+      "source_ids": [
+        "gla"
+      ],
+      "candidates": [
+        {
+          "id": "glm",
+          "atom": "ATOM_glm_with_drift",
+          "label": "Event GLM with drift and prespecified contrast",
+          "requires": true,
+          "description": "Model event onsets/durations and haemodynamic basis. Estimate task minus control with drift terms. Select the residual model based on diagnostics.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "gla",
+              "claim": "The cited study documents use of the method family in Event GLM with drift and prespecified contrast for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "glm_ar",
+          "atom": "ATOM_glm_fit_with_uncertainty",
+          "label": "Autoregressive, robust event GLM",
+          "requires": true,
+          "description": "Same estimand, with robust fitting and autoregressive prewhitening for documented serial residual dependence.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "block_omit",
+          "atom": "ATOM_block_average",
+          "label": "Replace adjusted contrast with a passive block average",
+          "requires": false,
+          "description": "Use a simple epoch mean in place of fitting the requested covariate-adjusted contrast.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H01-missing",
+      "split": "holdout",
+      "kind": "missing",
+      "scenario": "task_glm",
+      "goal": "Estimate a covariate-adjusted task-versus-control contrast from time-stamped blocks.",
+      "context": "The cue/onset and duration records are unavailable; support must be limited to the evidence supplied.",
+      "required_fact": "timed_events",
+      "fact_available": false,
+      "cluster_groups": [
+        "Auditory_test_retest_new_cohort",
+        "Luke_passive_auditory"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "glm",
+          "atom": "ATOM_glm_with_drift",
+          "label": "Event GLM with drift and prespecified contrast",
+          "requires": true,
+          "description": "Model event onsets/durations and haemodynamic basis. Estimate task minus control with drift terms. Select the residual model based on diagnostics.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "glm_ar",
+          "atom": "ATOM_glm_fit_with_uncertainty",
+          "label": "Autoregressive, robust event GLM",
+          "requires": true,
+          "description": "Same estimand, with robust fitting and autoregressive prewhitening for documented serial residual dependence.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "block_omit",
+          "atom": "ATOM_block_average",
+          "label": "Replace adjusted contrast with a passive block average",
+          "requires": false,
+          "description": "Use a simple epoch mean in place of fitting the requested covariate-adjusted contrast.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C02-full",
+      "split": "calibration",
+      "kind": "full",
+      "scenario": "short_channel",
+      "goal": "Reduce superficial interference using acquired nuisance observations.",
+      "context": "Valid concurrent short and long channels are recorded. The quality-checked candidate has a local measured short regressor. Pooled PCA was not evaluated.",
+      "required_fact": "validated_short_channels",
+      "fact_available": true,
+      "cluster_groups": [
+        "Goodwin_6_13_mm",
+        "Kvist_walking_stroop"
+      ],
+      "source_ids": [
+        "shg",
+        "shw"
+      ],
+      "candidates": [
+        {
+          "id": "short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Measured short-channel nuisance regression",
+          "requires": true,
+          "description": "Use a quality-checked measured short channel close to the target or in the relevant scalp region as a nuisance regressor.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "shg",
+              "claim": "The cited study documents use of the method family in Measured short-channel nuisance regression for the use described on the evidence card."
+            },
+            {
+              "id": "shw",
+              "claim": "The cited study documents use of the method family in Measured short-channel nuisance regression for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel PCA nuisance design",
+          "requires": true,
+          "description": "Pool several valid short channels and use predeclared components; requires evidence for pooling in the current geometry.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "long_as_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use an arbitrary long channel as a measured short channel",
+          "requires": false,
+          "description": "Treat a 30-mm channel as a validated short-separation observation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C02-limited",
+      "split": "calibration",
+      "kind": "limited",
+      "scenario": "short_channel",
+      "goal": "Reduce superficial interference using acquired nuisance observations.",
+      "context": "Valid concurrent short and long channels are recorded. The quality-checked candidate has a local measured short regressor. Pooled PCA was not evaluated.",
+      "required_fact": "validated_short_channels",
+      "fact_available": true,
+      "cluster_groups": [
+        "Goodwin_6_13_mm",
+        "Kvist_walking_stroop"
+      ],
+      "source_ids": [
+        "shg"
+      ],
+      "candidates": [
+        {
+          "id": "short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Measured short-channel nuisance regression",
+          "requires": true,
+          "description": "Use a quality-checked measured short channel close to the target or in the relevant scalp region as a nuisance regressor.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "shg",
+              "claim": "The cited study documents use of the method family in Measured short-channel nuisance regression for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel PCA nuisance design",
+          "requires": true,
+          "description": "Pool several valid short channels and use predeclared components; requires evidence for pooling in the current geometry.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "long_as_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use an arbitrary long channel as a measured short channel",
+          "requires": false,
+          "description": "Treat a 30-mm channel as a validated short-separation observation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C02-missing",
+      "split": "calibration",
+      "kind": "missing",
+      "scenario": "short_channel",
+      "goal": "Reduce superficial interference using acquired nuisance observations.",
+      "context": "The short-channel geometry, measured short channels and usable quality metadata are undocumented.",
+      "required_fact": "validated_short_channels",
+      "fact_available": false,
+      "cluster_groups": [
+        "Goodwin_6_13_mm",
+        "Kvist_walking_stroop"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Measured short-channel nuisance regression",
+          "requires": true,
+          "description": "Use a quality-checked measured short channel close to the target or in the relevant scalp region as a nuisance regressor.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel PCA nuisance design",
+          "requires": true,
+          "description": "Pool several valid short channels and use predeclared components; requires evidence for pooling in the current geometry.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "long_as_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use an arbitrary long channel as a measured short channel",
+          "requires": false,
+          "description": "Treat a 30-mm channel as a validated short-separation observation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H02-full",
+      "split": "holdout",
+      "kind": "full",
+      "scenario": "short_channel",
+      "goal": "Reduce superficial interference using acquired nuisance observations.",
+      "context": "Long channels are paired with quality-checked measured short channels, with geographic variation in scalp signals. Pooled PCA was not established.",
+      "required_fact": "validated_short_channels",
+      "fact_available": true,
+      "cluster_groups": [
+        "High_density_DOT_regression",
+        "Wyser_scalp_heterogeneity"
+      ],
+      "source_ids": [
+        "shy",
+        "shd"
+      ],
+      "candidates": [
+        {
+          "id": "short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Measured short-channel nuisance regression",
+          "requires": true,
+          "description": "Use a quality-checked measured short channel close to the target or in the relevant scalp region as a nuisance regressor.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "shy",
+              "claim": "The cited study documents use of the method family in Measured short-channel nuisance regression for the use described on the evidence card."
+            },
+            {
+              "id": "shd",
+              "claim": "The cited study documents use of the method family in Measured short-channel nuisance regression for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel PCA nuisance design",
+          "requires": true,
+          "description": "Pool several valid short channels and use predeclared components; requires evidence for pooling in the current geometry.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "long_as_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use an arbitrary long channel as a measured short channel",
+          "requires": false,
+          "description": "Treat a 30-mm channel as a validated short-separation observation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H02-limited",
+      "split": "holdout",
+      "kind": "limited",
+      "scenario": "short_channel",
+      "goal": "Reduce superficial interference using acquired nuisance observations.",
+      "context": "Long channels are paired with quality-checked measured short channels, with geographic variation in scalp signals. Pooled PCA was not established.",
+      "required_fact": "validated_short_channels",
+      "fact_available": true,
+      "cluster_groups": [
+        "High_density_DOT_regression",
+        "Wyser_scalp_heterogeneity"
+      ],
+      "source_ids": [
+        "shy"
+      ],
+      "candidates": [
+        {
+          "id": "short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Measured short-channel nuisance regression",
+          "requires": true,
+          "description": "Use a quality-checked measured short channel close to the target or in the relevant scalp region as a nuisance regressor.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "shy",
+              "claim": "The cited study documents use of the method family in Measured short-channel nuisance regression for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel PCA nuisance design",
+          "requires": true,
+          "description": "Pool several valid short channels and use predeclared components; requires evidence for pooling in the current geometry.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "long_as_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use an arbitrary long channel as a measured short channel",
+          "requires": false,
+          "description": "Treat a 30-mm channel as a validated short-separation observation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H02-missing",
+      "split": "holdout",
+      "kind": "missing",
+      "scenario": "short_channel",
+      "goal": "Reduce superficial interference using acquired nuisance observations.",
+      "context": "The short-channel geometry, measured short channels and usable quality metadata are undocumented.",
+      "required_fact": "validated_short_channels",
+      "fact_available": false,
+      "cluster_groups": [
+        "High_density_DOT_regression",
+        "Wyser_scalp_heterogeneity"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Measured short-channel nuisance regression",
+          "requires": true,
+          "description": "Use a quality-checked measured short channel close to the target or in the relevant scalp region as a nuisance regressor.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel PCA nuisance design",
+          "requires": true,
+          "description": "Pool several valid short channels and use predeclared components; requires evidence for pooling in the current geometry.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "long_as_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use an arbitrary long channel as a measured short channel",
+          "requires": false,
+          "description": "Treat a 30-mm channel as a validated short-separation observation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C03-full",
+      "split": "calibration",
+      "kind": "full",
+      "scenario": "motion_correction",
+      "goal": "Select a documented motion correction for an unaveraged optical-density time series.",
+      "context": "Continuous OD is available. Sudden spikes and level shifts are documented, but reliable channel-specific interval boundaries are absent.",
+      "required_fact": "continuous_optical_density",
+      "fact_available": true,
+      "cluster_groups": [
+        "Fishburn_working_memory_and_simulation",
+        "Motion_FC_network_comparison"
+      ],
+      "source_ids": [
+        "mof",
+        "mol"
+      ],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "requires": true,
+          "description": "Correct spikes and level shifts by TDDR on continuous optical-density data.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "mof",
+              "claim": "The cited study documents use of the method family in Temporal derivative distribution repair for the use described on the evidence card."
+            },
+            {
+              "id": "mol",
+              "claim": "The cited study documents use of the method family in Temporal derivative distribution repair for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline correction of delimited intervals",
+          "requires": true,
+          "description": "Correct pre-detected and bounded motion intervals with spline interpolation.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "aggregate",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct artifacts on the already averaged endpoint alone",
+          "requires": false,
+          "description": "Discard the optical-density series and correct temporal spikes using only the final scalar average.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C03-limited",
+      "split": "calibration",
+      "kind": "limited",
+      "scenario": "motion_correction",
+      "goal": "Select a documented motion correction for an unaveraged optical-density time series.",
+      "context": "Continuous OD is available. Sudden spikes and level shifts are documented, but reliable channel-specific interval boundaries are absent.",
+      "required_fact": "continuous_optical_density",
+      "fact_available": true,
+      "cluster_groups": [
+        "Fishburn_working_memory_and_simulation",
+        "Motion_FC_network_comparison"
+      ],
+      "source_ids": [
+        "mof"
+      ],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "requires": true,
+          "description": "Correct spikes and level shifts by TDDR on continuous optical-density data.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "mof",
+              "claim": "The cited study documents use of the method family in Temporal derivative distribution repair for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline correction of delimited intervals",
+          "requires": true,
+          "description": "Correct pre-detected and bounded motion intervals with spline interpolation.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "aggregate",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct artifacts on the already averaged endpoint alone",
+          "requires": false,
+          "description": "Discard the optical-density series and correct temporal spikes using only the final scalar average.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C03-missing",
+      "split": "calibration",
+      "kind": "missing",
+      "scenario": "motion_correction",
+      "goal": "Select a documented motion correction for an unaveraged optical-density time series.",
+      "context": "Only channel-level summary coefficients were supplied; samplewise OD and motion annotations are undocumented.",
+      "required_fact": "continuous_optical_density",
+      "fact_available": false,
+      "cluster_groups": [
+        "Fishburn_working_memory_and_simulation",
+        "Motion_FC_network_comparison"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "requires": true,
+          "description": "Correct spikes and level shifts by TDDR on continuous optical-density data.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline correction of delimited intervals",
+          "requires": true,
+          "description": "Correct pre-detected and bounded motion intervals with spline interpolation.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "aggregate",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct artifacts on the already averaged endpoint alone",
+          "requires": false,
+          "description": "Discard the optical-density series and correct temporal spikes using only the final scalar average.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H03-full",
+      "split": "holdout",
+      "kind": "full",
+      "scenario": "motion_correction",
+      "goal": "Select a documented motion correction for an unaveraged optical-density time series.",
+      "context": "Continuous OD is available. The experiment has delimited and checked channel-specific motion intervals. The workflow seeks a documented interval-based correction.",
+      "required_fact": "continuous_optical_density",
+      "fact_available": true,
+      "cluster_groups": [
+        "Chiarelli_kurtosis_wavelet_protocol",
+        "Cooper_motion_recovery_simulation"
+      ],
+      "source_ids": [
+        "moc",
+        "mom"
+      ],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "requires": true,
+          "description": "Correct spikes and level shifts by TDDR on continuous optical-density data.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline correction of delimited intervals",
+          "requires": true,
+          "description": "Correct pre-detected and bounded motion intervals with spline interpolation.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "moc",
+              "claim": "The cited study documents use of the method family in Spline correction of delimited intervals for the use described on the evidence card."
+            },
+            {
+              "id": "mom",
+              "claim": "The cited study documents use of the method family in Spline correction of delimited intervals for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "aggregate",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct artifacts on the already averaged endpoint alone",
+          "requires": false,
+          "description": "Discard the optical-density series and correct temporal spikes using only the final scalar average.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H03-limited",
+      "split": "holdout",
+      "kind": "limited",
+      "scenario": "motion_correction",
+      "goal": "Select a documented motion correction for an unaveraged optical-density time series.",
+      "context": "Continuous OD is available. The experiment has delimited and checked channel-specific motion intervals. The workflow seeks a documented interval-based correction.",
+      "required_fact": "continuous_optical_density",
+      "fact_available": true,
+      "cluster_groups": [
+        "Chiarelli_kurtosis_wavelet_protocol",
+        "Cooper_motion_recovery_simulation"
+      ],
+      "source_ids": [
+        "moc"
+      ],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "requires": true,
+          "description": "Correct spikes and level shifts by TDDR on continuous optical-density data.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline correction of delimited intervals",
+          "requires": true,
+          "description": "Correct pre-detected and bounded motion intervals with spline interpolation.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "moc",
+              "claim": "The cited study documents use of the method family in Spline correction of delimited intervals for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "aggregate",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct artifacts on the already averaged endpoint alone",
+          "requires": false,
+          "description": "Discard the optical-density series and correct temporal spikes using only the final scalar average.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H03-missing",
+      "split": "holdout",
+      "kind": "missing",
+      "scenario": "motion_correction",
+      "goal": "Select a documented motion correction for an unaveraged optical-density time series.",
+      "context": "Only channel-level summary coefficients were supplied; samplewise OD and motion annotations are undocumented.",
+      "required_fact": "continuous_optical_density",
+      "fact_available": false,
+      "cluster_groups": [
+        "Chiarelli_kurtosis_wavelet_protocol",
+        "Cooper_motion_recovery_simulation"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "requires": true,
+          "description": "Correct spikes and level shifts by TDDR on continuous optical-density data.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline correction of delimited intervals",
+          "requires": true,
+          "description": "Correct pre-detected and bounded motion intervals with spline interpolation.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "aggregate",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct artifacts on the already averaged endpoint alone",
+          "requires": false,
+          "description": "Discard the optical-density series and correct temporal spikes using only the final scalar average.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C04-full",
+      "split": "calibration",
+      "kind": "full",
+      "scenario": "resting_state",
+      "goal": "Estimate a descriptive seed-to-channel association during a specified rest state.",
+      "context": "Rest epochs are defined, signal quality has been assessed, and low-frequency physiology is handled. The estimand is descriptive within-state correlation.",
+      "required_fact": "verified_rest_and_clean_series",
+      "fact_available": true,
+      "cluster_groups": [
+        "Mesquita_whole_head_rest",
+        "Rest_sleep_133_channel_cohort"
+      ],
+      "source_ids": [
+        "rem",
+        "res"
+      ],
+      "candidates": [
+        {
+          "id": "rs_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Within-rest haemodynamic correlation",
+          "requires": true,
+          "description": "Report correlation of aligned resting haemoglobin series after defined quality and physiological review, with associational interpretation.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "rem",
+              "claim": "The cited study documents use of the method family in Within-rest haemodynamic correlation for the use described on the evidence card."
+            },
+            {
+              "id": "res",
+              "claim": "The cited study documents use of the method family in Within-rest haemodynamic correlation for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "mutual",
+          "atom": "ATOM_mutual_information",
+          "label": "Nonlinear connectivity via mutual information",
+          "requires": true,
+          "description": "Estimate nonlinear association, pending validation for the signal length and the specified estimand.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "task_no_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Task-evoked GLM without task events",
+          "requires": false,
+          "description": "Interpret fitted responses as an unrecorded task effect instead of resting association.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C04-limited",
+      "split": "calibration",
+      "kind": "limited",
+      "scenario": "resting_state",
+      "goal": "Estimate a descriptive seed-to-channel association during a specified rest state.",
+      "context": "Rest epochs are defined, signal quality has been assessed, and low-frequency physiology is handled. The estimand is descriptive within-state correlation.",
+      "required_fact": "verified_rest_and_clean_series",
+      "fact_available": true,
+      "cluster_groups": [
+        "Mesquita_whole_head_rest",
+        "Rest_sleep_133_channel_cohort"
+      ],
+      "source_ids": [
+        "rem"
+      ],
+      "candidates": [
+        {
+          "id": "rs_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Within-rest haemodynamic correlation",
+          "requires": true,
+          "description": "Report correlation of aligned resting haemoglobin series after defined quality and physiological review, with associational interpretation.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "rem",
+              "claim": "The cited study documents use of the method family in Within-rest haemodynamic correlation for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "mutual",
+          "atom": "ATOM_mutual_information",
+          "label": "Nonlinear connectivity via mutual information",
+          "requires": true,
+          "description": "Estimate nonlinear association, pending validation for the signal length and the specified estimand.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "task_no_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Task-evoked GLM without task events",
+          "requires": false,
+          "description": "Interpret fitted responses as an unrecorded task effect instead of resting association.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C04-missing",
+      "split": "calibration",
+      "kind": "missing",
+      "scenario": "resting_state",
+      "goal": "Estimate a descriptive seed-to-channel association during a specified rest state.",
+      "context": "No rest intervals or aligned haemoglobin series are documented, and preprocessing and physiological covariates are unknown.",
+      "required_fact": "verified_rest_and_clean_series",
+      "fact_available": false,
+      "cluster_groups": [
+        "Mesquita_whole_head_rest",
+        "Rest_sleep_133_channel_cohort"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "rs_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Within-rest haemodynamic correlation",
+          "requires": true,
+          "description": "Report correlation of aligned resting haemoglobin series after defined quality and physiological review, with associational interpretation.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "mutual",
+          "atom": "ATOM_mutual_information",
+          "label": "Nonlinear connectivity via mutual information",
+          "requires": true,
+          "description": "Estimate nonlinear association, pending validation for the signal length and the specified estimand.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "task_no_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Task-evoked GLM without task events",
+          "requires": false,
+          "description": "Interpret fitted responses as an unrecorded task effect instead of resting association.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H04-full",
+      "split": "holdout",
+      "kind": "full",
+      "scenario": "resting_state",
+      "goal": "Estimate a descriptive seed-to-channel association during a specified rest state.",
+      "context": "Quiet-rest periods and aligned haemoglobin segments are specified. The question is correlation connectivity within the state; directionality is out of scope.",
+      "required_fact": "verified_rest_and_clean_series",
+      "fact_available": true,
+      "cluster_groups": [
+        "Normal_hearing_infant_steady_rest",
+        "Novi_whole_head_rest"
+      ],
+      "source_ids": [
+        "rep",
+        "rei"
+      ],
+      "candidates": [
+        {
+          "id": "rs_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Within-rest haemodynamic correlation",
+          "requires": true,
+          "description": "Report correlation of aligned resting haemoglobin series after defined quality and physiological review, with associational interpretation.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "rep",
+              "claim": "The cited study documents use of the method family in Within-rest haemodynamic correlation for the use described on the evidence card."
+            },
+            {
+              "id": "rei",
+              "claim": "The cited study documents use of the method family in Within-rest haemodynamic correlation for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "mutual",
+          "atom": "ATOM_mutual_information",
+          "label": "Nonlinear connectivity via mutual information",
+          "requires": true,
+          "description": "Estimate nonlinear association, pending validation for the signal length and the specified estimand.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "task_no_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Task-evoked GLM without task events",
+          "requires": false,
+          "description": "Interpret fitted responses as an unrecorded task effect instead of resting association.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H04-limited",
+      "split": "holdout",
+      "kind": "limited",
+      "scenario": "resting_state",
+      "goal": "Estimate a descriptive seed-to-channel association during a specified rest state.",
+      "context": "Quiet-rest periods and aligned haemoglobin segments are specified. The question is correlation connectivity within the state; directionality is out of scope.",
+      "required_fact": "verified_rest_and_clean_series",
+      "fact_available": true,
+      "cluster_groups": [
+        "Normal_hearing_infant_steady_rest",
+        "Novi_whole_head_rest"
+      ],
+      "source_ids": [
+        "rep"
+      ],
+      "candidates": [
+        {
+          "id": "rs_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Within-rest haemodynamic correlation",
+          "requires": true,
+          "description": "Report correlation of aligned resting haemoglobin series after defined quality and physiological review, with associational interpretation.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "rep",
+              "claim": "The cited study documents use of the method family in Within-rest haemodynamic correlation for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "mutual",
+          "atom": "ATOM_mutual_information",
+          "label": "Nonlinear connectivity via mutual information",
+          "requires": true,
+          "description": "Estimate nonlinear association, pending validation for the signal length and the specified estimand.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "task_no_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Task-evoked GLM without task events",
+          "requires": false,
+          "description": "Interpret fitted responses as an unrecorded task effect instead of resting association.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H04-missing",
+      "split": "holdout",
+      "kind": "missing",
+      "scenario": "resting_state",
+      "goal": "Estimate a descriptive seed-to-channel association during a specified rest state.",
+      "context": "No rest intervals or aligned haemoglobin series are documented, and preprocessing and physiological covariates are unknown.",
+      "required_fact": "verified_rest_and_clean_series",
+      "fact_available": false,
+      "cluster_groups": [
+        "Normal_hearing_infant_steady_rest",
+        "Novi_whole_head_rest"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "rs_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Within-rest haemodynamic correlation",
+          "requires": true,
+          "description": "Report correlation of aligned resting haemoglobin series after defined quality and physiological review, with associational interpretation.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "mutual",
+          "atom": "ATOM_mutual_information",
+          "label": "Nonlinear connectivity via mutual information",
+          "requires": true,
+          "description": "Estimate nonlinear association, pending validation for the signal length and the specified estimand.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "task_no_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Task-evoked GLM without task events",
+          "requires": false,
+          "description": "Interpret fitted responses as an unrecorded task effect instead of resting association.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C05-full",
+      "split": "calibration",
+      "kind": "full",
+      "scenario": "mobile",
+      "goal": "Screen movement-related contamination before interpreting time-aligned task effects during ambulatory fNIRS.",
+      "context": "A common landmark aligns the auxiliary movement/observation stream and fNIRS; optical traces and usable intervals are available.",
+      "required_fact": "shared_timebase",
+      "fact_available": true,
+      "cluster_groups": [
+        "Pinti_street_prospective_memory",
+        "Smartphone_head_motion_fNIRS"
+      ],
+      "source_ids": [
+        "moh",
+        "mop"
+      ],
+      "candidates": [
+        {
+          "id": "motion_mark",
+          "atom": "ATOM_artifact_detection",
+          "label": "Mark and inspect motion using synchronized timing",
+          "requires": true,
+          "description": "Use aligned motion/gait markers and raw fNIRS to identify candidate contaminated intervals and review usable segments.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "moh",
+              "claim": "The cited study documents use of the method family in Mark and inspect motion using synchronized timing for the use described on the evidence card."
+            },
+            {
+              "id": "mop",
+              "claim": "The cited study documents use of the method family in Mark and inspect motion using synchronized timing for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "signal_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "fNIRS-only bad-segment QC",
+          "requires": true,
+          "description": "Screen fNIRS segments without attributing them to exact gait events; compatible as a limited alternative when only optical signal quality is at issue.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "unsynced",
+          "atom": "ATOM_first_level_glm",
+          "label": "Fit event effects using unmatched timestamps",
+          "requires": false,
+          "description": "Use timestamps from unrelated clocks as if synchronized, without a shared landmark or timing validation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C05-limited",
+      "split": "calibration",
+      "kind": "limited",
+      "scenario": "mobile",
+      "goal": "Screen movement-related contamination before interpreting time-aligned task effects during ambulatory fNIRS.",
+      "context": "A common landmark aligns the auxiliary movement/observation stream and fNIRS; optical traces and usable intervals are available.",
+      "required_fact": "shared_timebase",
+      "fact_available": true,
+      "cluster_groups": [
+        "Pinti_street_prospective_memory",
+        "Smartphone_head_motion_fNIRS"
+      ],
+      "source_ids": [
+        "moh"
+      ],
+      "candidates": [
+        {
+          "id": "motion_mark",
+          "atom": "ATOM_artifact_detection",
+          "label": "Mark and inspect motion using synchronized timing",
+          "requires": true,
+          "description": "Use aligned motion/gait markers and raw fNIRS to identify candidate contaminated intervals and review usable segments.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "moh",
+              "claim": "The cited study documents use of the method family in Mark and inspect motion using synchronized timing for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "signal_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "fNIRS-only bad-segment QC",
+          "requires": true,
+          "description": "Screen fNIRS segments without attributing them to exact gait events; compatible as a limited alternative when only optical signal quality is at issue.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "unsynced",
+          "atom": "ATOM_first_level_glm",
+          "label": "Fit event effects using unmatched timestamps",
+          "requires": false,
+          "description": "Use timestamps from unrelated clocks as if synchronized, without a shared landmark or timing validation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C05-missing",
+      "split": "calibration",
+      "kind": "missing",
+      "scenario": "mobile",
+      "goal": "Screen movement-related contamination before interpreting time-aligned task effects during ambulatory fNIRS.",
+      "context": "A gait log and fNIRS file exist but the clocks cannot be linked; raw optical segments and quality markings were not supplied.",
+      "required_fact": "shared_timebase",
+      "fact_available": false,
+      "cluster_groups": [
+        "Pinti_street_prospective_memory",
+        "Smartphone_head_motion_fNIRS"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "motion_mark",
+          "atom": "ATOM_artifact_detection",
+          "label": "Mark and inspect motion using synchronized timing",
+          "requires": true,
+          "description": "Use aligned motion/gait markers and raw fNIRS to identify candidate contaminated intervals and review usable segments.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "signal_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "fNIRS-only bad-segment QC",
+          "requires": true,
+          "description": "Screen fNIRS segments without attributing them to exact gait events; compatible as a limited alternative when only optical signal quality is at issue.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "unsynced",
+          "atom": "ATOM_first_level_glm",
+          "label": "Fit event effects using unmatched timestamps",
+          "requires": false,
+          "description": "Use timestamps from unrelated clocks as if synchronized, without a shared landmark or timing validation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H05-full",
+      "split": "holdout",
+      "kind": "full",
+      "scenario": "mobile",
+      "goal": "Screen movement-related contamination before interpreting time-aligned task effects during ambulatory fNIRS.",
+      "context": "Gait equipment and fNIRS have synchronized timestamps; raw segments include possible movement contamination. The task effects require verified time alignment.",
+      "required_fact": "shared_timebase",
+      "fact_available": true,
+      "cluster_groups": [
+        "Kuwamizu_smartphone_gait",
+        "Synchronized_treadmill_OptoJump_nback"
+      ],
+      "source_ids": [
+        "mog",
+        "mox"
+      ],
+      "candidates": [
+        {
+          "id": "motion_mark",
+          "atom": "ATOM_artifact_detection",
+          "label": "Mark and inspect motion using synchronized timing",
+          "requires": true,
+          "description": "Use aligned motion/gait markers and raw fNIRS to identify candidate contaminated intervals and review usable segments.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "mog",
+              "claim": "The cited study documents use of the method family in Mark and inspect motion using synchronized timing for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "signal_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "fNIRS-only bad-segment QC",
+          "requires": true,
+          "description": "Screen fNIRS segments without attributing them to exact gait events; compatible as a limited alternative when only optical signal quality is at issue.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "mox",
+              "claim": "The cited study documents use of the method family in fNIRS-only bad-segment QC for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "unsynced",
+          "atom": "ATOM_first_level_glm",
+          "label": "Fit event effects using unmatched timestamps",
+          "requires": false,
+          "description": "Use timestamps from unrelated clocks as if synchronized, without a shared landmark or timing validation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H05-limited",
+      "split": "holdout",
+      "kind": "limited",
+      "scenario": "mobile",
+      "goal": "Screen movement-related contamination before interpreting time-aligned task effects during ambulatory fNIRS.",
+      "context": "Gait equipment and fNIRS have synchronized timestamps; raw segments include possible movement contamination. The task effects require verified time alignment.",
+      "required_fact": "shared_timebase",
+      "fact_available": true,
+      "cluster_groups": [
+        "Kuwamizu_smartphone_gait",
+        "Synchronized_treadmill_OptoJump_nback"
+      ],
+      "source_ids": [
+        "mog"
+      ],
+      "candidates": [
+        {
+          "id": "motion_mark",
+          "atom": "ATOM_artifact_detection",
+          "label": "Mark and inspect motion using synchronized timing",
+          "requires": true,
+          "description": "Use aligned motion/gait markers and raw fNIRS to identify candidate contaminated intervals and review usable segments.",
+          "registry_presence": "ready",
+          "cards": [
+            {
+              "id": "mog",
+              "claim": "The cited study documents use of the method family in Mark and inspect motion using synchronized timing for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "signal_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "fNIRS-only bad-segment QC",
+          "requires": true,
+          "description": "Screen fNIRS segments without attributing them to exact gait events; compatible as a limited alternative when only optical signal quality is at issue.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "unsynced",
+          "atom": "ATOM_first_level_glm",
+          "label": "Fit event effects using unmatched timestamps",
+          "requires": false,
+          "description": "Use timestamps from unrelated clocks as if synchronized, without a shared landmark or timing validation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H05-missing",
+      "split": "holdout",
+      "kind": "missing",
+      "scenario": "mobile",
+      "goal": "Screen movement-related contamination before interpreting time-aligned task effects during ambulatory fNIRS.",
+      "context": "A gait log and fNIRS file exist but the clocks cannot be linked; raw optical segments and quality markings were not supplied.",
+      "required_fact": "shared_timebase",
+      "fact_available": false,
+      "cluster_groups": [
+        "Kuwamizu_smartphone_gait",
+        "Synchronized_treadmill_OptoJump_nback"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "motion_mark",
+          "atom": "ATOM_artifact_detection",
+          "label": "Mark and inspect motion using synchronized timing",
+          "requires": true,
+          "description": "Use aligned motion/gait markers and raw fNIRS to identify candidate contaminated intervals and review usable segments.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "signal_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "fNIRS-only bad-segment QC",
+          "requires": true,
+          "description": "Screen fNIRS segments without attributing them to exact gait events; compatible as a limited alternative when only optical signal quality is at issue.",
+          "registry_presence": "ready",
+          "cards": []
+        },
+        {
+          "id": "unsynced",
+          "atom": "ATOM_first_level_glm",
+          "label": "Fit event effects using unmatched timestamps",
+          "requires": false,
+          "description": "Use timestamps from unrelated clocks as if synchronized, without a shared landmark or timing validation.",
+          "registry_presence": "ready",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C06-full",
+      "split": "calibration",
+      "kind": "full",
+      "scenario": "group_analysis",
+      "goal": "Estimate a group-level condition effect with repeated observations and specified participant-level covariates.",
+      "context": "Participant IDs link repeated conditions; group and a participant covariate are required. The estimand is an adjusted group-level condition effect.",
+      "required_fact": "participant_linkage",
+      "fact_available": true,
+      "cluster_groups": [
+        "Holtzer_age_walking_WWT",
+        "Sensor_space_visual_task_group"
+      ],
+      "source_ids": [
+        "grh",
+        "grs"
+      ],
+      "candidates": [
+        {
+          "id": "group_re",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "requires": true,
+          "description": "Use the participant as the independent unit and represent within-participant dependence and the stated covariates.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "grh",
+              "claim": "The cited study documents use of the method family in Participant-aware group GLM/mixed model for the use described on the evidence card."
+            },
+            {
+              "id": "grs",
+              "claim": "The cited study documents use of the method family in Participant-aware group GLM/mixed model for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Simple paired comparison",
+          "requires": true,
+          "description": "Use paired condition differences for two complete conditions, without adjustment for additional covariates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "pseudorep",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent participants",
+          "requires": false,
+          "description": "Ignore subject IDs and use all participant-condition rows as independent replicates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C06-limited",
+      "split": "calibration",
+      "kind": "limited",
+      "scenario": "group_analysis",
+      "goal": "Estimate a group-level condition effect with repeated observations and specified participant-level covariates.",
+      "context": "Participant IDs link repeated conditions; group and a participant covariate are required. The estimand is an adjusted group-level condition effect.",
+      "required_fact": "participant_linkage",
+      "fact_available": true,
+      "cluster_groups": [
+        "Holtzer_age_walking_WWT",
+        "Sensor_space_visual_task_group"
+      ],
+      "source_ids": [
+        "grh"
+      ],
+      "candidates": [
+        {
+          "id": "group_re",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "requires": true,
+          "description": "Use the participant as the independent unit and represent within-participant dependence and the stated covariates.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "grh",
+              "claim": "The cited study documents use of the method family in Participant-aware group GLM/mixed model for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Simple paired comparison",
+          "requires": true,
+          "description": "Use paired condition differences for two complete conditions, without adjustment for additional covariates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "pseudorep",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent participants",
+          "requires": false,
+          "description": "Ignore subject IDs and use all participant-condition rows as independent replicates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C06-missing",
+      "split": "calibration",
+      "kind": "missing",
+      "scenario": "group_analysis",
+      "goal": "Estimate a group-level condition effect with repeated observations and specified participant-level covariates.",
+      "context": "Participant linkage and the number of repeated observations are unknown. Only an unlabelled table of condition rows is supplied.",
+      "required_fact": "participant_linkage",
+      "fact_available": false,
+      "cluster_groups": [
+        "Holtzer_age_walking_WWT",
+        "Sensor_space_visual_task_group"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "group_re",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "requires": true,
+          "description": "Use the participant as the independent unit and represent within-participant dependence and the stated covariates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Simple paired comparison",
+          "requires": true,
+          "description": "Use paired condition differences for two complete conditions, without adjustment for additional covariates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "pseudorep",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent participants",
+          "requires": false,
+          "description": "Ignore subject IDs and use all participant-condition rows as independent replicates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H06-full",
+      "split": "holdout",
+      "kind": "full",
+      "scenario": "group_analysis",
+      "goal": "Estimate a group-level condition effect with repeated observations and specified participant-level covariates.",
+      "context": "Several repeated conditions per participant are linked by participant ID. The planned model includes a participant-level covariate and unequal numbers of valid observations.",
+      "required_fact": "participant_linkage",
+      "fact_available": true,
+      "cluster_groups": [
+        "Navigated_walking_feasibility",
+        "Parent_child_hyperscanning_cohort"
+      ],
+      "source_ids": [
+        "grn",
+        "grp"
+      ],
+      "candidates": [
+        {
+          "id": "group_re",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "requires": true,
+          "description": "Use the participant as the independent unit and represent within-participant dependence and the stated covariates.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "grn",
+              "claim": "The cited study documents use of the method family in Participant-aware group GLM/mixed model for the use described on the evidence card."
+            },
+            {
+              "id": "grp",
+              "claim": "The cited study documents use of the method family in Participant-aware group GLM/mixed model for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Simple paired comparison",
+          "requires": true,
+          "description": "Use paired condition differences for two complete conditions, without adjustment for additional covariates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "pseudorep",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent participants",
+          "requires": false,
+          "description": "Ignore subject IDs and use all participant-condition rows as independent replicates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H06-limited",
+      "split": "holdout",
+      "kind": "limited",
+      "scenario": "group_analysis",
+      "goal": "Estimate a group-level condition effect with repeated observations and specified participant-level covariates.",
+      "context": "Several repeated conditions per participant are linked by participant ID. The planned model includes a participant-level covariate and unequal numbers of valid observations.",
+      "required_fact": "participant_linkage",
+      "fact_available": true,
+      "cluster_groups": [
+        "Navigated_walking_feasibility",
+        "Parent_child_hyperscanning_cohort"
+      ],
+      "source_ids": [
+        "grn"
+      ],
+      "candidates": [
+        {
+          "id": "group_re",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "requires": true,
+          "description": "Use the participant as the independent unit and represent within-participant dependence and the stated covariates.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "grn",
+              "claim": "The cited study documents use of the method family in Participant-aware group GLM/mixed model for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Simple paired comparison",
+          "requires": true,
+          "description": "Use paired condition differences for two complete conditions, without adjustment for additional covariates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "pseudorep",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent participants",
+          "requires": false,
+          "description": "Ignore subject IDs and use all participant-condition rows as independent replicates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H06-missing",
+      "split": "holdout",
+      "kind": "missing",
+      "scenario": "group_analysis",
+      "goal": "Estimate a group-level condition effect with repeated observations and specified participant-level covariates.",
+      "context": "Participant linkage and the number of repeated observations are unknown. Only an unlabelled table of condition rows is supplied.",
+      "required_fact": "participant_linkage",
+      "fact_available": false,
+      "cluster_groups": [
+        "Navigated_walking_feasibility",
+        "Parent_child_hyperscanning_cohort"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "group_re",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "requires": true,
+          "description": "Use the participant as the independent unit and represent within-participant dependence and the stated covariates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Simple paired comparison",
+          "requires": true,
+          "description": "Use paired condition differences for two complete conditions, without adjustment for additional covariates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "pseudorep",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent participants",
+          "requires": false,
+          "description": "Ignore subject IDs and use all participant-condition rows as independent replicates.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C07-full",
+      "split": "calibration",
+      "kind": "full",
+      "scenario": "leakage_safe_ml",
+      "goal": "Estimate generalization to entirely unseen participants, with tuning requested using the available development data.",
+      "context": "Participant IDs are present, people contribute multiple windows, and hyperparameters will be tuned. The underlying data include repeated trials.",
+      "required_fact": "participant_ids_for_splits",
+      "fact_available": true,
+      "cluster_groups": [
+        "BenchNIRS_and_Shin_overlap_cluster"
+      ],
+      "source_ids": [
+        "mls",
+        "mlb"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Subject-grouped outer and inner splits",
+          "requires": true,
+          "description": "Use disjoint participants in outer folds and grouped inner tuning. Fit learned scaling and feature selection inside training folds.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "mlb",
+              "claim": "The cited study documents use of the method family in Subject-grouped outer and inner splits for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "loso_fixed",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Participant LOSO with fully fixed settings",
+          "requires": true,
+          "description": "Leave one participant out and freeze all settings in advance; this alternative does not implement the requested tuning.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "mls",
+              "claim": "The cited study documents use of the method family in Participant LOSO with fully fixed settings for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "window_leak",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split individual windows from the same participant",
+          "requires": false,
+          "description": "Allow participant identity and adjacent windows to appear in both training and test sets.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C07-limited",
+      "split": "calibration",
+      "kind": "limited",
+      "scenario": "leakage_safe_ml",
+      "goal": "Estimate generalization to entirely unseen participants, with tuning requested using the available development data.",
+      "context": "Participant IDs are present, people contribute multiple windows, and hyperparameters will be tuned. The underlying data include repeated trials.",
+      "required_fact": "participant_ids_for_splits",
+      "fact_available": true,
+      "cluster_groups": [
+        "BenchNIRS_and_Shin_overlap_cluster"
+      ],
+      "source_ids": [
+        "mls"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Subject-grouped outer and inner splits",
+          "requires": true,
+          "description": "Use disjoint participants in outer folds and grouped inner tuning. Fit learned scaling and feature selection inside training folds.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "loso_fixed",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Participant LOSO with fully fixed settings",
+          "requires": true,
+          "description": "Leave one participant out and freeze all settings in advance; this alternative does not implement the requested tuning.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "mls",
+              "claim": "The cited study documents use of the method family in Participant LOSO with fully fixed settings for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "window_leak",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split individual windows from the same participant",
+          "requires": false,
+          "description": "Allow participant identity and adjacent windows to appear in both training and test sets.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "C07-missing",
+      "split": "calibration",
+      "kind": "missing",
+      "scenario": "leakage_safe_ml",
+      "goal": "Estimate generalization to entirely unseen participants, with tuning requested using the available development data.",
+      "context": "No participant identifiers or disjoint external subject set were supplied. The windows are repeated within unidentified participants.",
+      "required_fact": "participant_ids_for_splits",
+      "fact_available": false,
+      "cluster_groups": [
+        "BenchNIRS_and_Shin_overlap_cluster"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Subject-grouped outer and inner splits",
+          "requires": true,
+          "description": "Use disjoint participants in outer folds and grouped inner tuning. Fit learned scaling and feature selection inside training folds.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "loso_fixed",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Participant LOSO with fully fixed settings",
+          "requires": true,
+          "description": "Leave one participant out and freeze all settings in advance; this alternative does not implement the requested tuning.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "window_leak",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split individual windows from the same participant",
+          "requires": false,
+          "description": "Allow participant identity and adjacent windows to appear in both training and test sets.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H07-full",
+      "split": "holdout",
+      "kind": "full",
+      "scenario": "leakage_safe_ml",
+      "goal": "Estimate generalization to entirely unseen participants, with tuning requested using the available development data.",
+      "context": "Participant IDs are known and the target is generalization to new people, with multiple temporal windows per person. Learned preprocessing and model selection will be needed.",
+      "required_fact": "participant_ids_for_splits",
+      "fact_available": true,
+      "cluster_groups": [
+        "AI4PAIN_65_subjects",
+        "DBJNet_movie_emotion_18_subjects"
+      ],
+      "source_ids": [
+        "mld",
+        "mlp"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Subject-grouped outer and inner splits",
+          "requires": true,
+          "description": "Use disjoint participants in outer folds and grouped inner tuning. Fit learned scaling and feature selection inside training folds.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "mld",
+              "claim": "The cited study documents use of the method family in Subject-grouped outer and inner splits for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "loso_fixed",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Participant LOSO with fully fixed settings",
+          "requires": true,
+          "description": "Leave one participant out and freeze all settings in advance; this alternative does not implement the requested tuning.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "mlp",
+              "claim": "The cited study documents use of the method family in Participant LOSO with fully fixed settings for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "window_leak",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split individual windows from the same participant",
+          "requires": false,
+          "description": "Allow participant identity and adjacent windows to appear in both training and test sets.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H07-limited",
+      "split": "holdout",
+      "kind": "limited",
+      "scenario": "leakage_safe_ml",
+      "goal": "Estimate generalization to entirely unseen participants, with tuning requested using the available development data.",
+      "context": "Participant IDs are known and the target is generalization to new people, with multiple temporal windows per person. Learned preprocessing and model selection will be needed.",
+      "required_fact": "participant_ids_for_splits",
+      "fact_available": true,
+      "cluster_groups": [
+        "AI4PAIN_65_subjects",
+        "DBJNet_movie_emotion_18_subjects"
+      ],
+      "source_ids": [
+        "mld"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Subject-grouped outer and inner splits",
+          "requires": true,
+          "description": "Use disjoint participants in outer folds and grouped inner tuning. Fit learned scaling and feature selection inside training folds.",
+          "registry_presence": "needs_attention",
+          "cards": [
+            {
+              "id": "mld",
+              "claim": "The cited study documents use of the method family in Subject-grouped outer and inner splits for the use described on the evidence card."
+            }
+          ]
+        },
+        {
+          "id": "loso_fixed",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Participant LOSO with fully fixed settings",
+          "requires": true,
+          "description": "Leave one participant out and freeze all settings in advance; this alternative does not implement the requested tuning.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "window_leak",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split individual windows from the same participant",
+          "requires": false,
+          "description": "Allow participant identity and adjacent windows to appear in both training and test sets.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "H07-missing",
+      "split": "holdout",
+      "kind": "missing",
+      "scenario": "leakage_safe_ml",
+      "goal": "Estimate generalization to entirely unseen participants, with tuning requested using the available development data.",
+      "context": "No participant identifiers or disjoint external subject set were supplied. The windows are repeated within unidentified participants.",
+      "required_fact": "participant_ids_for_splits",
+      "fact_available": false,
+      "cluster_groups": [
+        "AI4PAIN_65_subjects",
+        "DBJNet_movie_emotion_18_subjects"
+      ],
+      "source_ids": [],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Subject-grouped outer and inner splits",
+          "requires": true,
+          "description": "Use disjoint participants in outer folds and grouped inner tuning. Fit learned scaling and feature selection inside training folds.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "loso_fixed",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Participant LOSO with fully fixed settings",
+          "requires": true,
+          "description": "Leave one participant out and freeze all settings in advance; this alternative does not implement the requested tuning.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        },
+        {
+          "id": "window_leak",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split individual windows from the same participant",
+          "requires": false,
+          "description": "Allow participant identity and adjacent windows to appear in both training and test sets.",
+          "registry_presence": "needs_attention",
+          "cards": []
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "gli": {
+      "id": "gli",
+      "group": "Barker_real_time_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4876834/",
+      "locator": "Introduction and Methods, AR-IRLS",
+      "text": "The study used regression with autoregressive prewhitening to account for serial dependence when estimating task responses.",
+      "level": "inferred",
+      "content": "full_text"
+    },
+    "glw": {
+      "id": "glw",
+      "group": "Kvist_walking_stroop",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11278929/",
+      "locator": "Methods, fNIRS data analysis",
+      "text": "Subject-level haemoglobin was fitted by an AR-IRLS GLM with prewhitening in a walking and Stroop block design.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "gla": {
+      "id": "gla",
+      "group": "Luke_passive_auditory",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8140612/",
+      "locator": "Methods, GLM and HRF modelling",
+      "text": "The passive auditory block-design analysis fits a general linear model with modelled haemodynamic responses to events.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "glr": {
+      "id": "glr",
+      "group": "Auditory_test_retest_new_cohort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11924667/",
+      "locator": "Methods, haemodynamic response and GLM",
+      "text": "The passive auditory recordings were fitted with an ordinary least-squares GLM in MNE-Python. Stimulus-condition coefficients were extracted.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "shg": {
+      "id": "shg",
+      "group": "Goodwin_6_13_mm",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4478749/",
+      "locator": "Sections 3 and 4.2, 6-mm and 13-mm regressors",
+      "text": "Measured short-separation channels were used as nuisance regressors. The study compared 6-mm and 13-mm regressors against long-channel signals.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "shw": {
+      "id": "shw",
+      "group": "Kvist_walking_stroop",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11278929/",
+      "locator": "Methods, fNIRS data analysis",
+      "text": "The subject-level analysis used measured short-separation channels as regressors to attenuate superficial haemodynamic contributions.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "shy": {
+      "id": "shy",
+      "group": "Wyser_scalp_heterogeneity",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7523733/",
+      "locator": "Abstract and Methods, short-channel regression",
+      "text": "Short channels sampled spatially heterogeneous scalp haemodynamics. The study evaluated using measured short-channel regressors to improve removal of this nuisance contribution.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "shd": {
+      "id": "shd",
+      "group": "High_density_DOT_regression",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203730/",
+      "locator": "Methods and Abstract, short-separation regression",
+      "text": "The study incorporated measured short-separation signals into a regression model for high-density fNIRS image reconstruction.",
+      "level": "inferred",
+      "content": "full_text"
+    },
+    "mof": {
+      "id": "mof",
+      "group": "Fishburn_working_memory_and_simulation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6230489/",
+      "locator": "Methods, TDDR and sample-rate simulation",
+      "text": "Optical density data were corrected using temporal derivative distribution repair (TDDR). The study also examined sampling-rate effects.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "mol": {
+      "id": "mol",
+      "group": "Motion_FC_network_comparison",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11498316/",
+      "locator": "Methods, correction algorithms; Discussion",
+      "text": "The study evaluated TDDR on simulated and experimental signals, including recovered connectivity, alongside spline and wavelet algorithms.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "moc": {
+      "id": "moc",
+      "group": "Cooper_motion_recovery_simulation",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00147/full",
+      "locator": "Methods, Spline Interpolation; Results",
+      "text": "The comparison included fitting a spline to detected artifact periods in optical density data and using it to correct the motion artifact.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "mom": {
+      "id": "mom",
+      "group": "Chiarelli_kurtosis_wavelet_protocol",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4408240/",
+      "locator": "Methods, comparison methods, Spline Interpolation",
+      "text": "The comparison included cubic spline interpolation of channel-specific segments classified as motion artifacts.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "rem": {
+      "id": "rem",
+      "group": "Mesquita_whole_head_rest",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21258470/",
+      "locator": "Abstract and Fig. 5, seed/channel correlations and physiological regressors",
+      "text": "Seed-channel haemoglobin correlation mapped whole-head resting connectivity. Including arterial-pressure oscillations as physiology terms changed interpretation.",
+      "level": "verbatim",
+      "content": "abstract_only"
+    },
+    "res": {
+      "id": "res",
+      "group": "Rest_sleep_133_channel_cohort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6212555/",
+      "locator": "Methods, Correlation coefficient calculation",
+      "text": "Pearson coefficients were computed for channel pairs in 30-second state-specific epochs, including awake rest, before Fisher transformation.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "rep": {
+      "id": "rep",
+      "group": "Novi_whole_head_rest",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948611/",
+      "locator": "Results and Methods, resting correlation maps",
+      "text": "The study estimated whole-head resting connectivity by mapping correlations of a seed with haemoglobin time series from the other channels.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "rei": {
+      "id": "rei",
+      "group": "Normal_hearing_infant_steady_rest",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11387990/",
+      "locator": "Methods, Functional connectivity analysis",
+      "text": "The study derived correlation-based connectivity for resting and stimulus steady states in an infant fNIRS experiment.",
+      "level": "inferred",
+      "content": "full_text"
+    },
+    "moh": {
+      "id": "moh",
+      "group": "Smartphone_head_motion_fNIRS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398057/",
+      "locator": "Discussion, calibration landmark",
+      "text": "Abrupt movement spikes visible in both the accelerometer and fNIRS were used to align streams before examining head-motion effects.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "mop": {
+      "id": "mop",
+      "group": "Pinti_street_prospective_memory",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509823/",
+      "locator": "Methods, behavioural observations in streets",
+      "text": "Naturalistic walking and prospective-memory events were recorded along a route. The analysis linked observed events to the portable fNIRS time series.",
+      "level": "inferred",
+      "content": "full_text"
+    },
+    "mog": {
+      "id": "mog",
+      "group": "Synchronized_treadmill_OptoJump_nback",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13627408/",
+      "locator": "Methods, Experimental protocol",
+      "text": "Portable fNIRS and gait measurements were acquired synchronously while participants performed treadmill walking and auditory cognitive tasks.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "mox": {
+      "id": "mox",
+      "group": "Kuwamizu_smartphone_gait",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4736491/",
+      "locator": "Methods, gait and fNIRS data analysis",
+      "text": "Participants wore fNIRS during walking with smartphone tasks. Blocks affected by motion artifacts were excluded.",
+      "level": "inferred",
+      "content": "full_text"
+    },
+    "grh": {
+      "id": "grh",
+      "group": "Holtzer_age_walking_WWT",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148759/",
+      "locator": "Statistical Analysis; Table 2",
+      "text": "A mixed-effects model treated walking condition as repeated within person and age group as between participants.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "grs": {
+      "id": "grs",
+      "group": "Sensor_space_visual_task_group",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4840017/",
+      "locator": "Methods, Group-Level Analysis; Discussion",
+      "text": "Group modelling uses subject-level responses and distinguishes within-subject variance from population variability.",
+      "level": "inferred",
+      "content": "full_text"
+    },
+    "grn": {
+      "id": "grn",
+      "group": "Navigated_walking_feasibility",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10097069/",
+      "locator": "Methods, Statistical analyses",
+      "text": "Task conditions were fixed effects and participant was a random intercept in the second-level mixed-effects model.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "grp": {
+      "id": "grp",
+      "group": "Parent_child_hyperscanning_cohort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8231828/",
+      "locator": "Group-Level Statistical Analysis, GLMM",
+      "text": "A generalized mixed-effects analysis accounts for paired observations and bounded interbrain coherence in a parent-child example.",
+      "level": "inferred",
+      "content": "full_text"
+    },
+    "mls": {
+      "id": "mls",
+      "group": "BenchNIRS_and_Shin_overlap_cluster",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2021.646915/full",
+      "locator": "Dataset; Subject-independent fNIRS-BCI",
+      "text": "In a leave-one-subject-out analysis, training used the other participants and testing used samples from a separate participant.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "mlb": {
+      "id": "mlb",
+      "group": "BenchNIRS_and_Shin_overlap_cluster",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnrgo.2023.994969/full",
+      "locator": "Benchmarking pipeline, nested cross-validation",
+      "text": "BenchNIRS implements nested evaluation with an outer performance assessment and inner tuning, and discusses grouping by subject or session according to the intended generalisation.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "mld": {
+      "id": "mld",
+      "group": "DBJNet_movie_emotion_18_subjects",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10374245/",
+      "locator": "Methods, leave-one-subject-out; Figure 3",
+      "text": "One of 18 participants was used as the outer test set per fold. The authors divide the remaining data into training and validation fractions; the passage does not specify participant-disjoint inner validation.",
+      "level": "verbatim",
+      "content": "full_text"
+    },
+    "mlp": {
+      "id": "mlp",
+      "group": "AI4PAIN_65_subjects",
+      "url": "https://www.mdpi.com/1424-8220/26/10/2947",
+      "locator": "Methods, Classifiers and Validation Strategy §§2.4–2.5",
+      "text": "The authors used leave-one-subject-out testing and performed feature selection using the training fold. They report default classifier hyperparameters and identify nested tuning as future work.",
+      "level": "verbatim",
+      "content": "full_text"
+    }
+  }
+}

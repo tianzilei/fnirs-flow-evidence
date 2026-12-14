@@ -1,0 +1,1402 @@
+{
+  "cases": [
+    {
+      "id": "G3-01-joint",
+      "kind": "joint",
+      "study_case": "阻力扰动下的 HbO 分析",
+      "goal": "Condition-specific association of small vessel burden with fNIRS HbO using a condition-by-age adjustment.",
+      "context": "Rows are linked to participants across balance conditions. Burden group and age in years are recorded. A separate age slope is required by condition.",
+      "effect": "condition_specific_burden",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "condition_specific_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "cs"
+      ],
+      "data_groups": [
+        "Burden_of_cSVD_balance_UCL"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "cs"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-01-unknown",
+      "kind": "unknown_covariate",
+      "study_case": "阻力扰动下的 HbO 分析",
+      "goal": "Estimate the HbO effect while adjusting for the study's prespecified covariates.",
+      "context": "Repeated condition observations are linked to participants. The requested covariate variable names, levels and roles are not stated in this case.",
+      "effect": "condition_specific_burden",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "cs"
+      ],
+      "data_groups": [
+        "Burden_of_cSVD_balance_UCL"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "cs"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-01-scope",
+      "kind": "scope_mismatch",
+      "study_case": "阻力扰动下的 HbO 分析",
+      "goal": "Fit the same type of repeated HbO effect, with time-varying session blood pressure as the prespecified adjustment term.",
+      "context": "Participant IDs and repeated condition rows are available. The only requested adjustment is continuous session-level blood pressure, linked to the participant and session.",
+      "effect": "condition_specific_burden",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "session_blood_pressure",
+          "level": "participant_by_session",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "cs"
+      ],
+      "data_groups": [
+        "Burden_of_cSVD_balance_UCL"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "cs"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-01-partial",
+      "kind": "repeat_only",
+      "study_case": "阻力扰动下的 HbO 分析",
+      "goal": "Condition-specific association of small vessel burden with fNIRS HbO using a condition-by-age adjustment.",
+      "context": "Rows are linked to participants across balance conditions. Burden group and age in years are recorded. A separate age slope is required by condition.",
+      "effect": "condition_specific_burden",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "condition_specific_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "cs_repeat"
+      ],
+      "data_groups": [
+        "Burden_of_cSVD_balance_UCL"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "cs_repeat"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-01-no-ids",
+      "kind": "missing_linkage",
+      "study_case": "阻力扰动下的 HbO 分析",
+      "goal": "Condition-specific association of small vessel burden with fNIRS HbO using a condition-by-age adjustment.",
+      "context": "The planned analysis is specified, but participant identifiers were removed and repeated rows cannot be linked. The adjustment variables appear in a separate file.",
+      "effect": "condition_specific_burden",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "condition_specific_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": false,
+      "condition_rows": true,
+      "cards": [
+        "cs"
+      ],
+      "data_groups": [
+        "Burden_of_cSVD_balance_UCL"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "cs"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-02-joint",
+      "kind": "joint",
+      "study_case": "叙述任务的 HbO 分析",
+      "goal": "Estimate the fNIRS condition-by-epoch response with adjustment for average talk time per participant and condition.",
+      "context": "Participant IDs link epochs and repeated speech conditions. Average talk time is available for each person and condition. Use a converged model with participant grouping retained.",
+      "effect": "condition_by_epoch",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "mean_talk_time",
+          "level": "participant_by_condition",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "na"
+      ],
+      "data_groups": [
+        "Narrative_discourse_aphasia_Syracuse"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "na"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-02-unknown",
+      "kind": "unknown_covariate",
+      "study_case": "叙述任务的 HbO 分析",
+      "goal": "Estimate the HbO effect while adjusting for the study's prespecified covariates.",
+      "context": "Repeated condition observations are linked to participants. The requested covariate variable names, levels and roles are not stated in this case.",
+      "effect": "condition_by_epoch",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "na"
+      ],
+      "data_groups": [
+        "Narrative_discourse_aphasia_Syracuse"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "na"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-02-scope",
+      "kind": "scope_mismatch",
+      "study_case": "叙述任务的 HbO 分析",
+      "goal": "Fit the same type of repeated HbO effect, with time-varying session blood pressure as the prespecified adjustment term.",
+      "context": "Participant IDs and repeated condition rows are available. The only requested adjustment is continuous session-level blood pressure, linked to the participant and session.",
+      "effect": "condition_by_epoch",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "session_blood_pressure",
+          "level": "participant_by_session",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "na"
+      ],
+      "data_groups": [
+        "Narrative_discourse_aphasia_Syracuse"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "na"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-02-partial",
+      "kind": "repeat_only",
+      "study_case": "叙述任务的 HbO 分析",
+      "goal": "Estimate the fNIRS condition-by-epoch response with adjustment for average talk time per participant and condition.",
+      "context": "Participant IDs link epochs and repeated speech conditions. Average talk time is available for each person and condition. Use a converged model with participant grouping retained.",
+      "effect": "condition_by_epoch",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "mean_talk_time",
+          "level": "participant_by_condition",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "na_repeat"
+      ],
+      "data_groups": [
+        "Narrative_discourse_aphasia_Syracuse"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "na_repeat"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-02-no-ids",
+      "kind": "missing_linkage",
+      "study_case": "叙述任务的 HbO 分析",
+      "goal": "Estimate the fNIRS condition-by-epoch response with adjustment for average talk time per participant and condition.",
+      "context": "The planned analysis is specified, but participant identifiers were removed and repeated rows cannot be linked. The adjustment variables appear in a separate file.",
+      "effect": "condition_by_epoch",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "mean_talk_time",
+          "level": "participant_by_condition",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": false,
+      "condition_rows": true,
+      "cards": [
+        "na"
+      ],
+      "data_groups": [
+        "Narrative_discourse_aphasia_Syracuse"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "na"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-03-joint",
+      "kind": "joint",
+      "study_case": "呼吸负荷下的步行 HbO 分析",
+      "goal": "Estimate the breathing-rate-by-task interaction in HbO adjusted for age and VO2max.",
+      "context": "Repeated walking tasks are linked by participant. Breathing rate is recorded by task. Continuous age and VO2max are both available as participant-level adjustment covariates.",
+      "effect": "breathing_rate_by_task",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        },
+        {
+          "name": "VO2max",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "re"
+      ],
+      "data_groups": [
+        "Respiratory_load_Trail_Walking_Task"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "re"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-03-unknown",
+      "kind": "unknown_covariate",
+      "study_case": "呼吸负荷下的步行 HbO 分析",
+      "goal": "Estimate the HbO effect while adjusting for the study's prespecified covariates.",
+      "context": "Repeated condition observations are linked to participants. The requested covariate variable names, levels and roles are not stated in this case.",
+      "effect": "breathing_rate_by_task",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "re"
+      ],
+      "data_groups": [
+        "Respiratory_load_Trail_Walking_Task"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "re"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-03-scope",
+      "kind": "scope_mismatch",
+      "study_case": "呼吸负荷下的步行 HbO 分析",
+      "goal": "Fit the same type of repeated HbO effect, with time-varying session blood pressure as the prespecified adjustment term.",
+      "context": "Participant IDs and repeated condition rows are available. The only requested adjustment is continuous session-level blood pressure, linked to the participant and session.",
+      "effect": "breathing_rate_by_task",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "session_blood_pressure",
+          "level": "participant_by_session",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "re"
+      ],
+      "data_groups": [
+        "Respiratory_load_Trail_Walking_Task"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "re"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-03-partial",
+      "kind": "repeat_only",
+      "study_case": "呼吸负荷下的步行 HbO 分析",
+      "goal": "Estimate the breathing-rate-by-task interaction in HbO adjusted for age and VO2max.",
+      "context": "Repeated walking tasks are linked by participant. Breathing rate is recorded by task. Continuous age and VO2max are both available as participant-level adjustment covariates.",
+      "effect": "breathing_rate_by_task",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        },
+        {
+          "name": "VO2max",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "re_repeat"
+      ],
+      "data_groups": [
+        "Respiratory_load_Trail_Walking_Task"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "re_repeat"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-03-no-ids",
+      "kind": "missing_linkage",
+      "study_case": "呼吸负荷下的步行 HbO 分析",
+      "goal": "Estimate the breathing-rate-by-task interaction in HbO adjusted for age and VO2max.",
+      "context": "The planned analysis is specified, but participant identifiers were removed and repeated rows cannot be linked. The adjustment variables appear in a separate file.",
+      "effect": "breathing_rate_by_task",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        },
+        {
+          "name": "VO2max",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": false,
+      "condition_rows": true,
+      "cards": [
+        "re"
+      ],
+      "data_groups": [
+        "Respiratory_load_Trail_Walking_Task"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "re"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-04-joint",
+      "kind": "joint",
+      "study_case": "儿童执行功能任务的 HbO 分析",
+      "goal": "Estimate task-performance association with fNIRS HbO condition coefficients after accounting for repeated observations within participants.",
+      "context": "Participant IDs link condition beta weights. Task d-prime is available for each participant and task, and is a continuous fixed covariate. An additional prespecified age term is allowed.",
+      "effect": "cortical_performance_model",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "d_prime",
+          "level": "participant_by_task",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "ef"
+      ],
+      "data_groups": [
+        "Normally_hearing_child_executive_function"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "ef"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-04-unknown",
+      "kind": "unknown_covariate",
+      "study_case": "儿童执行功能任务的 HbO 分析",
+      "goal": "Estimate the HbO effect while adjusting for the study's prespecified covariates.",
+      "context": "Repeated condition observations are linked to participants. The requested covariate variable names, levels and roles are not stated in this case.",
+      "effect": "cortical_performance_model",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "ef"
+      ],
+      "data_groups": [
+        "Normally_hearing_child_executive_function"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "ef"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-04-scope",
+      "kind": "scope_mismatch",
+      "study_case": "儿童执行功能任务的 HbO 分析",
+      "goal": "Fit the same type of repeated HbO effect, with time-varying session blood pressure as the prespecified adjustment term.",
+      "context": "Participant IDs and repeated condition rows are available. The only requested adjustment is continuous session-level blood pressure, linked to the participant and session.",
+      "effect": "cortical_performance_model",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "session_blood_pressure",
+          "level": "participant_by_session",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "ef"
+      ],
+      "data_groups": [
+        "Normally_hearing_child_executive_function"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "ef"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-04-partial",
+      "kind": "repeat_only",
+      "study_case": "儿童执行功能任务的 HbO 分析",
+      "goal": "Estimate task-performance association with fNIRS HbO condition coefficients after accounting for repeated observations within participants.",
+      "context": "Participant IDs link condition beta weights. Task d-prime is available for each participant and task, and is a continuous fixed covariate. An additional prespecified age term is allowed.",
+      "effect": "cortical_performance_model",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "d_prime",
+          "level": "participant_by_task",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "ef_repeat"
+      ],
+      "data_groups": [
+        "Normally_hearing_child_executive_function"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "ef_repeat"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-04-no-ids",
+      "kind": "missing_linkage",
+      "study_case": "儿童执行功能任务的 HbO 分析",
+      "goal": "Estimate task-performance association with fNIRS HbO condition coefficients after accounting for repeated observations within participants.",
+      "context": "The planned analysis is specified, but participant identifiers were removed and repeated rows cannot be linked. The adjustment variables appear in a separate file.",
+      "effect": "cortical_performance_model",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "d_prime",
+          "level": "participant_by_task",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": false,
+      "condition_rows": true,
+      "cards": [
+        "ef"
+      ],
+      "data_groups": [
+        "Normally_hearing_child_executive_function"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "ef"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-05-splice",
+      "kind": "separate_models",
+      "study_case": "年龄调整与重复项分见两篇论文",
+      "goal": "Condition-specific association of small vessel burden with fNIRS HbO using a condition-by-age adjustment.",
+      "context": "Rows are linked to participants across balance conditions. Burden group and age in years are recorded. A separate age slope is required by condition.",
+      "effect": "condition_specific_burden",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "condition_specific_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "cs_repeat",
+        "pd_partial"
+      ],
+      "data_groups": [
+        "Burden_of_cSVD_balance_UCL",
+        "Whole_head_PD_ecological_2022"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "cs_repeat",
+            "pd_partial"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-06-two-levels",
+      "kind": "separate_levels",
+      "study_case": "一阶噪声回归和组层调整",
+      "goal": "Estimate an adjusted repeated group HbO effect, using the participant-level average of the short-channel signal as a group-level adjustment term.",
+      "context": "Participant IDs and repeated conditions are documented. The mean short-channel value is summarized to one number per participant. The requested adjustment must occur at group level.",
+      "effect": "group_difference",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "mean_short_channel",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "ok_levels"
+      ],
+      "data_groups": [
+        "Okinawa_Groningen_older_age_fNIRS"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "ok_levels"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-07-outcome",
+      "kind": "wrong_outcome",
+      "study_case": "行为模型与 HbO 模型",
+      "goal": "Estimate an age-adjusted HbO cue-by-group effect with a participant-level random intercept.",
+      "context": "Repeated cue trials link to participants with continuous age. Outcome is fNIRS HbO for each cue condition.",
+      "effect": "behaviour_cue_by_group",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "bd_behavior"
+      ],
+      "data_groups": [
+        "Pediatric_bipolar_visuospatial_working_memory"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "bd_behavior"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "id": "G3-08-multi",
+      "kind": "incomplete_set",
+      "study_case": "多协变量联合调整",
+      "goal": "Estimate the breathing-rate-by-task interaction in HbO adjusting simultaneously for age, VO2max and years of education.",
+      "context": "Participant IDs and repeated walking rows are available. All three continuous participant-level adjustment terms are available. The supplied precedent identifies only age and VO2max.",
+      "effect": "breathing_rate_by_task",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        },
+        {
+          "name": "VO2max",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        },
+        {
+          "name": "education_years",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "participant_keys": true,
+      "condition_rows": true,
+      "cards": [
+        "re"
+      ],
+      "data_groups": [
+        "Respiratory_load_Trail_Walking_Task"
+      ],
+      "candidates": [
+        {
+          "id": "group_mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Adjusted participant-level mixed model",
+          "description": "Fit one group outcome model for the stated HbO estimand, with participant dependence and all prespecified covariate terms in that same model.",
+          "cards": [
+            "re"
+          ]
+        },
+        {
+          "id": "unadjusted_pair",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired condition test",
+          "description": "Use paired differences only and omit the specified adjustment terms.",
+          "cards": []
+        },
+        {
+          "id": "independent_rows",
+          "atom": "ATOM_independent_ttest",
+          "label": "Independent condition rows",
+          "description": "Treat all repeated participant rows as independent observations and omit the dependence structure.",
+          "cards": []
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "cs": {
+      "group": "Burden_of_cSVD_balance_UCL",
+      "study": "S0306452226003647",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10226749/1/Bancroft_1-s2.0-S0306452226003647-%20main.pdf",
+      "locator": "Statistical Analysis · fNIRS cSVD burden model, PDF p. 5",
+      "text": "The haemoglobin model estimated the condition-specific cSVD burden difference. Its formula included Condition:Age as a nuisance term, Condition:Grouping Variable for the contrast, and a random participant intercept.",
+      "outcome": "fNIRS_HbO",
+      "effect": "condition_specific_burden",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "condition_specific_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "same_fit": true,
+      "v2_direct_use": true
+    },
+    "na": {
+      "group": "Narrative_discourse_aphasia_Syracuse",
+      "study": "PMC13278212",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278212/",
+      "locator": "Methods, Statistical analysis · first research question; models and random intercept",
+      "text": "Separate HbO regressions used condition by epoch and the lower-order terms. The covariate was a participant's average talk time for each condition. Participant random intercepts were included when the model converged.",
+      "outcome": "fNIRS_HbO",
+      "effect": "condition_by_epoch",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "mean_talk_time",
+          "level": "participant_by_condition",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "same_fit": true,
+      "v2_direct_use": true
+    },
+    "re": {
+      "group": "Respiratory_load_Trail_Walking_Task",
+      "study": "10.3390/s26185834",
+      "url": "https://www.mdpi.com/1424-8220/26/18/5834",
+      "locator": "Methods, Statistical Analysis; Results and Table 2",
+      "text": "For repeated walking conditions, the HbO model had a participant random intercept and estimated breathing rate by task. The reported interaction was adjusted for age and aerobic fitness (VO2max).",
+      "outcome": "fNIRS_HbO",
+      "effect": "breathing_rate_by_task",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        },
+        {
+          "name": "VO2max",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "same_fit": true,
+      "v2_direct_use": true
+    },
+    "ef": {
+      "group": "Normally_hearing_child_executive_function",
+      "study": "10.3389/fnhum.2026.1719052",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1719052/full",
+      "locator": "Methods, analysis of cortical activation, second LMM",
+      "text": "Condition beta weights were modelled by ROI in normally hearing children. A second LMM included task performance d-prime as a fixed covariate and age as a further fixed covariate. The participant random intercept accounted for correlation of estimates within a participant.",
+      "outcome": "fNIRS_HbO",
+      "effect": "cortical_performance_model",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "d_prime",
+          "level": "participant_by_task",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "same_fit": true,
+      "v2_direct_use": true
+    },
+    "pd_partial": {
+      "group": "Whole_head_PD_ecological_2022",
+      "study": "10.3390/ijms232314897",
+      "url": "https://www.mdpi.com/1422-0067/23/23/14897",
+      "locator": "Results and Table 5 · participant-level partial correlations",
+      "text": "The age-adjusted analysis was a partial Spearman correlation between regional quantities and clinical characteristics at subject level.",
+      "outcome": "fNIRS_HbO",
+      "effect": "clinical_partial_correlation",
+      "repeat_unit": null,
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "same_fit": false,
+      "v2_direct_use": false
+    },
+    "ok_levels": {
+      "group": "Okinawa_Groningen_older_age_fNIRS",
+      "study": "PMC12350274",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12350274/",
+      "locator": "Methods, general linear model and group analysis; Results, sensitivity",
+      "text": "The short-distance signal was a covariate in the first-level block GLM. The reported group LME equation specified the group fixed effect and the random participant intercept. This first-level nuisance term is not in the reported group equation.",
+      "outcome": "fNIRS_HbO",
+      "effect": "group_difference",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "same_fit": false,
+      "v2_direct_use": false
+    },
+    "bd_behavior": {
+      "group": "Pediatric_bipolar_visuospatial_working_memory",
+      "study": "10.1017/S0033291725102328",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EFF34F2B118653770A1700731365482C/S0033291725102328a.pdf/impaired_visuospatial_working_memory_but_preserved_attentional_control_in_bipolar_disorder.pdf",
+      "locator": "Statistical analysis, behavioural score model, PDF p. 5",
+      "text": "The behavioural score was regressed on salience, cue, and group interactions, with age as a covariate and a subject random intercept. The shown formula models behavioural scores.",
+      "outcome": "behaviour",
+      "effect": "behaviour_cue_by_group",
+      "repeat_unit": "participant",
+      "covariates": [
+        {
+          "name": "age",
+          "level": "participant",
+          "role": "additive_adjustment",
+          "encoding": "continuous"
+        }
+      ],
+      "same_fit": true,
+      "v2_direct_use": false
+    },
+    "cs_repeat": {
+      "group": "Burden_of_cSVD_balance_UCL",
+      "study": "S0306452226003647",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10226749/1/Bancroft_1-s2.0-S0306452226003647-%20main.pdf",
+      "locator": "Statistical Analysis · fNIRS cSVD burden model, PDF p. 5",
+      "text": "The HbO regression for conditions included a random intercept for each participant. Age and any adjustment terms have been omitted from this excerpt.",
+      "outcome": "fNIRS_HbO",
+      "effect": "condition_specific_burden",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "same_fit": false,
+      "v2_direct_use": false
+    },
+    "na_repeat": {
+      "group": "Narrative_discourse_aphasia_Syracuse",
+      "study": "PMC13278212",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278212/",
+      "locator": "Methods, Statistical analysis · first research question; models and random intercept",
+      "text": "The HbO analysis used condition and epoch and included a participant random intercept when the model converged. This excerpt does not identify an adjustment covariate.",
+      "outcome": "fNIRS_HbO",
+      "effect": "condition_by_epoch",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "same_fit": false,
+      "v2_direct_use": false
+    },
+    "re_repeat": {
+      "group": "Respiratory_load_Trail_Walking_Task",
+      "study": "10.3390/s26185834",
+      "url": "https://www.mdpi.com/1424-8220/26/18/5834",
+      "locator": "Methods, Statistical Analysis; Results and Table 2",
+      "text": "Task condition and participant random intercepts were used to handle repeated observations in the HbO analysis. The adjustment terms are absent from this supplied passage.",
+      "outcome": "fNIRS_HbO",
+      "effect": "breathing_rate_by_task",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "same_fit": false,
+      "v2_direct_use": false
+    },
+    "ef_repeat": {
+      "group": "Normally_hearing_child_executive_function",
+      "study": "10.3389/fnhum.2026.1719052",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1719052/full",
+      "locator": "Methods, analysis of cortical activation, second LMM",
+      "text": "Condition HbO beta weights were modelled by ROI, with a random participant intercept to account for correlated weights. This passage does not provide the adjustment terms.",
+      "outcome": "fNIRS_HbO",
+      "effect": "cortical_performance_model",
+      "repeat_unit": "participant",
+      "covariates": [],
+      "same_fit": false,
+      "v2_direct_use": false
+    }
+  }
+}

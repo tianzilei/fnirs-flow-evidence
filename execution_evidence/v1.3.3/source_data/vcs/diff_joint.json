@@ -1,0 +1,24 @@
+{
+  "from_commit": "bd053597554365f150b5101a963cafce84b4569f42ff0d3599807dde2647afad",
+  "to_commit": "efa4f972006584d65b4c22fd25e60b4ea963a36f03e611e1a5440d98496943db",
+  "from_flow_hash": "a116825e8ccc6b18329b148946859dedef400642597e46e380cc5650f5709fc7",
+  "to_flow_hash": "778ccacc737b75d88f2a568ac07b0074a56925f1309841f03905dcf7496d99ea",
+  "changes": [
+    {
+      "kind": "node_changed",
+      "node_id": "guided_short_channel",
+      "edge_id": null,
+      "path": "config",
+      "before": {
+        "short_channel_threshold": 0.01,
+        "method": "linear",
+        "require_short_channels": true
+      },
+      "after": {
+        "short_channel_threshold": 0.01,
+        "method": "joint_ols",
+        "require_short_channels": true
+      }
+    }
+  ]
+}

@@ -1,31 +1,25 @@
-# S1. Evidence scope and comparator corpus
+# Literature searches and screening
 
-## Purpose
+This directory documents the searches used to develop the [v2.0.0 literature library](../S5_validation_and_qa/library_manifest.json). The software evaluation uses a separately versioned [runtime registry](../execution_evidence/v1.3.3/registry/README.md).
 
-This directory documents the PubMed search definitions, screening snapshots, organized full-text download audit, extraction-table counts, and a NeuroImage toolbox/software comparator corpus used during evidence-library development.
+## How to read the counts
 
-## Included material
+| Record set | Count | What was counted |
+|---|---:|---|
+| [PubMed searches](search_summary.csv) on 6 July 2026 | 11,694 | Retrieved records summed over nine modules, including overlap |
+| Unique PubMed IDs | 7,997 | Deduplicated count reported during development. The full result lists are outside this snapshot. |
+| [Core screening decisions](screening_summary.json) | 151 | 107 included, 40 excluded and four requiring review |
+| [Organized download audit](organized_download_audit.json) | 1,562 | 1,547 local HTML files matched the manifest and 15 were missing |
+| [Extraction audit](extraction_table_counts.json) | 16,997 | Data rows across ten development tables, excluding headers |
+| [Literature source index](../S3_methodatom_traceability/sources.csv) | 1,637 | Public source records with a DOI, PMID or PMCID |
+| [NeuroImage software comparators](neuroimage_toolbox_software_PMID.csv) | 15 | Examples used to examine software reporting conventions |
 
-The nine PubMed module searches were run on 2026-07-06. `search_queries.json`, `search_queries.md`, and `query_index.csv` preserve the exact search text, module-level counts, and PubMed URLs. The searches yielded 11,694 module-level records and 7,997 unique PMIDs after deduplication. `search_summary.csv` provides the module counts.
+The screening, download and extraction audits used different record sets. Their counts cannot be subtracted to infer exclusions between stages. The targeted search supports the provenance of candidate methods, parameters and reporting checks. A complete full-text exclusion log and PRISMA flow are unavailable.
 
-The 151-record core screening snapshot contains 107 include, 40 exclude, and 4 needs-review decisions. This is a targeted software-evidence screening stage, not a final PRISMA systematic-review corpus.
+## Search and extraction records
 
-`organized_download_audit.json` records a separate organized corpus of 1,562 records: 1,547 HTML files were downloaded and matched the manifest, and 15 records lacked local HTML. Downloaded HTML is not redistributed here.
+The [readable search log](search_queries.md), [JSON definitions](search_queries.json) and [CSV index](query_index.csv) preserve the nine queries and URLs. Live PubMed results can change. Use the dated counts when comparing the modules.
 
-`neuroimage_toolbox_software_PMID.csv` contains 15 comparator records with publication date, software name, article title, journal, DOI, PMID, and PubMed URL. The table records software-reporting conventions considered during development; it is not a systematic review of neuroimaging software.
+The 12 July [count audit](extraction_table_counts.json) corrected a development report that gave 17,882 rows. The ten table counts sum to 16,997. The [field dictionary](../S2_extraction_schema/literature_extraction_tables.md) explains the row units. The public snapshot includes these definitions and counts, selected objects and evidence links. It excludes the full development tables, downloaded articles, publisher HTML, OCR text and parser files.
 
-The 1,637-row public runtime source index is provided separately at `../S3_methodatom_traceability/sources.csv`. Public DOI, PubMed, or PMC locators replace local extraction paths.
-
-## Screening boundary
-
-The development evidence base was PubMed-centered and was assembled to derive candidate software objects and reporting checks. The dated query log and a screening decision summary are included, but the repository does not contain a complete full-text exclusion table or a finalized PRISMA flow. It therefore must not be used to claim exhaustive literature coverage or a completed systematic review.
-
-The evidence supports the narrower claim that the released MethodAtoms, ParameterCandidates, RiskRuleCandidates, and ReportingRequirements retain structured source identifiers and provenance links.
-
-## Extraction-table count audit
-
-The 10 core development CSV tables contain 16,997 parsed data rows in the audited snapshot. An earlier status report stated 17,882, but its own per-table counts sum to 16,997. `extraction_table_counts.json` records the table-level counts and correction. Downstream uses should report 16,997 unless they cite a different immutable extraction snapshot.
-
-## Excluded source material
-
-Downloaded PDFs, OCR-derived full text, publisher HTML, and local parsing files are excluded. Reviewers can resolve public bibliographic records through DOI, PMID, or PMCID fields in the runtime source index.
+See [method traceability](../S3_methodatom_traceability/README.md) for an example of following a method to a source.

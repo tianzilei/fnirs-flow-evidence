@@ -1,0 +1,101 @@
+{
+  "result": {
+    "mode": "interrupted",
+    "trial": 3,
+    "project": "f40351324d01",
+    "plan_id": "3decb70db6bf946009fd6f84ff05ed837efa33b55ed3b835d2cc81fc36c27f07",
+    "completed": true,
+    "dropped": 17,
+    "preview": "attempt-20261213T072416186497-5bf04e01",
+    "formal": "attempt-20261213T072418618953-dbf10c46",
+    "tables": 6,
+    "archive_sha": "10e3651b338dbcdc9ff66339454e900f862da11723565e02168159b10d08f326"
+  },
+  "dropped": [
+    {
+      "method": "POST",
+      "route": "/previews",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "route": "/previews/attempt-20261213T072416186497-5bf04e01",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/previews/attempt-20261213T072416186497-5bf04e01",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/previews/attempt-20261213T072416186497-5bf04e01",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/previews/attempt-20261213T072416186497-5bf04e01",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/previews/attempt-20261213T072416186497-5bf04e01",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/previews/attempt-20261213T072416186497-5bf04e01",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/previews/attempt-20261213T072416186497-5bf04e01",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/runs",
+      "status": 202
+    },
+    {
+      "method": "GET",
+      "route": "/attempts/attempt-20261213T072418618953-dbf10c46",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/attempts/attempt-20261213T072418618953-dbf10c46",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/attempts/attempt-20261213T072418618953-dbf10c46",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/attempts/attempt-20261213T072418618953-dbf10c46",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/attempts/attempt-20261213T072418618953-dbf10c46",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/attempts/attempt-20261213T072418618953-dbf10c46",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/attempts/attempt-20261213T072418618953-dbf10c46",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/export-package/preview",
+      "status": 200
+    }
+  ]
+}

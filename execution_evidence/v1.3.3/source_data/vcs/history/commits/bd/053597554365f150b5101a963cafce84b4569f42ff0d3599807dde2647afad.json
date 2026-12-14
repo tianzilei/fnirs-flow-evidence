@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "commit_id": "bd053597554365f150b5101a963cafce84b4569f42ff0d3599807dde2647afad",
+  "parents": [],
+  "design_object_id": "383b0d90f6a6af3f2edecf0689c571c518d46b22ae2e31cc6b994997617d4724",
+  "semantic_flow_hash": "a116825e8ccc6b18329b148946859dedef400642597e46e380cc5650f5709fc7",
+  "message": "Initial design",
+  "author": {
+    "id": "local-user",
+    "display_name": "Researcher"
+  },
+  "created_at": "2026-12-13T07:21:43.151471+00:00",
+  "reason": "history_initialized",
+  "metadata": {}
+}

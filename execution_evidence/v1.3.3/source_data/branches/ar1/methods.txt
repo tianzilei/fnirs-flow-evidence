@@ -1,0 +1,120 @@
+fNIRS analysis methods
+
+Processing completed for 5 recordings with fnirs-flow 1.3.3.
+
+The analysis used MNE-Python (Gramfort et al., 2013).
+
+Signal processing and quality control
+
+The fNIRS signals were sampled at 7.8125 Hz. Light intensity was converted to optical density. Motion artifacts were addressed using temporal derivative distribution repair (Fishburn et al., 2019). Optode coupling was assessed using the scalp coupling index (SCI) with a threshold of 0.8 (Pollonini et al., 2016). Source–detector distances were checked against the range 0.01–0.08 m. A zero-phase finite impulse response band-pass filter was applied from 0.01 to 0.2 Hz. Changes in oxygenated (HbO) and deoxygenated (HbR) hemoglobin concentrations were estimated from optical density using the modified Beer–Lambert law with a partial pathlength factor of 6.0 (Kocsis et al., 2006). Signals from channels with a source–detector separation below 0.01 m were used as nuisance regressors in sequential linear regression (Gagnon et al., 2012).
+
+Statistical analysis
+
+Event regressors for 15.0, Control, Tapping/Right, Tapping/Left were convolved with the Glover hemodynamic response function (Glover, 1999). The design included an intercept and polynomial drift terms through order 1. A 0.01 Hz cutoff set the number of low-frequency cosine regressors. A general linear model (GLM) was fitted to 56 of 56 channels using Prais–Winsten estimation with first-order autoregressive errors (AR(1)) (Schroeter et al., 2004). In 2 of 5 recordings, linear contrasts were estimated for guided_task_contrast (-1.0 × Control + 1.0 × Tapping/Left). In 2 of 5 recordings, linear contrasts were estimated for guided_task_contrast (-1.0 × Control + 1.0 × Tapping/Left). In 1 of 5 recordings, linear contrasts were estimated for guided_task_contrast (-1.0 × Control + 1.0 × Tapping/Left).
+
+Results by channel and region
+
+Contrast estimates were tabulated by channel.
+
+Group analysis
+
+Channel contrast estimates were averaged within participants before calculating group means and standard deviations.
+
+Step parameters
+
+Coverage counts recordings, including completed steps in partial runs. Row numbers refer to recording order in execution_summary.json. Runtime settings take precedence over compiled values.
+
+read_run  ·  mne_nirs  ·  5/5
+    sampling_rate_hz = 7.8125
+
+optical_density  ·  mne_nirs  ·  5/5
+
+motion_correction  ·  mne_nirs  ·  5/5
+    method = tddr
+
+qc_metrics (compute_qc)  ·  mne_nirs  ·  5/5
+    sci_threshold = 0.8
+    sd_distance_min = 0.01
+    sd_distance_max = 0.08
+
+filtering  ·  mne_nirs  ·  5/5
+    implementation = fir
+    filter_type = bandpass
+    l_freq = 0.01
+    h_freq = 0.2
+    fir_design = firwin
+    phase = zero
+    fir_window = hamming
+    pad = reflect_limited
+    filter_length_samples = 2579
+    filter_length_seconds = 330.112
+
+beer_lambert_law  ·  mne_nirs  ·  5/5
+    ppf = 6.0
+
+guided_short_channel (short_channel_regression)  ·  mne_nirs  ·  5/5
+    method = linear
+    short_channel_threshold = 0.01
+    require_short_channels = yes
+    applied = yes
+    n_short_channels = 16
+    n_usable_short = 16
+    n_targets = 40
+
+design_matrix (build_design_matrix)  ·  mne_nirs  ·  5/5
+    conditions = [15.0, Control, Tapping/Right, Tapping/Left]
+    hrf_model = glover
+    drift_order = 1
+    high_pass = 0.01
+    drift_model = polynomial
+
+first_level_glm  ·  mne_nirs  ·  5/5
+    noise_model = ar1
+    nonfinite_policy = error
+    covariance_method = model_based_prais_winsten
+    included_channels = 56
+    excluded_channels = 0
+    nonfinite_channels = 0
+    short_channels_excluded = 0
+
+estimate_contrast  ·  mne_nirs  ·  2/5 (rows 1, 4)
+    contrasts = [name = guided_task_contrast, weights = [0.0, -1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]
+    regressor_names = [15.0, Control, Tapping/Right, Tapping/Left, drift_1, high_pass_1, high_pass_2, high_pass_3, high_pass_4, high_pass_5, high_pass_6, high_pass_7, high_pass_8, high_pass_9, high_pass_10, high_pass_11, high_pass_12, high_pass_13, high_pass_14, high_pass_15, high_pass_16, high_pass_17, high_pass_18, high_pass_19, high_pass_20, high_pass_21, high_pass_22, high_pass_23, high_pass_24, high_pass_25, high_pass_26, high_pass_27, high_pass_28, high_pass_29, high_pass_30, high_pass_31, high_pass_32, high_pass_33, high_pass_34, high_pass_35, high_pass_36, high_pass_37, high_pass_38, high_pass_39, high_pass_40, high_pass_41, high_pass_42, high_pass_43, high_pass_44, high_pass_45, high_pass_46, high_pass_47, high_pass_48, high_pass_49, high_pass_50, high_pass_51, high_pass_52, high_pass_53, high_pass_54, high_pass_55, high_pass_56, high_pass_57, high_pass_58, high_pass_59, constant]
+
+estimate_contrast  ·  mne_nirs  ·  2/5 (rows 2, 3)
+    contrasts = [name = guided_task_contrast, weights = [0.0, -1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]
+    regressor_names = [15.0, Control, Tapping/Right, Tapping/Left, drift_1, high_pass_1, high_pass_2, high_pass_3, high_pass_4, high_pass_5, high_pass_6, high_pass_7, high_pass_8, high_pass_9, high_pass_10, high_pass_11, high_pass_12, high_pass_13, high_pass_14, high_pass_15, high_pass_16, high_pass_17, high_pass_18, high_pass_19, high_pass_20, high_pass_21, high_pass_22, high_pass_23, high_pass_24, high_pass_25, high_pass_26, high_pass_27, high_pass_28, high_pass_29, high_pass_30, high_pass_31, high_pass_32, high_pass_33, high_pass_34, high_pass_35, high_pass_36, high_pass_37, high_pass_38, high_pass_39, high_pass_40, high_pass_41, high_pass_42, high_pass_43, high_pass_44, high_pass_45, high_pass_46, high_pass_47, high_pass_48, constant]
+
+estimate_contrast  ·  mne_nirs  ·  1/5 (rows 5)
+    contrasts = [name = guided_task_contrast, weights = [0.0, -1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]
+    regressor_names = [15.0, Control, Tapping/Right, Tapping/Left, drift_1, high_pass_1, high_pass_2, high_pass_3, high_pass_4, high_pass_5, high_pass_6, high_pass_7, high_pass_8, high_pass_9, high_pass_10, high_pass_11, high_pass_12, high_pass_13, high_pass_14, high_pass_15, high_pass_16, high_pass_17, high_pass_18, high_pass_19, high_pass_20, high_pass_21, high_pass_22, high_pass_23, high_pass_24, high_pass_25, high_pass_26, high_pass_27, high_pass_28, high_pass_29, high_pass_30, high_pass_31, high_pass_32, high_pass_33, high_pass_34, high_pass_35, high_pass_36, high_pass_37, high_pass_38, high_pass_39, high_pass_40, high_pass_41, high_pass_42, high_pass_43, high_pass_44, high_pass_45, high_pass_46, high_pass_47, high_pass_48, high_pass_49, high_pass_50, high_pass_51, high_pass_52, high_pass_53, high_pass_54, high_pass_55, high_pass_56, high_pass_57, high_pass_58, constant]
+
+channel_output  ·  mne_nirs  ·  5/5
+
+Execution notes
+
+qc_metrics flagged 94 of 280 channel measurements.
+dataset_discovery skipped (5 occurrences).
+roi_output returned no regions of interest (5 occurrences).
+
+Software versions
+
+mne 1.12.1, mne-nirs 0.7.3
+
+Execution ID  attempt-20261213T072149042076
+
+References
+
+Gramfort et al., 2013. MEG and EEG data analysis with MNE-Python. Frontiers in Neuroscience, 7, 267. https://doi.org/10.3389/fnins.2013.00267
+
+Fishburn et al., 2019. Temporal Derivative Distribution Repair (TDDR): A motion correction method for fNIRS. NeuroImage, 184, 171–179. https://doi.org/10.1016/j.neuroimage.2018.09.025
+
+Pollonini et al., 2016. PHOEBE: a method for real time mapping of optodes-scalp coupling in functional near-infrared spectroscopy. Biomedical Optics Express, 7, 5104–5119. https://doi.org/10.1364/BOE.7.005104
+
+Kocsis et al., 2006. The modified Beer-Lambert law revisited. Physics in Medicine & Biology, 51, N91–N98. https://doi.org/10.1088/0031-9155/51/5/N02
+
+Gagnon et al., 2012. Short separation channel location impacts the performance of short channel regression in NIRS. NeuroImage, 59, 2518–2528. https://doi.org/10.1016/j.neuroimage.2011.08.095
+
+Glover, 1999. Deconvolution of impulse response in event-related BOLD fMRI. NeuroImage, 9, 416–429. https://doi.org/10.1006/nimg.1998.0419
+
+Schroeter et al., 2004. Towards a standard analysis for functional near-infrared imaging. NeuroImage, 21, 283–290. https://doi.org/10.1016/j.neuroimage.2003.09.054

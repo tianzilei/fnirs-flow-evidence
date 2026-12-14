@@ -5,8 +5,12 @@ __pycache__/
 .pytest_cache/
 .tmp/
 *.zip
-!execution_evidence/v1.3.1/ds007738_batch_source_data.zip
-!execution_evidence/v1.3.1/ds007738_qc_rerun_source_data.zip
-!execution_evidence/v1.3.1/fnirs-flow-v1.3.1-figure-source-data.zip
-!execution_evidence/v1.3.1/fnirs-flow-v1.3.1-finger-tapping.zip
-!execution_evidence/v1.3.1/fnirs-flow-v1.3.1-model-evaluations.zip
+!execution_evidence/v1.3.3/figures.zip
+!execution_evidence/v1.3.3/online/records.zip
+!execution_evidence/v1.3.3/source_data/ds007738/adjusted/channels.zip
+!execution_evidence/v1.3.3/source_data/ds007738/adjusted/reports.zip
+!execution_evidence/v1.3.3/source_data/ds007738/initial/channels.zip
+!execution_evidence/v1.3.3/source_data/ds007738/initial/reports.zip
+!execution_evidence/v1.3.3/source_data/reader_materials/B_standalone.zip
+!execution_evidence/v1.3.3/source_data/tapping_repeat_v1.3.3.fnirsflow.zip
+!execution_evidence/v1.3.3/source_data/tapping_v1.3.3.fnirsflow.zip

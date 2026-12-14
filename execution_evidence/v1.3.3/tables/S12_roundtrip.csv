@@ -1,0 +1,9 @@
+path,step,expected,returned,operator_match,expected_params,actual_params,parameter_match
+Homer3,1,optical_density,optical_density,True,{},{},True
+Homer3,2,tddr_motion,tddr_motion,True,"{""method"": ""tddr""}","{""method"": ""tddr""}",True
+Homer3,3,bandpass_filter,bandpass_filter,True,"{""l_freq"": 0.01, ""h_freq"": 0.2}","{""h_freq"": 0.2, ""l_freq"": 0.01, ""filter_type"": ""bandpass""}",True
+Homer3,4,beer_lambert_law,beer_lambert_law,True,"{""ppf"": 6.0}","{""ppf"": 6.0}",True
+AnalyzIR,1,optical_density,optical_density,True,{},{},True
+AnalyzIR,2,tddr_motion,tddr_motion,True,"{""method"": ""tddr""}","{""method"": ""tddr""}",True
+AnalyzIR,3,bandpass_filter,bandpass_filter,True,"{""l_freq"": 0.01, ""h_freq"": 0.2}","{""h_freq"": 0.2, ""l_freq"": 0.01, ""filter_type"": ""bandpass""}",True
+AnalyzIR,4,beer_lambert_law,beer_lambert_law,True,"{""ppf"": 6.0}","{""ppf"": 6.0}",True

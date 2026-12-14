@@ -1,0 +1,4 @@
+control,observations,determination
+observed,"[""3.10.22""]",3.10.22
+missing,[],missing
+conflict,"[""3.10.22"", ""3.11.9""]",conflict

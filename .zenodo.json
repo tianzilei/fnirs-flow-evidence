@@ -1,6 +1,6 @@
 {
   "title": "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods",
-  "description": "Literature evidence and traceability records for fNIRS workflow methods, with execution and evaluation materials for the fnirs-flow v1.3.1 study.",
+  "description": "This archive contains the v2.0.0 literature evidence library and the registry used by fnirs-flow v1.3.3. It includes derived finger-tapping and whole-head fNIRS results, workflow histories, interoperability tests, numerical comparisons, figure data and recorded model evaluations. Offline scripts verify the results and score 12 local recovery trials from the original client receipts and server requests.",
   "creators": [
     {
       "name": "Tian, Zilei",

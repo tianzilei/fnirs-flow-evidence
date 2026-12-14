@@ -1,0 +1,57 @@
+{
+  "atoms": [
+    {
+      "atom_type": "optical_density",
+      "operation": "optical_density",
+      "category": "preprocessing",
+      "config": {
+        "parameters": {}
+      },
+      "source": "analyzir_import",
+      "source_function": "hmrR_Intensity2OD"
+    },
+    {
+      "atom_type": "tddr_motion",
+      "operation": "motion_correction",
+      "category": "preprocessing",
+      "config": {
+        "parameters": {
+          "method": "tddr"
+        }
+      },
+      "source": "analyzir_import",
+      "source_function": "hmrR_MotionCorrectTD"
+    },
+    {
+      "atom_type": "bandpass_filter",
+      "operation": "filtering",
+      "category": "preprocessing",
+      "config": {
+        "parameters": {
+          "h_freq": 0.2,
+          "l_freq": 0.01,
+          "filter_type": "bandpass"
+        }
+      },
+      "source": "analyzir_import",
+      "source_function": "hmrR_BandpassFilt"
+    },
+    {
+      "atom_type": "beer_lambert_law",
+      "operation": "beer_lambert_law",
+      "category": "preprocessing",
+      "config": {
+        "parameters": {
+          "ppf": 6.0
+        }
+      },
+      "source": "analyzir_import",
+      "source_function": "hmrR_OD2Conc"
+    }
+  ],
+  "unmapped_functions": [],
+  "warnings": [],
+  "source_format": "analyzir_r_script",
+  "source_path": "source_data/adapters/fnirs_pipeline.R",
+  "data_path": "your_data.snirf"
+}

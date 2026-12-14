@@ -1,0 +1,21 @@
+{
+  "archive": "fnirs-flow_s62_group_fresh_holdout_20261209.zip",
+  "archive_sha256": "044c55758ba867337633f4e0a9c777d3aea5af01e1df0499df718d75a4b63edb",
+  "scorer_sha256": "d0685ea41a8a0db708f517a3c99065475b7f65171f04aa36c412767be7d70bee",
+  "frozen_scorer_sha256": "d0685ea41a8a0db708f517a3c99065475b7f65171f04aa36c412767be7d70bee",
+  "unchanged_fields": [
+    "provider",
+    "raw_reference",
+    "reference",
+    "v2_ranking",
+    "v3_ranking",
+    "gated_votes",
+    "by_kind",
+    "scored",
+    "valid_answers",
+    "three_answers"
+  ],
+  "changed_fields": [
+    "evaluated_at"
+  ]
+}

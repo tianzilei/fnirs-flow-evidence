@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LIBRARY_VERSION = "2.0.0"
-SOFTWARE_VERSION = "1.3.1"
+SOFTWARE_VERSION = "1.3.3"
 TITLE = "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods"
 CREATOR = "Zilei Tian"
 ZENODO_CREATOR = "Tian, Zilei"
@@ -29,8 +29,10 @@ REQUIRED_FILES = (
     "RELEASE_CHECKLIST.md",
     ".github/workflows/validate.yml",
     "S6_evidence_report/evidence_snapshot_report.md",
-    "execution_evidence/v1.3.1/README.md",
-    "execution_evidence/v1.3.1/group_reference_comparison.csv",
+    "execution_evidence/v1.3.3/README.md",
+    "execution_evidence/v1.3.3/tables/S7C_cases.csv",
+    "execution_evidence/v1.3.3/REPRODUCE.md",
+    "execution_evidence/v1.3.3/SHA256SUMS",
 )
 FORBIDDEN_PATHS = (
     "S6_main_supplement_document/manuscript_supplementary_latest.md",
@@ -111,7 +113,7 @@ def main() -> int:
     for expected, label in (
         (f"fnirs-flow v{SOFTWARE_VERSION}", "software version"),
         ("literature evidence library is snapshot v2.0.0", "literature library snapshot"),
-        ("execution_evidence/v1.3.1/README.md", "execution evidence index"),
+        ("execution_evidence/v1.3.3/README.md", "execution evidence index"),
     ):
         if expected not in readme:
             errors.append(f"README: missing {label}")
@@ -125,10 +127,19 @@ def main() -> int:
         if marker not in license_text:
             errors.append(f"LICENSE: standard CC-BY-4.0 marker missing: {marker}")
 
+    for relative in ("CITATION.cff", ".zenodo.json", "THIRD_PARTY_NOTICES.md",
+                     "S6_evidence_report/evidence_snapshot_report.md", ".github/workflows/validate.yml"):
+        if f"v{SOFTWARE_VERSION}" not in read(relative):
+            errors.append(f"{relative}: inconsistent software version")
+
     for path in ROOT.rglob("*"):
         if not path.is_file() or path.suffix.lower() not in TEXT_SUFFIXES:
             continue
         relative = path.relative_to(ROOT).as_posix()
+        # The versioned index maps numbered exhibits. Keep the separate
+        # literature snapshot and release metadata independent of those labels.
+        if relative.startswith(f"execution_evidence/v{SOFTWARE_VERSION}/"):
+            continue
         if relative in {
             "CHANGELOG.md",
             "S3_methodatom_traceability/sources.csv",
@@ -151,7 +162,7 @@ def main() -> int:
     print(f"- Included literature evidence-library snapshot: v{LIBRARY_VERSION}")
     print(f"- Software used for the execution evidence: v{SOFTWARE_VERSION}")
     print(f"- Creator: {CREATOR} ({ORCID})")
-    print("- Manuscript-specific paths and figure/table coupling: none detected")
+    print("- Version-specific cross-references confined to the execution snapshot")
     print("- Required citation metadata and evidence index: present")
     return 0
 

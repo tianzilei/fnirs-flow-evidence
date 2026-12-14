@@ -1,0 +1,781 @@
+{
+  "schema_version": "0.2.0",
+  "flow_id": "demo-task-glm-real",
+  "name": "Demo Task GLM Real Execution",
+  "description": "End-to-end task GLM using MNE-NIRS finger tapping dataset with real adapter execution",
+  "metadata": {
+    "created_at": "",
+    "modified_at": "",
+    "author": "fnirs-flow",
+    "tags": [
+      "task",
+      "glm",
+      "demo",
+      "real-execution"
+    ],
+    "order_policy": {
+      "allow_order_violations": false,
+      "allow_empty_edges": false
+    },
+    "checklist": {
+      "guided_task": {
+        "mode": "own",
+        "version": 1,
+        "selection": {
+          "record_id": "sub-01_task-tapping",
+          "positive": "Tapping/Left",
+          "negative": "Control",
+          "short_channel": "apply",
+          "omission_reason": "",
+          "revision": 3
+        },
+        "input_seal": "11cc51b19de77a2f234434aafb69004483c609cd9810b608797ec54bf6583725",
+        "short_distance_mm": 10.0
+      }
+    }
+  },
+  "project": {},
+  "dataset": {},
+  "study_design": {
+    "type": "task",
+    "conditions": [
+      {
+        "name": "15.0"
+      },
+      {
+        "name": "Control"
+      },
+      {
+        "name": "Tapping/Right"
+      },
+      {
+        "name": "Tapping/Left"
+      }
+    ],
+    "contrasts": [
+      {
+        "name": "guided_task_contrast",
+        "type": "contrast",
+        "conditions": [
+          "15.0",
+          "Control",
+          "Tapping/Right",
+          "Tapping/Left"
+        ],
+        "weights": [
+          0,
+          -1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "data_semantics": {
+    "branch": "raw_intensity_or_snirf",
+    "signal_level": "raw_intensity_or_snirf",
+    "absolute_unit_verified": false
+  },
+  "solver": {
+    "requested": "ols",
+    "fallback_policy": "forbid",
+    "confirmatory": false
+  },
+  "processed_hb": {},
+  "acquisition": {},
+  "conditions": [
+    {
+      "name": "15.0"
+    },
+    {
+      "name": "Control"
+    },
+    {
+      "name": "Tapping/Right"
+    },
+    {
+      "name": "Tapping/Left"
+    }
+  ],
+  "contrasts": [
+    {
+      "name": "guided_task_contrast",
+      "type": "contrast",
+      "conditions": [
+        "15.0",
+        "Control",
+        "Tapping/Right",
+        "Tapping/Left"
+      ],
+      "weights": [
+        0,
+        -1,
+        0,
+        1
+      ]
+    }
+  ],
+  "method_atoms": [
+    {
+      "atom_id": "dataset_discovery",
+      "atom_type": "dataset_discovery",
+      "operation": "dataset_discovery",
+      "template_id": "guided_task_glm.dataset_discovery",
+      "template_definition_sha256": "69a25bcb6a1d1916a2cae91fb25a2479299d967d769264658a2f8c9bc295cc2c",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "dataset_id": "project-local-data"
+      },
+      "parameter_sources": {
+        "dataset_id": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "design_matrix",
+      "atom_type": "design_matrix",
+      "operation": "build_design_matrix",
+      "template_id": "guided_task_glm.design_matrix",
+      "template_definition_sha256": "a3382b845acf0ee19de6a5d5c8e1ae2a42187a8f25760fa17a61baa2ca45cf71",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "hrf_model": "glover",
+        "drift_order": 1,
+        "high_pass": 0.01,
+        "drift_model": "polynomial",
+        "conditions": [
+          "15.0",
+          "Control",
+          "Tapping/Right",
+          "Tapping/Left"
+        ]
+      },
+      "parameter_sources": {
+        "hrf_model": "flow_config",
+        "drift_order": "flow_config",
+        "high_pass": "flow_config",
+        "drift_model": "operation_default",
+        "conditions": "study_design"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "read_run",
+      "atom_type": "read_run",
+      "operation": "read_run",
+      "template_id": "guided_task_glm.read_run",
+      "template_definition_sha256": "0205e0d0ef550500e27e8e8328b9d40518e8d1448ae08e73ef36fbc249396e1a",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {},
+      "parameter_sources": {},
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "optical_density",
+      "atom_type": "optical_density",
+      "operation": "optical_density",
+      "template_id": "guided_task_glm.optical_density",
+      "template_definition_sha256": "3a1d3fd463711e2704a5baf359d9d09c02dd15d6b1f7623efce7ecbf9d9dcef1",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {},
+      "parameter_sources": {},
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "motion_correction",
+      "atom_type": "motion_correction",
+      "operation": "motion_correction",
+      "template_id": "guided_task_glm.motion_correction",
+      "template_definition_sha256": "2bd1443e573fe8ad47a57be06b615fe5201323bdd9cab609584afd8e014a32a0",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "method": "tddr"
+      },
+      "parameter_sources": {
+        "method": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "qc_metrics",
+      "atom_type": "qc_metrics",
+      "operation": "compute_qc",
+      "template_id": "guided_task_glm.qc_metrics",
+      "template_definition_sha256": "a84067879746c45c4aa33bb07f6df32db5b5eadcdfcddc1ada1052621e0d7012",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "sci_threshold": 0.8,
+        "sd_distance_min": 0.01,
+        "sd_distance_max": 0.08
+      },
+      "parameter_sources": {
+        "sci_threshold": "flow_config",
+        "sd_distance_min": "flow_config",
+        "sd_distance_max": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "filtering",
+      "atom_type": "filtering",
+      "operation": "filtering",
+      "template_id": "guided_task_glm.filtering",
+      "template_definition_sha256": "a51118f8d97c051f8204107b90655c5325b04ad50a459c5fa5fd5eb578e0712f",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "l_freq": 0.01,
+        "h_freq": 0.2,
+        "filter_type": "bandpass",
+        "implementation": "fir"
+      },
+      "parameter_sources": {
+        "l_freq": "flow_config",
+        "h_freq": "flow_config",
+        "filter_type": "operation_default",
+        "implementation": "operation_default"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "beer_lambert_law",
+      "atom_type": "beer_lambert_law",
+      "operation": "beer_lambert_law",
+      "template_id": "guided_task_glm.beer_lambert_law",
+      "template_definition_sha256": "1c4ef00196f7c9c19054d6cfc56dce9754a4ed3090068710227d90c41077ac66",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "ppf": 6.0
+      },
+      "parameter_sources": {
+        "ppf": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "guided_short_channel",
+      "atom_type": "short_channel_regression",
+      "operation": "short_channel_regression",
+      "template_id": "short_channel_regression",
+      "template_definition_sha256": "8b3e032f76ded6936867d14325650fa252d7f6f6707ffd115e85cb2a53418ac2",
+      "description": "Remove systemic physiological noise using short-separation channels",
+      "reference": "MNE-NIRS; Gagnon et al. 2012",
+      "tags": [
+        "preprocessing",
+        "regression",
+        "short_channel"
+      ],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "short_channel_threshold": 0.01,
+        "method": "linear",
+        "require_short_channels": true
+      },
+      "parameter_sources": {
+        "short_channel_threshold": "flow_config",
+        "method": "flow_config",
+        "require_short_channels": "flow_config"
+      },
+      "evidence_refs": [
+        "prep-short-channel-17"
+      ]
+    },
+    {
+      "atom_id": "first_level_glm",
+      "atom_type": "first_level_glm",
+      "operation": "first_level_glm",
+      "template_id": "guided_task_glm.first_level_glm",
+      "template_definition_sha256": "47e55407f26d462e5940c86eaac8182e3ada258c052ef875a258225c5e72afa8",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "hrf_model": "glover",
+        "noise_model": "ols",
+        "nonfinite_policy": "error"
+      },
+      "parameter_sources": {
+        "hrf_model": "flow_config",
+        "noise_model": "flow_config",
+        "nonfinite_policy": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "estimate_contrast",
+      "atom_type": "estimate_contrast",
+      "operation": "estimate_contrast",
+      "template_id": "guided_task_glm.estimate_contrast",
+      "template_definition_sha256": "7ab9b16f95b4f8ce7f8a94d011d18e4e28c6f1ce4196afcc082232669a029502",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "contrasts": [
+          {
+            "name": "guided_task_contrast",
+            "type": "contrast",
+            "conditions": [
+              "15.0",
+              "Control",
+              "Tapping/Right",
+              "Tapping/Left"
+            ],
+            "weights": [
+              0,
+              -1,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "parameter_sources": {
+        "contrasts": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "channel_output",
+      "atom_type": "channel_output",
+      "operation": "channel_output",
+      "template_id": "guided_task_glm.channel_output",
+      "template_definition_sha256": "ca3186c13c092d4376b4817b9953561727bd7b4eac24cb8e5437c4dbb9d3c9c1",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {},
+      "parameter_sources": {},
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "roi_output",
+      "atom_type": "roi_output",
+      "operation": "roi_output",
+      "template_id": "guided_task_glm.roi_output",
+      "template_definition_sha256": "088b79bf20d04d342de292f6192019eef436b72584ffcda994dfb83043e11b3d",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "atlas": "mni"
+      },
+      "parameter_sources": {
+        "atlas": "flow_config"
+      },
+      "evidence_refs": []
+    }
+  ],
+  "preprocessing_atoms": [
+    {
+      "atom_id": "optical_density",
+      "atom_type": "optical_density",
+      "operation": "optical_density",
+      "template_id": "guided_task_glm.optical_density",
+      "template_definition_sha256": "3a1d3fd463711e2704a5baf359d9d09c02dd15d6b1f7623efce7ecbf9d9dcef1",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {},
+      "parameter_sources": {},
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "motion_correction",
+      "atom_type": "motion_correction",
+      "operation": "motion_correction",
+      "template_id": "guided_task_glm.motion_correction",
+      "template_definition_sha256": "2bd1443e573fe8ad47a57be06b615fe5201323bdd9cab609584afd8e014a32a0",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "method": "tddr"
+      },
+      "parameter_sources": {
+        "method": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "qc_metrics",
+      "atom_type": "qc_metrics",
+      "operation": "compute_qc",
+      "template_id": "guided_task_glm.qc_metrics",
+      "template_definition_sha256": "a84067879746c45c4aa33bb07f6df32db5b5eadcdfcddc1ada1052621e0d7012",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "sci_threshold": 0.8,
+        "sd_distance_min": 0.01,
+        "sd_distance_max": 0.08
+      },
+      "parameter_sources": {
+        "sci_threshold": "flow_config",
+        "sd_distance_min": "flow_config",
+        "sd_distance_max": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "filtering",
+      "atom_type": "filtering",
+      "operation": "filtering",
+      "template_id": "guided_task_glm.filtering",
+      "template_definition_sha256": "a51118f8d97c051f8204107b90655c5325b04ad50a459c5fa5fd5eb578e0712f",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "l_freq": 0.01,
+        "h_freq": 0.2,
+        "filter_type": "bandpass",
+        "implementation": "fir"
+      },
+      "parameter_sources": {
+        "l_freq": "flow_config",
+        "h_freq": "flow_config",
+        "filter_type": "operation_default",
+        "implementation": "operation_default"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "beer_lambert_law",
+      "atom_type": "beer_lambert_law",
+      "operation": "beer_lambert_law",
+      "template_id": "guided_task_glm.beer_lambert_law",
+      "template_definition_sha256": "1c4ef00196f7c9c19054d6cfc56dce9754a4ed3090068710227d90c41077ac66",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "ppf": 6.0
+      },
+      "parameter_sources": {
+        "ppf": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "guided_short_channel",
+      "atom_type": "short_channel_regression",
+      "operation": "short_channel_regression",
+      "template_id": "short_channel_regression",
+      "template_definition_sha256": "8b3e032f76ded6936867d14325650fa252d7f6f6707ffd115e85cb2a53418ac2",
+      "description": "Remove systemic physiological noise using short-separation channels",
+      "reference": "MNE-NIRS; Gagnon et al. 2012",
+      "tags": [
+        "preprocessing",
+        "regression",
+        "short_channel"
+      ],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "short_channel_threshold": 0.01,
+        "method": "linear",
+        "require_short_channels": true
+      },
+      "parameter_sources": {
+        "short_channel_threshold": "flow_config",
+        "method": "flow_config",
+        "require_short_channels": "flow_config"
+      },
+      "evidence_refs": [
+        "prep-short-channel-17"
+      ]
+    }
+  ],
+  "analysis_atoms": [
+    {
+      "atom_id": "design_matrix",
+      "atom_type": "design_matrix",
+      "operation": "build_design_matrix",
+      "template_id": "guided_task_glm.design_matrix",
+      "template_definition_sha256": "a3382b845acf0ee19de6a5d5c8e1ae2a42187a8f25760fa17a61baa2ca45cf71",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "hrf_model": "glover",
+        "drift_order": 1,
+        "high_pass": 0.01,
+        "drift_model": "polynomial",
+        "conditions": [
+          "15.0",
+          "Control",
+          "Tapping/Right",
+          "Tapping/Left"
+        ]
+      },
+      "parameter_sources": {
+        "hrf_model": "flow_config",
+        "drift_order": "flow_config",
+        "high_pass": "flow_config",
+        "drift_model": "operation_default",
+        "conditions": "study_design"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "first_level_glm",
+      "atom_type": "first_level_glm",
+      "operation": "first_level_glm",
+      "template_id": "guided_task_glm.first_level_glm",
+      "template_definition_sha256": "47e55407f26d462e5940c86eaac8182e3ada258c052ef875a258225c5e72afa8",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "hrf_model": "glover",
+        "noise_model": "ols",
+        "nonfinite_policy": "error"
+      },
+      "parameter_sources": {
+        "hrf_model": "flow_config",
+        "noise_model": "flow_config",
+        "nonfinite_policy": "flow_config"
+      },
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "estimate_contrast",
+      "atom_type": "estimate_contrast",
+      "operation": "estimate_contrast",
+      "template_id": "guided_task_glm.estimate_contrast",
+      "template_definition_sha256": "7ab9b16f95b4f8ce7f8a94d011d18e4e28c6f1ce4196afcc082232669a029502",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "contrasts": [
+          {
+            "name": "guided_task_contrast",
+            "type": "contrast",
+            "conditions": [
+              "15.0",
+              "Control",
+              "Tapping/Right",
+              "Tapping/Left"
+            ],
+            "weights": [
+              0,
+              -1,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "parameter_sources": {
+        "contrasts": "flow_config"
+      },
+      "evidence_refs": []
+    }
+  ],
+  "output_atoms": [
+    {
+      "atom_id": "channel_output",
+      "atom_type": "channel_output",
+      "operation": "channel_output",
+      "template_id": "guided_task_glm.channel_output",
+      "template_definition_sha256": "ca3186c13c092d4376b4817b9953561727bd7b4eac24cb8e5437c4dbb9d3c9c1",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {},
+      "parameter_sources": {},
+      "evidence_refs": []
+    },
+    {
+      "atom_id": "roi_output",
+      "atom_type": "roi_output",
+      "operation": "roi_output",
+      "template_id": "guided_task_glm.roi_output",
+      "template_definition_sha256": "088b79bf20d04d342de292f6192019eef436b72584ffcda994dfb83043e11b3d",
+      "description": "",
+      "reference": "",
+      "tags": [],
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "parameters": {
+        "atlas": "mni"
+      },
+      "parameter_sources": {
+        "atlas": "flow_config"
+      },
+      "evidence_refs": []
+    }
+  ],
+  "roi_definitions": [],
+  "validation": {},
+  "execution": {
+    "total_steps": 13,
+    "execution_layers": [
+      [
+        "dataset_discovery"
+      ],
+      [
+        "design_matrix",
+        "read_run"
+      ],
+      [
+        "optical_density"
+      ],
+      [
+        "motion_correction",
+        "qc_metrics"
+      ],
+      [
+        "filtering"
+      ],
+      [
+        "beer_lambert_law"
+      ],
+      [
+        "guided_short_channel"
+      ],
+      [
+        "first_level_glm"
+      ],
+      [
+        "estimate_contrast"
+      ],
+      [
+        "channel_output"
+      ],
+      [
+        "roi_output"
+      ]
+    ],
+    "scopes": {
+      "run": [
+        "dataset_discovery",
+        "design_matrix",
+        "read_run",
+        "optical_density",
+        "motion_correction",
+        "qc_metrics",
+        "filtering",
+        "beer_lambert_law",
+        "guided_short_channel",
+        "first_level_glm",
+        "estimate_contrast",
+        "channel_output",
+        "roi_output"
+      ],
+      "subject": [],
+      "group": [],
+      "project": []
+    }
+  },
+  "exports": {}
+}

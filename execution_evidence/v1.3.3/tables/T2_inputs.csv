@@ -1,0 +1,10 @@
+format,verification,contract,artifact_or_module_relative_to_fnirs_flow
+SNIRF and events,Public recordings,Tapping and ds007738,source_data/ds007738_inventory.csv
+NIRx,Code inspection,MNE read_raw_nirx,execution/scientific_signal_handlers.py
+Shimadzu OMM,Code inspection,Header and sidecar readers,acquisition/_omm/omm_full_header.py
+TechEn CW6,Code inspection,MATLAB .nirs with SD and systemInfo,adapters/techen_cw6.py
+Hitachi,Code inspection,MNE read_raw_hitachi,execution/scientific_signal_handlers.py
+ISS,Code inspection,MNE read_raw_boxy,execution/scientific_signal_handlers.py
+Kernel Flow,Native operation unverified,"A native Kernel Flow decoder is required, together with a matching original recording. Convert the recording to SNIRF and use the SNIRF reader for the export.",execution/scientific_handlers.py
+Brainstorm POS,Code inspection,Probe geometry only,acquisition/geometry.py
+Processed Hb _RE.TXT,Synthetic execution,Frozen and unfrozen thresholds,tables/S7_processed_gate.csv

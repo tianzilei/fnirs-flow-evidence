@@ -1,0 +1,45 @@
+{
+  "contract_version": "processed_hb_channel_window_features_v1",
+  "names": [
+    "mean",
+    "sd",
+    "median",
+    "iqr",
+    "min",
+    "max",
+    "linear_slope",
+    "auc_abs_signal"
+  ],
+  "chromophores": [
+    "hbo",
+    "hbr"
+  ],
+  "sd": {
+    "definition": "sample_standard_deviation",
+    "ddof": 1,
+    "minimum_samples": 2
+  },
+  "iqr": {
+    "definition": "q75_minus_q25",
+    "quantile_method": "linear"
+  },
+  "linear_slope": {
+    "definition": "ordinary_least_squares",
+    "time_axis": "observed_time_s",
+    "intercept": true,
+    "minimum_samples": 2
+  },
+  "auc_abs_signal": {
+    "definition": "integral_abs_signal",
+    "integration": "trapezoid",
+    "time_axis": "observed_time_s",
+    "single_sample_value": 0.0
+  },
+  "missing_artifact_policy": "exclude_masked_and_nonfinite_without_imputation",
+  "invalid_channel_window_policy": "retain_rows_with_nan_and_reason_code",
+  "hbt_role": "audit_only",
+  "default_ml_chromophores": [
+    "hbo",
+    "hbr"
+  ]
+}

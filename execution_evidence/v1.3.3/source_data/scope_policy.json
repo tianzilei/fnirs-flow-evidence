@@ -1,0 +1,24 @@
+{
+  "original": "9a2578c5e5991ca8e7e03408e6596be4fa4abb507266df07db1ab5e4e86e7ce2",
+  "changed": "6c5dd9051fb475ae6a41ec0fd9e3f71c07f420e330399ee86d335c3a6898463b",
+  "response": {
+    "detail": {
+      "code": "TASK_CONFIRMATION_STALE",
+      "message": "The effective model, inputs, or scope changed. Prepare and confirm again.",
+      "stage": "guided_task",
+      "recoverable": true,
+      "suggested_action": "Read the effective plan and confirm the data and analysis again",
+      "next_request": {
+        "action": "read_task_plan",
+        "method": "GET",
+        "path": "/api/projects/d90414ad1067/guided-task/plan",
+        "arguments": {
+          "view": "receipt"
+        }
+      }
+    }
+  },
+  "status": 409,
+  "previews": 0,
+  "formal": 0
+}

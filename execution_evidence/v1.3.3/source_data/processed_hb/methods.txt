@@ -1,0 +1,126 @@
+fNIRS analysis methods
+
+fnirs-flow 1.3.3 received vendor-processed hemoglobin data for 1 recording. Of 1 selected recording, 0 were missing. 0 available recordings were excluded. 1 was eligible for first-level analysis.
+
+The input consisted of HbO and HbR time series. The vendor's processing preceded this analysis.
+
+Available recordings represented 1 distinct record pair.
+
+Recordings with at least one contrast passing quality control  1.
+
+Time series were placed on a regular sampling grid using linear interpolation at 10 Hz.
+
+The event audit identified 3 eligible, nonduplicate events among 3 entries.
+
+Design matrices
+
+Condition regressors used the Glover hemodynamic response function and its temporal derivative (Glover, 1999).
+
+Event-order scores increased linearly from −1 to 1. The design included unweighted and score-weighted responses convolved with the Glover response function (Glover, 1999) and their temporal derivatives.
+
+A finite impulse response model pooled events in three 10 s bins covering the first 30 s after event offset.
+
+Design-matrix columns in model order
+    fir_post_event_0_30_10s_v1  ·  [offset__0_10s, offset__10_20s, offset__20_30s, constant]
+    glm_conditions_canonical_td_v1  ·  [condition_a__canonical, condition_a__temporal_derivative, condition_b__canonical, condition_b__temporal_derivative, condition_c__canonical, condition_c__temporal_derivative, constant]
+    glm_event_order_linear_canonical_td_v1  ·  [events__canonical, events__temporal_derivative, event_order__linear_modulation__canonical, event_order__linear_modulation__temporal_derivative, constant]
+
+Statistical analysis
+
+Channel-wise general linear models were fitted separately for hbo, hbr (Schroeter et al., 2004). Estimation used AR(1) prewhitening with Huber iteratively reweighted least squares (Barker et al., 2013).
+
+Covariance estimators used in successful fits  HC0_sandwich_whitened
+
+Absolute concentration units were unverified.
+
+Of 1344 calculated coefficient estimates, 1344 passed quality control and 0 did not pass.
+
+Of 252 calculated contrast estimates, 252 passed quality control and 0 did not pass.
+
+Calculated contrasts and weights in design-matrix column order (before quality exclusions)
+
+fir_post_event_0_30_10s_v1  ·  joint_offset  ·  F  ·  [[1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0]]
+
+glm_conditions_canonical_td_v1  ·  condition_a  ·  t  ·  [1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+glm_event_order_linear_canonical_td_v1  ·  linear_trend  ·  t  ·  [0.0, 0.0, 1.0, 0.0, 0.0]
+
+Channel features (auc_abs_signal, iqr, linear_slope, max, mean, median, min, sd) were evaluated over the following time windows in seconds. 360–420 s, 420–480 s, 480–540 s, 540–600 s, 600–660 s.
+
+Analysis settings
+
+    Polynomial drift order = 0
+
+Time regularization
+    max_duplicate_fraction = 0.0
+    max_jitter_abs_s = 0.005
+    max_jitter_relative = 0.1
+    target_sfreq_policy = median_native
+    interpolation_method = linear
+    max_interpolation_deviation_s = 0.03
+    allow_interpolated_samples_for_window_qc = yes
+    allow_interpolated_samples_for_features = yes
+
+Design gates
+    condition_number_max = 1000000000000.0
+    minimum_residual_df = 1
+
+Solver
+    requested = ar1_irls
+    fallback_policy = forbid
+    confirmatory = yes
+
+Solver config
+    rho_bound = 0.99
+    ar_max_iterations = 50
+    ar_tolerance = 1e-08
+    prais_winsten_first_row = yes
+    huber_c = 1.345
+    irls_max_iterations = 50
+    irls_beta_tolerance = 1e-10
+    irls_weight_tolerance = 1e-08
+    minimum_effective_weight = 1e-08
+
+Covariance config
+    robust_covariance = HC0_sandwich
+    covariance_symmetry_atol = 1e-12
+    covariance_symmetry_rtol = 1e-08
+    covariance_psd_tolerance = 1e-10
+
+Qc gates
+    hbt_absolute_tolerance = 1e-06
+    hbt_exceedance_fraction_max = 0.0
+    whitening_improvement_min = 0.0
+    low_weight_fraction_max = 1.0
+    event_coverage_tolerance_s = 0.0
+
+Solver requested effective
+    ar1_irls->ar1_irls = 252
+
+Record status counts
+    completed = 1
+
+Window quality control
+    min_sample_fraction = 0.8
+    max_continuous_artifact_s = 10.0
+    min_valid_channel_fraction = 0.5
+    bad_channel_action = missing_with_reason
+    spatial_imputation = forbid
+    artifact_mask_required = yes
+    artifact_mask_max_time_deviation_s = 0.03
+    artifact_policy_id = cap_processed_hb_artifact_mask_v1
+    artifact_policy_version = 1
+
+The full design, contrast and exclusion records are in design_matrix_manifest.csv, first_level_contrasts.csv and exclusion_manifest.csv.
+
+Software versions
+
+mne 1.12.1, numpy 1.26.4, scipy 1.15.3, statsmodels 0.15.0
+
+References
+
+Glover, 1999. Deconvolution of impulse response in event-related BOLD fMRI. NeuroImage, 9, 416–429. https://doi.org/10.1006/nimg.1998.0419
+
+Schroeter et al., 2004. Towards a standard analysis for functional near-infrared imaging. NeuroImage, 21, 283–290. https://doi.org/10.1016/j.neuroimage.2003.09.054
+
+Barker et al., 2013. Autoregressive model based algorithm for correcting motion and serially correlated errors in fNIRS. Biomedical Optics Express, 4, 1366–1379. https://doi.org/10.1364/BOE.4.001366

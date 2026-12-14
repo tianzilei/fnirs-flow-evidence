@@ -1,0 +1,3117 @@
+{
+  "type": "AnatomicalLabelResult",
+  "method": "nfri_spherical_point_overlap_python",
+  "coordinate_stage": "mni_cortex",
+  "unit": "mm",
+  "template_id": "channel_nfri_mni_estimation_sample",
+  "atlas_reference_id": "NIRS-SPM_v4_r1_XYZABLT",
+  "registration_method": null,
+  "radius_mm": 10.0,
+  "atlases": [
+    "aal",
+    "brodmann_mricro",
+    "lpba40",
+    "brodmann_talairach"
+  ],
+  "fraction_definition": "label point count / all reference points within radius (boundary included)",
+  "reference_sha256": {
+    "XYZABLT.mat": "ae54da25d98ac5ba6cf4e96d5526004f90655b850cbce4198ba3963cc4b58ad0",
+    "label_a.mat": "b0bcd9a3f1cb16010aeba485b53eaf77302ea932b0a0682f460853086265d6f0",
+    "label_b.mat": "bc83e7774837a8cc13133e53900503f00e1985020545edea3aa1aa994517d9b4",
+    "label_l.mat": "e1e5b2110c49b90f3a3294144179069d6eaea3034ca995fa62c71f2583c5f703"
+  },
+  "channels": [
+    {
+      "channel_id": 1,
+      "cortex_mni_mm": [
+        46.333333333333336,
+        8.333333333333334,
+        57.333333333333336
+      ],
+      "sample_count": 245,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 2,
+            "label": "Precentral_R",
+            "point_count": 15,
+            "fraction": 0.061224489795918366
+          },
+          {
+            "label_id": 8,
+            "label": "Frontal_Mid_R",
+            "point_count": 230,
+            "fraction": 0.9387755102040817
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 159,
+            "fraction": 0.6489795918367347
+          },
+          {
+            "label_id": 8,
+            "label": "8 - Includes Frontal eye fields",
+            "point_count": 2,
+            "fraction": 0.00816326530612245
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 84,
+            "fraction": 0.34285714285714286
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 24,
+            "label": "R middle frontal gyrus",
+            "point_count": 152,
+            "fraction": 0.6204081632653061
+          },
+          {
+            "label_id": 28,
+            "label": "R precentral gyrus",
+            "point_count": 93,
+            "fraction": 0.3795918367346939
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 210,
+            "fraction": 0.8571428571428571
+          },
+          {
+            "label_id": 8,
+            "label": "8 - Includes Frontal eye fields",
+            "point_count": 35,
+            "fraction": 0.14285714285714285
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 2,
+      "cortex_mni_mm": [
+        46.666666666666664,
+        31.666666666666668,
+        42.666666666666664
+      ],
+      "sample_count": 231,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 8,
+            "label": "Frontal_Mid_R",
+            "point_count": 231,
+            "fraction": 1.0
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 107,
+            "fraction": 0.46320346320346323
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 53,
+            "fraction": 0.22943722943722944
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 47,
+            "fraction": 0.20346320346320346
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 24,
+            "fraction": 0.1038961038961039
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 24,
+            "label": "R middle frontal gyrus",
+            "point_count": 231,
+            "fraction": 1.0
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 8,
+            "label": "8 - Includes Frontal eye fields",
+            "point_count": 90,
+            "fraction": 0.38961038961038963
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 141,
+            "fraction": 0.6103896103896104
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 3,
+      "cortex_mni_mm": [
+        42.666666666666664,
+        53.666666666666664,
+        23.666666666666668
+      ],
+      "sample_count": 234,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 8,
+            "label": "Frontal_Mid_R",
+            "point_count": 234,
+            "fraction": 1.0
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 43,
+            "fraction": 0.18376068376068377
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 191,
+            "fraction": 0.8162393162393162
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 24,
+            "label": "R middle frontal gyrus",
+            "point_count": 184,
+            "fraction": 0.7863247863247863
+          },
+          {
+            "label_id": 26,
+            "label": "R inferior frontal gyrus",
+            "point_count": 50,
+            "fraction": 0.21367521367521367
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 2,
+            "fraction": 0.008547008547008548
+          },
+          {
+            "label_id": 10,
+            "label": "10 - Frontopolar area",
+            "point_count": 199,
+            "fraction": 0.8504273504273504
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 33,
+            "fraction": 0.14102564102564102
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 4,
+      "cortex_mni_mm": [
+        55.333333333333336,
+        -11.666666666666666,
+        56.333333333333336
+      ],
+      "sample_count": 252,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 2,
+            "label": "Precentral_R",
+            "point_count": 84,
+            "fraction": 0.3333333333333333
+          },
+          {
+            "label_id": 8,
+            "label": "Frontal_Mid_R",
+            "point_count": 42,
+            "fraction": 0.16666666666666666
+          },
+          {
+            "label_id": 58,
+            "label": "Postcentral_R",
+            "point_count": 126,
+            "fraction": 0.5
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 48,
+            "fraction": 0.19047619047619047
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 128,
+            "fraction": 0.5079365079365079
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 76,
+            "fraction": 0.30158730158730157
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 28,
+            "label": "R precentral gyrus",
+            "point_count": 13,
+            "fraction": 0.051587301587301584
+          },
+          {
+            "label_id": 42,
+            "label": "R postcentral gyrus",
+            "point_count": 166,
+            "fraction": 0.6587301587301587
+          },
+          {
+            "label_id": 46,
+            "label": "R supramarginal gyrus",
+            "point_count": 73,
+            "fraction": 0.2896825396825397
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 24,
+            "fraction": 0.09523809523809523
+          },
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 105,
+            "fraction": 0.4166666666666667
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 47,
+            "fraction": 0.1865079365079365
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 76,
+            "fraction": 0.30158730158730157
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 5,
+      "cortex_mni_mm": [
+        55.666666666666664,
+        13.666666666666666,
+        40.666666666666664
+      ],
+      "sample_count": 262,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 2,
+            "label": "Precentral_R",
+            "point_count": 127,
+            "fraction": 0.4847328244274809
+          },
+          {
+            "label_id": 8,
+            "label": "Frontal_Mid_R",
+            "point_count": 63,
+            "fraction": 0.24045801526717558
+          },
+          {
+            "label_id": 12,
+            "label": "Frontal_Inf_Oper_R",
+            "point_count": 72,
+            "fraction": 0.2748091603053435
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 90,
+            "fraction": 0.3435114503816794
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 49,
+            "fraction": 0.18702290076335878
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 123,
+            "fraction": 0.46946564885496184
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 24,
+            "label": "R middle frontal gyrus",
+            "point_count": 104,
+            "fraction": 0.3969465648854962
+          },
+          {
+            "label_id": 26,
+            "label": "R inferior frontal gyrus",
+            "point_count": 1,
+            "fraction": 0.003816793893129771
+          },
+          {
+            "label_id": 28,
+            "label": "R precentral gyrus",
+            "point_count": 157,
+            "fraction": 0.5992366412213741
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 31,
+            "fraction": 0.1183206106870229
+          },
+          {
+            "label_id": 8,
+            "label": "8 - Includes Frontal eye fields",
+            "point_count": 80,
+            "fraction": 0.3053435114503817
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 151,
+            "fraction": 0.5763358778625954
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 6,
+      "cortex_mni_mm": [
+        54.666666666666664,
+        35.666666666666664,
+        24.333333333333332
+      ],
+      "sample_count": 275,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 8,
+            "label": "Frontal_Mid_R",
+            "point_count": 79,
+            "fraction": 0.2872727272727273
+          },
+          {
+            "label_id": 14,
+            "label": "Frontal_Inf_Tri_R",
+            "point_count": 196,
+            "fraction": 0.7127272727272728
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 275,
+            "fraction": 1.0
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 24,
+            "label": "R middle frontal gyrus",
+            "point_count": 74,
+            "fraction": 0.2690909090909091
+          },
+          {
+            "label_id": 26,
+            "label": "R inferior frontal gyrus",
+            "point_count": 201,
+            "fraction": 0.730909090909091
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 12,
+            "fraction": 0.04363636363636364
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 263,
+            "fraction": 0.9563636363636364
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 7,
+      "cortex_mni_mm": [
+        45.666666666666664,
+        57.666666666666664,
+        3.3333333333333335
+      ],
+      "sample_count": 256,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 8,
+            "label": "Frontal_Mid_R",
+            "point_count": 174,
+            "fraction": 0.6796875
+          },
+          {
+            "label_id": 10,
+            "label": "Frontal_Mid_Orb_R",
+            "point_count": 71,
+            "fraction": 0.27734375
+          },
+          {
+            "label_id": 14,
+            "label": "Frontal_Inf_Tri_R",
+            "point_count": 10,
+            "fraction": 0.0390625
+          },
+          {
+            "label_id": 16,
+            "label": "Frontal_Inf_Orb_R",
+            "point_count": 1,
+            "fraction": 0.00390625
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 10,
+            "label": "10 - Frontopolar area",
+            "point_count": 88,
+            "fraction": 0.34375
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 168,
+            "fraction": 0.65625
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 24,
+            "label": "R middle frontal gyrus",
+            "point_count": 45,
+            "fraction": 0.17578125
+          },
+          {
+            "label_id": 26,
+            "label": "R inferior frontal gyrus",
+            "point_count": 211,
+            "fraction": 0.82421875
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 10,
+            "label": "10 - Frontopolar area",
+            "point_count": 236,
+            "fraction": 0.921875
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 20,
+            "fraction": 0.078125
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 8,
+      "cortex_mni_mm": [
+        65.0,
+        -4.333333333333333,
+        38.666666666666664
+      ],
+      "sample_count": 291,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 2,
+            "label": "Precentral_R",
+            "point_count": 65,
+            "fraction": 0.22336769759450173
+          },
+          {
+            "label_id": 58,
+            "label": "Postcentral_R",
+            "point_count": 226,
+            "fraction": 0.7766323024054983
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 15,
+            "fraction": 0.05154639175257732
+          },
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 34,
+            "fraction": 0.11683848797250859
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 70,
+            "fraction": 0.24054982817869416
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 66,
+            "fraction": 0.2268041237113402
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 106,
+            "fraction": 0.3642611683848797
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 28,
+            "label": "R precentral gyrus",
+            "point_count": 61,
+            "fraction": 0.20962199312714777
+          },
+          {
+            "label_id": 42,
+            "label": "R postcentral gyrus",
+            "point_count": 187,
+            "fraction": 0.6426116838487973
+          },
+          {
+            "label_id": 46,
+            "label": "R supramarginal gyrus",
+            "point_count": 43,
+            "fraction": 0.14776632302405499
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 2,
+            "fraction": 0.006872852233676976
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 289,
+            "fraction": 0.993127147766323
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 9,
+      "cortex_mni_mm": [
+        62.0,
+        17.666666666666668,
+        21.666666666666668
+      ],
+      "sample_count": 300,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 2,
+            "label": "Precentral_R",
+            "point_count": 59,
+            "fraction": 0.19666666666666666
+          },
+          {
+            "label_id": 12,
+            "label": "Frontal_Inf_Oper_R",
+            "point_count": 147,
+            "fraction": 0.49
+          },
+          {
+            "label_id": 14,
+            "label": "Frontal_Inf_Tri_R",
+            "point_count": 92,
+            "fraction": 0.30666666666666664
+          },
+          {
+            "label_id": 18,
+            "label": "Rolandic_Oper_R",
+            "point_count": 2,
+            "fraction": 0.006666666666666667
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 76,
+            "fraction": 0.25333333333333335
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 162,
+            "fraction": 0.54
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 62,
+            "fraction": 0.20666666666666667
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 26,
+            "label": "R inferior frontal gyrus",
+            "point_count": 78,
+            "fraction": 0.26
+          },
+          {
+            "label_id": 28,
+            "label": "R precentral gyrus",
+            "point_count": 222,
+            "fraction": 0.74
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 70,
+            "fraction": 0.23333333333333334
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 81,
+            "fraction": 0.27
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 144,
+            "fraction": 0.48
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 5,
+            "fraction": 0.016666666666666666
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 10,
+      "cortex_mni_mm": [
+        57.0,
+        39.333333333333336,
+        3.3333333333333335
+      ],
+      "sample_count": 294,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 8,
+            "label": "Frontal_Mid_R",
+            "point_count": 8,
+            "fraction": 0.027210884353741496
+          },
+          {
+            "label_id": 14,
+            "label": "Frontal_Inf_Tri_R",
+            "point_count": 224,
+            "fraction": 0.7619047619047619
+          },
+          {
+            "label_id": 16,
+            "label": "Frontal_Inf_Orb_R",
+            "point_count": 62,
+            "fraction": 0.2108843537414966
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 250,
+            "fraction": 0.8503401360544217
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 44,
+            "fraction": 0.14965986394557823
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 26,
+            "label": "R inferior frontal gyrus",
+            "point_count": 294,
+            "fraction": 1.0
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 10,
+            "label": "10 - Frontopolar area",
+            "point_count": 15,
+            "fraction": 0.05102040816326531
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 77,
+            "fraction": 0.2619047619047619
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 83,
+            "fraction": 0.282312925170068
+          },
+          {
+            "label_id": 47,
+            "label": "47 - Inferior prefrontal gyrus",
+            "point_count": 119,
+            "fraction": 0.40476190476190477
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 11,
+      "cortex_mni_mm": [
+        69.0,
+        -24.333333333333332,
+        38.333333333333336
+      ],
+      "sample_count": 307,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 58,
+            "label": "Postcentral_R",
+            "point_count": 12,
+            "fraction": 0.03908794788273615
+          },
+          {
+            "label_id": 64,
+            "label": "SupraMarginal_R",
+            "point_count": 295,
+            "fraction": 0.9609120521172638
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 100,
+            "fraction": 0.3257328990228013
+          },
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 170,
+            "fraction": 0.5537459283387622
+          },
+          {
+            "label_id": 40,
+            "label": "40 - Supramarginal gyrus part of Wernicke's area",
+            "point_count": 37,
+            "fraction": 0.12052117263843648
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 42,
+            "label": "R postcentral gyrus",
+            "point_count": 1,
+            "fraction": 0.003257328990228013
+          },
+          {
+            "label_id": 46,
+            "label": "R supramarginal gyrus",
+            "point_count": 306,
+            "fraction": 0.996742671009772
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 63,
+            "fraction": 0.20521172638436483
+          },
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 69,
+            "fraction": 0.2247557003257329
+          },
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 45,
+            "fraction": 0.1465798045602606
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 20,
+            "fraction": 0.06514657980456026
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 7,
+            "fraction": 0.02280130293159609
+          },
+          {
+            "label_id": 40,
+            "label": "40 - Supramarginal gyrus part of Wernicke's area",
+            "point_count": 103,
+            "fraction": 0.3355048859934853
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 12,
+      "cortex_mni_mm": [
+        68.0,
+        -0.6666666666666666,
+        21.666666666666668
+      ],
+      "sample_count": 319,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 2,
+            "label": "Precentral_R",
+            "point_count": 67,
+            "fraction": 0.21003134796238246
+          },
+          {
+            "label_id": 18,
+            "label": "Rolandic_Oper_R",
+            "point_count": 27,
+            "fraction": 0.08463949843260188
+          },
+          {
+            "label_id": 58,
+            "label": "Postcentral_R",
+            "point_count": 225,
+            "fraction": 0.7053291536050157
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 1,
+            "fraction": 0.003134796238244514
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 79,
+            "fraction": 0.2476489028213166
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 7,
+            "fraction": 0.0219435736677116
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 223,
+            "fraction": 0.6990595611285266
+          },
+          {
+            "label_id": 48,
+            "label": "48 - Retrosubicular area",
+            "point_count": 9,
+            "fraction": 0.02821316614420063
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 28,
+            "label": "R precentral gyrus",
+            "point_count": 78,
+            "fraction": 0.2445141065830721
+          },
+          {
+            "label_id": 42,
+            "label": "R postcentral gyrus",
+            "point_count": 233,
+            "fraction": 0.7304075235109718
+          },
+          {
+            "label_id": 46,
+            "label": "R supramarginal gyrus",
+            "point_count": 8,
+            "fraction": 0.025078369905956112
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 1,
+            "fraction": 0.003134796238244514
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 24,
+            "fraction": 0.07523510971786834
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 202,
+            "fraction": 0.6332288401253918
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 17,
+            "fraction": 0.05329153605015674
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 17,
+            "fraction": 0.05329153605015674
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 48,
+            "fraction": 0.15047021943573669
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 8,
+            "fraction": 0.025078369905956112
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 2,
+            "fraction": 0.006269592476489028
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 13,
+      "cortex_mni_mm": [
+        60.0,
+        21.666666666666668,
+        4.666666666666667
+      ],
+      "sample_count": 312,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 12,
+            "label": "Frontal_Inf_Oper_R",
+            "point_count": 105,
+            "fraction": 0.33653846153846156
+          },
+          {
+            "label_id": 14,
+            "label": "Frontal_Inf_Tri_R",
+            "point_count": 161,
+            "fraction": 0.5160256410256411
+          },
+          {
+            "label_id": 16,
+            "label": "Frontal_Inf_Orb_R",
+            "point_count": 24,
+            "fraction": 0.07692307692307693
+          },
+          {
+            "label_id": 18,
+            "label": "Rolandic_Oper_R",
+            "point_count": 14,
+            "fraction": 0.04487179487179487
+          },
+          {
+            "label_id": 84,
+            "label": "Temporal_Pole_Sup_R",
+            "point_count": 8,
+            "fraction": 0.02564102564102564
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 10,
+            "fraction": 0.03205128205128205
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 63,
+            "fraction": 0.20192307692307693
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 41,
+            "fraction": 0.13141025641025642
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 115,
+            "fraction": 0.3685897435897436
+          },
+          {
+            "label_id": 48,
+            "label": "48 - Retrosubicular area",
+            "point_count": 83,
+            "fraction": 0.266025641025641
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 26,
+            "label": "R inferior frontal gyrus",
+            "point_count": 206,
+            "fraction": 0.6602564102564102
+          },
+          {
+            "label_id": 28,
+            "label": "R precentral gyrus",
+            "point_count": 75,
+            "fraction": 0.2403846153846154
+          },
+          {
+            "label_id": 82,
+            "label": "R superior temporal gyrus",
+            "point_count": 31,
+            "fraction": 0.09935897435897435
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 21,
+            "fraction": 0.0673076923076923
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 36,
+            "fraction": 0.11538461538461539
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 161,
+            "fraction": 0.5160256410256411
+          },
+          {
+            "label_id": 47,
+            "label": "47 - Inferior prefrontal gyrus",
+            "point_count": 94,
+            "fraction": 0.30128205128205127
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 14,
+      "cortex_mni_mm": [
+        52.666666666666664,
+        42.666666666666664,
+        -13.333333333333334
+      ],
+      "sample_count": 274,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 10,
+            "label": "Frontal_Mid_Orb_R",
+            "point_count": 26,
+            "fraction": 0.0948905109489051
+          },
+          {
+            "label_id": 16,
+            "label": "Frontal_Inf_Orb_R",
+            "point_count": 248,
+            "fraction": 0.9051094890510949
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 5,
+            "fraction": 0.01824817518248175
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 13,
+            "fraction": 0.04744525547445255
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 79,
+            "fraction": 0.28832116788321166
+          },
+          {
+            "label_id": 47,
+            "label": "47 - Inferior prefrontal gyrus",
+            "point_count": 177,
+            "fraction": 0.6459854014598541
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 26,
+            "label": "R inferior frontal gyrus",
+            "point_count": 80,
+            "fraction": 0.291970802919708
+          },
+          {
+            "label_id": 32,
+            "label": "R lateral orbitofrontal gyrus",
+            "point_count": 194,
+            "fraction": 0.708029197080292
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 11,
+            "label": "11 - Orbitofrontal area",
+            "point_count": 33,
+            "fraction": 0.12043795620437957
+          },
+          {
+            "label_id": 47,
+            "label": "47 - Inferior prefrontal gyrus",
+            "point_count": 241,
+            "fraction": 0.8795620437956204
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 15,
+      "cortex_mni_mm": [
+        70.0,
+        -20.333333333333332,
+        18.666666666666668
+      ],
+      "sample_count": 322,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 18,
+            "label": "Rolandic_Oper_R",
+            "point_count": 7,
+            "fraction": 0.021739130434782608
+          },
+          {
+            "label_id": 58,
+            "label": "Postcentral_R",
+            "point_count": 45,
+            "fraction": 0.13975155279503104
+          },
+          {
+            "label_id": 64,
+            "label": "SupraMarginal_R",
+            "point_count": 130,
+            "fraction": 0.40372670807453415
+          },
+          {
+            "label_id": 82,
+            "label": "Temporal_Sup_R",
+            "point_count": 140,
+            "fraction": 0.43478260869565216
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 89,
+            "fraction": 0.27639751552795033
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 187,
+            "fraction": 0.5807453416149069
+          },
+          {
+            "label_id": 40,
+            "label": "40 - Supramarginal gyrus part of Wernicke's area",
+            "point_count": 1,
+            "fraction": 0.003105590062111801
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 43,
+            "fraction": 0.13354037267080746
+          },
+          {
+            "label_id": 48,
+            "label": "48 - Retrosubicular area",
+            "point_count": 2,
+            "fraction": 0.006211180124223602
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 42,
+            "label": "R postcentral gyrus",
+            "point_count": 63,
+            "fraction": 0.1956521739130435
+          },
+          {
+            "label_id": 46,
+            "label": "R supramarginal gyrus",
+            "point_count": 96,
+            "fraction": 0.2981366459627329
+          },
+          {
+            "label_id": 82,
+            "label": "R superior temporal gyrus",
+            "point_count": 163,
+            "fraction": 0.5062111801242236
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 21,
+            "fraction": 0.06521739130434782
+          },
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 23,
+            "fraction": 0.07142857142857142
+          },
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 3,
+            "fraction": 0.009316770186335404
+          },
+          {
+            "label_id": 40,
+            "label": "40 - Supramarginal gyrus part of Wernicke's area",
+            "point_count": 82,
+            "fraction": 0.2546583850931677
+          },
+          {
+            "label_id": 42,
+            "label": "42 - Primary and Auditory Association Cortex",
+            "point_count": 109,
+            "fraction": 0.3385093167701863
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 84,
+            "fraction": 0.2608695652173913
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 16,
+      "cortex_mni_mm": [
+        67.33333333333333,
+        -1.3333333333333333,
+        -0.6666666666666666
+      ],
+      "sample_count": 298,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 18,
+            "label": "Rolandic_Oper_R",
+            "point_count": 14,
+            "fraction": 0.04697986577181208
+          },
+          {
+            "label_id": 80,
+            "label": "Heschl_R",
+            "point_count": 5,
+            "fraction": 0.016778523489932886
+          },
+          {
+            "label_id": 82,
+            "label": "Temporal_Sup_R",
+            "point_count": 241,
+            "fraction": 0.8087248322147651
+          },
+          {
+            "label_id": 84,
+            "label": "Temporal_Pole_Sup_R",
+            "point_count": 38,
+            "fraction": 0.12751677852348994
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 136,
+            "fraction": 0.4563758389261745
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 37,
+            "fraction": 0.12416107382550336
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 8,
+            "fraction": 0.026845637583892617
+          },
+          {
+            "label_id": 48,
+            "label": "48 - Retrosubicular area",
+            "point_count": 117,
+            "fraction": 0.3926174496644295
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 28,
+            "label": "R precentral gyrus",
+            "point_count": 1,
+            "fraction": 0.003355704697986577
+          },
+          {
+            "label_id": 42,
+            "label": "R postcentral gyrus",
+            "point_count": 15,
+            "fraction": 0.050335570469798654
+          },
+          {
+            "label_id": 82,
+            "label": "R superior temporal gyrus",
+            "point_count": 252,
+            "fraction": 0.8456375838926175
+          },
+          {
+            "label_id": 84,
+            "label": "R middle temporal gyrus",
+            "point_count": 30,
+            "fraction": 0.10067114093959731
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 6,
+            "fraction": 0.020134228187919462
+          },
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 135,
+            "fraction": 0.45302013422818793
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 157,
+            "fraction": 0.5268456375838926
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 17,
+      "cortex_mni_mm": [
+        57.0,
+        17.333333333333332,
+        -20.333333333333332
+      ],
+      "sample_count": 266,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 84,
+            "label": "Temporal_Pole_Sup_R",
+            "point_count": 125,
+            "fraction": 0.4699248120300752
+          },
+          {
+            "label_id": 86,
+            "label": "Temporal_Mid_R",
+            "point_count": 1,
+            "fraction": 0.0037593984962406013
+          },
+          {
+            "label_id": 88,
+            "label": "Temporal_Pole_Mid_R",
+            "point_count": 140,
+            "fraction": 0.5263157894736842
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 50,
+            "fraction": 0.18796992481203006
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 216,
+            "fraction": 0.8120300751879699
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 82,
+            "label": "R superior temporal gyrus",
+            "point_count": 110,
+            "fraction": 0.41353383458646614
+          },
+          {
+            "label_id": 84,
+            "label": "R middle temporal gyrus",
+            "point_count": 156,
+            "fraction": 0.5864661654135338
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 37,
+            "fraction": 0.13909774436090225
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 229,
+            "fraction": 0.8609022556390977
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 18,
+      "cortex_mni_mm": [
+        -39.666666666666664,
+        53.666666666666664,
+        24.666666666666668
+      ],
+      "sample_count": 236,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 3,
+            "label": "Frontal_Sup_L",
+            "point_count": 4,
+            "fraction": 0.01694915254237288
+          },
+          {
+            "label_id": 7,
+            "label": "Frontal_Mid_L",
+            "point_count": 232,
+            "fraction": 0.9830508474576272
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 32,
+            "fraction": 0.13559322033898305
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 204,
+            "fraction": 0.864406779661017
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 23,
+            "label": "L middle frontal gyrus",
+            "point_count": 236,
+            "fraction": 1.0
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 10,
+            "fraction": 0.0423728813559322
+          },
+          {
+            "label_id": 10,
+            "label": "10 - Frontopolar area",
+            "point_count": 190,
+            "fraction": 0.8050847457627118
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 36,
+            "fraction": 0.15254237288135594
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 19,
+      "cortex_mni_mm": [
+        -43.333333333333336,
+        31.333333333333332,
+        42.333333333333336
+      ],
+      "sample_count": 223,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 7,
+            "label": "Frontal_Mid_L",
+            "point_count": 223,
+            "fraction": 1.0
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 111,
+            "fraction": 0.4977578475336323
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 41,
+            "fraction": 0.18385650224215247
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 45,
+            "fraction": 0.20179372197309417
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 26,
+            "fraction": 0.11659192825112108
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 23,
+            "label": "L middle frontal gyrus",
+            "point_count": 223,
+            "fraction": 1.0
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 8,
+            "label": "8 - Includes Frontal eye fields",
+            "point_count": 94,
+            "fraction": 0.42152466367713004
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 127,
+            "fraction": 0.5695067264573991
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 2,
+            "fraction": 0.008968609865470852
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 20,
+      "cortex_mni_mm": [
+        -44.0,
+        8.0,
+        58.0
+      ],
+      "sample_count": 246,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 1,
+            "label": "Precentral_L",
+            "point_count": 101,
+            "fraction": 0.4105691056910569
+          },
+          {
+            "label_id": 7,
+            "label": "Frontal_Mid_L",
+            "point_count": 145,
+            "fraction": 0.5894308943089431
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 189,
+            "fraction": 0.7682926829268293
+          },
+          {
+            "label_id": 8,
+            "label": "8 - Includes Frontal eye fields",
+            "point_count": 12,
+            "fraction": 0.04878048780487805
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 45,
+            "fraction": 0.18292682926829268
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 23,
+            "label": "L middle frontal gyrus",
+            "point_count": 208,
+            "fraction": 0.8455284552845529
+          },
+          {
+            "label_id": 27,
+            "label": "L precentral gyrus",
+            "point_count": 38,
+            "fraction": 0.15447154471544716
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 217,
+            "fraction": 0.8821138211382114
+          },
+          {
+            "label_id": 8,
+            "label": "8 - Includes Frontal eye fields",
+            "point_count": 29,
+            "fraction": 0.11788617886178862
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 21,
+      "cortex_mni_mm": [
+        -42.666666666666664,
+        57.333333333333336,
+        4.666666666666667
+      ],
+      "sample_count": 253,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 3,
+            "label": "Frontal_Sup_L",
+            "point_count": 5,
+            "fraction": 0.019762845849802372
+          },
+          {
+            "label_id": 7,
+            "label": "Frontal_Mid_L",
+            "point_count": 178,
+            "fraction": 0.7035573122529645
+          },
+          {
+            "label_id": 9,
+            "label": "Frontal_Mid_Orb_L",
+            "point_count": 62,
+            "fraction": 0.2450592885375494
+          },
+          {
+            "label_id": 13,
+            "label": "Frontal_Inf_Tri_L",
+            "point_count": 8,
+            "fraction": 0.03162055335968379
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 10,
+            "label": "10 - Frontopolar area",
+            "point_count": 96,
+            "fraction": 0.3794466403162055
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 157,
+            "fraction": 0.6205533596837944
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 23,
+            "label": "L middle frontal gyrus",
+            "point_count": 92,
+            "fraction": 0.36363636363636365
+          },
+          {
+            "label_id": 25,
+            "label": "L inferior frontal gyrus",
+            "point_count": 161,
+            "fraction": 0.6363636363636364
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 10,
+            "label": "10 - Frontopolar area",
+            "point_count": 226,
+            "fraction": 0.8932806324110671
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 27,
+            "fraction": 0.1067193675889328
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 22,
+      "cortex_mni_mm": [
+        -51.0,
+        37.666666666666664,
+        22.666666666666668
+      ],
+      "sample_count": 275,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 7,
+            "label": "Frontal_Mid_L",
+            "point_count": 100,
+            "fraction": 0.36363636363636365
+          },
+          {
+            "label_id": 13,
+            "label": "Frontal_Inf_Tri_L",
+            "point_count": 175,
+            "fraction": 0.6363636363636364
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 275,
+            "fraction": 1.0
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 23,
+            "label": "L middle frontal gyrus",
+            "point_count": 173,
+            "fraction": 0.6290909090909091
+          },
+          {
+            "label_id": 25,
+            "label": "L inferior frontal gyrus",
+            "point_count": 102,
+            "fraction": 0.3709090909090909
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 2,
+            "fraction": 0.007272727272727273
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 273,
+            "fraction": 0.9927272727272727
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 23,
+      "cortex_mni_mm": [
+        -53.666666666666664,
+        12.666666666666666,
+        40.333333333333336
+      ],
+      "sample_count": 273,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 1,
+            "label": "Precentral_L",
+            "point_count": 160,
+            "fraction": 0.5860805860805861
+          },
+          {
+            "label_id": 7,
+            "label": "Frontal_Mid_L",
+            "point_count": 83,
+            "fraction": 0.304029304029304
+          },
+          {
+            "label_id": 11,
+            "label": "Frontal_Inf_Oper_L",
+            "point_count": 24,
+            "fraction": 0.08791208791208792
+          },
+          {
+            "label_id": 13,
+            "label": "Frontal_Inf_Tri_L",
+            "point_count": 6,
+            "fraction": 0.02197802197802198
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 101,
+            "fraction": 0.36996336996337
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 45,
+            "fraction": 0.16483516483516483
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 127,
+            "fraction": 0.4652014652014652
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 23,
+            "label": "L middle frontal gyrus",
+            "point_count": 152,
+            "fraction": 0.5567765567765568
+          },
+          {
+            "label_id": 27,
+            "label": "L precentral gyrus",
+            "point_count": 121,
+            "fraction": 0.4432234432234432
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 42,
+            "fraction": 0.15384615384615385
+          },
+          {
+            "label_id": 8,
+            "label": "8 - Includes Frontal eye fields",
+            "point_count": 72,
+            "fraction": 0.26373626373626374
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 159,
+            "fraction": 0.5824175824175825
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 24,
+      "cortex_mni_mm": [
+        -53.333333333333336,
+        -12.666666666666666,
+        55.666666666666664
+      ],
+      "sample_count": 246,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 1,
+            "label": "Precentral_L",
+            "point_count": 35,
+            "fraction": 0.14227642276422764
+          },
+          {
+            "label_id": 57,
+            "label": "Postcentral_L",
+            "point_count": 208,
+            "fraction": 0.8455284552845529
+          },
+          {
+            "label_id": 61,
+            "label": "Parietal_Inf_L",
+            "point_count": 3,
+            "fraction": 0.012195121951219513
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 58,
+            "fraction": 0.23577235772357724
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 114,
+            "fraction": 0.4634146341463415
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 74,
+            "fraction": 0.3008130081300813
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 27,
+            "label": "L precentral gyrus",
+            "point_count": 65,
+            "fraction": 0.26422764227642276
+          },
+          {
+            "label_id": 41,
+            "label": "L postcentral gyrus",
+            "point_count": 181,
+            "fraction": 0.7357723577235772
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 38,
+            "fraction": 0.15447154471544716
+          },
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 1,
+            "fraction": 0.0040650406504065045
+          },
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 92,
+            "fraction": 0.37398373983739835
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 44,
+            "fraction": 0.17886178861788618
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 71,
+            "fraction": 0.2886178861788618
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 25,
+      "cortex_mni_mm": [
+        -53.0,
+        41.666666666666664,
+        3.0
+      ],
+      "sample_count": 298,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 7,
+            "label": "Frontal_Mid_L",
+            "point_count": 4,
+            "fraction": 0.013422818791946308
+          },
+          {
+            "label_id": 9,
+            "label": "Frontal_Mid_Orb_L",
+            "point_count": 6,
+            "fraction": 0.020134228187919462
+          },
+          {
+            "label_id": 13,
+            "label": "Frontal_Inf_Tri_L",
+            "point_count": 229,
+            "fraction": 0.7684563758389261
+          },
+          {
+            "label_id": 15,
+            "label": "Frontal_Inf_Orb_L",
+            "point_count": 59,
+            "fraction": 0.19798657718120805
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 211,
+            "fraction": 0.7080536912751678
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 87,
+            "fraction": 0.29194630872483224
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 25,
+            "label": "L inferior frontal gyrus",
+            "point_count": 297,
+            "fraction": 0.9966442953020134
+          },
+          {
+            "label_id": 31,
+            "label": "L lateral orbitofrontal gyrus",
+            "point_count": 1,
+            "fraction": 0.003355704697986577
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 10,
+            "label": "10 - Frontopolar area",
+            "point_count": 30,
+            "fraction": 0.10067114093959731
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 59,
+            "fraction": 0.19798657718120805
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 89,
+            "fraction": 0.2986577181208054
+          },
+          {
+            "label_id": 47,
+            "label": "47 - Inferior prefrontal gyrus",
+            "point_count": 120,
+            "fraction": 0.40268456375838924
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 26,
+      "cortex_mni_mm": [
+        -60.0,
+        17.666666666666668,
+        20.666666666666668
+      ],
+      "sample_count": 303,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 1,
+            "label": "Precentral_L",
+            "point_count": 9,
+            "fraction": 0.0297029702970297
+          },
+          {
+            "label_id": 11,
+            "label": "Frontal_Inf_Oper_L",
+            "point_count": 160,
+            "fraction": 0.528052805280528
+          },
+          {
+            "label_id": 13,
+            "label": "Frontal_Inf_Tri_L",
+            "point_count": 134,
+            "fraction": 0.44224422442244227
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 63,
+            "fraction": 0.2079207920792079
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 175,
+            "fraction": 0.5775577557755776
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 65,
+            "fraction": 0.2145214521452145
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 25,
+            "label": "L inferior frontal gyrus",
+            "point_count": 227,
+            "fraction": 0.7491749174917491
+          },
+          {
+            "label_id": 27,
+            "label": "L precentral gyrus",
+            "point_count": 76,
+            "fraction": 0.2508250825082508
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 55,
+            "fraction": 0.18151815181518152
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 95,
+            "fraction": 0.31353135313531355
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 148,
+            "fraction": 0.4884488448844885
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 5,
+            "fraction": 0.0165016501650165
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 27,
+      "cortex_mni_mm": [
+        -62.666666666666664,
+        -6.333333333333333,
+        38.333333333333336
+      ],
+      "sample_count": 291,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 1,
+            "label": "Precentral_L",
+            "point_count": 31,
+            "fraction": 0.10652920962199312
+          },
+          {
+            "label_id": 57,
+            "label": "Postcentral_L",
+            "point_count": 258,
+            "fraction": 0.8865979381443299
+          },
+          {
+            "label_id": 63,
+            "label": "SupraMarginal_L",
+            "point_count": 2,
+            "fraction": 0.006872852233676976
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 33,
+            "fraction": 0.1134020618556701
+          },
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 35,
+            "fraction": 0.12027491408934708
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 74,
+            "fraction": 0.2542955326460481
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 38,
+            "fraction": 0.13058419243986255
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 111,
+            "fraction": 0.38144329896907214
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 27,
+            "label": "L precentral gyrus",
+            "point_count": 87,
+            "fraction": 0.29896907216494845
+          },
+          {
+            "label_id": 41,
+            "label": "L postcentral gyrus",
+            "point_count": 195,
+            "fraction": 0.6701030927835051
+          },
+          {
+            "label_id": 45,
+            "label": "L supramarginal gyrus",
+            "point_count": 9,
+            "fraction": 0.030927835051546393
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 1,
+            "fraction": 0.003436426116838488
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 15,
+            "fraction": 0.05154639175257732
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 275,
+            "fraction": 0.9450171821305842
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 28,
+      "cortex_mni_mm": [
+        -50.0,
+        43.666666666666664,
+        -12.666666666666666
+      ],
+      "sample_count": 272,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 9,
+            "label": "Frontal_Mid_Orb_L",
+            "point_count": 17,
+            "fraction": 0.0625
+          },
+          {
+            "label_id": 15,
+            "label": "Frontal_Inf_Orb_L",
+            "point_count": 255,
+            "fraction": 0.9375
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 1,
+            "fraction": 0.003676470588235294
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 15,
+            "fraction": 0.05514705882352941
+          },
+          {
+            "label_id": 46,
+            "label": "46 - Dorsolateral prefrontal cortex",
+            "point_count": 94,
+            "fraction": 0.34558823529411764
+          },
+          {
+            "label_id": 47,
+            "label": "47 - Inferior prefrontal gyrus",
+            "point_count": 162,
+            "fraction": 0.5955882352941176
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 25,
+            "label": "L inferior frontal gyrus",
+            "point_count": 54,
+            "fraction": 0.19852941176470587
+          },
+          {
+            "label_id": 31,
+            "label": "L lateral orbitofrontal gyrus",
+            "point_count": 218,
+            "fraction": 0.8014705882352942
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 11,
+            "label": "11 - Orbitofrontal area",
+            "point_count": 43,
+            "fraction": 0.15808823529411764
+          },
+          {
+            "label_id": 47,
+            "label": "47 - Inferior prefrontal gyrus",
+            "point_count": 229,
+            "fraction": 0.8419117647058824
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 29,
+      "cortex_mni_mm": [
+        -57.0,
+        19.666666666666668,
+        1.3333333333333333
+      ],
+      "sample_count": 304,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 11,
+            "label": "Frontal_Inf_Oper_L",
+            "point_count": 43,
+            "fraction": 0.14144736842105263
+          },
+          {
+            "label_id": 13,
+            "label": "Frontal_Inf_Tri_L",
+            "point_count": 166,
+            "fraction": 0.5460526315789473
+          },
+          {
+            "label_id": 15,
+            "label": "Frontal_Inf_Orb_L",
+            "point_count": 31,
+            "fraction": 0.10197368421052631
+          },
+          {
+            "label_id": 17,
+            "label": "Rolandic_Oper_L",
+            "point_count": 13,
+            "fraction": 0.04276315789473684
+          },
+          {
+            "label_id": 83,
+            "label": "Temporal_Pole_Sup_L",
+            "point_count": 51,
+            "fraction": 0.16776315789473684
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 7,
+            "fraction": 0.023026315789473683
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 113,
+            "fraction": 0.3717105263157895
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 18,
+            "fraction": 0.05921052631578947
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 53,
+            "fraction": 0.17434210526315788
+          },
+          {
+            "label_id": 48,
+            "label": "48 - Retrosubicular area",
+            "point_count": 113,
+            "fraction": 0.3717105263157895
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 25,
+            "label": "L inferior frontal gyrus",
+            "point_count": 256,
+            "fraction": 0.8421052631578947
+          },
+          {
+            "label_id": 27,
+            "label": "L precentral gyrus",
+            "point_count": 15,
+            "fraction": 0.049342105263157895
+          },
+          {
+            "label_id": 81,
+            "label": "L superior temporal gyrus",
+            "point_count": 33,
+            "fraction": 0.10855263157894737
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 57,
+            "fraction": 0.1875
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 14,
+            "fraction": 0.046052631578947366
+          },
+          {
+            "label_id": 44,
+            "label": "44 - pars opercularis, part of Broca's area",
+            "point_count": 26,
+            "fraction": 0.08552631578947369
+          },
+          {
+            "label_id": 45,
+            "label": "45 - pars triangularis Broca's area",
+            "point_count": 98,
+            "fraction": 0.3223684210526316
+          },
+          {
+            "label_id": 47,
+            "label": "47 - Inferior prefrontal gyrus",
+            "point_count": 109,
+            "fraction": 0.35855263157894735
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 30,
+      "cortex_mni_mm": [
+        -66.0,
+        -3.0,
+        21.0
+      ],
+      "sample_count": 312,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 1,
+            "label": "Precentral_L",
+            "point_count": 8,
+            "fraction": 0.02564102564102564
+          },
+          {
+            "label_id": 11,
+            "label": "Frontal_Inf_Oper_L",
+            "point_count": 3,
+            "fraction": 0.009615384615384616
+          },
+          {
+            "label_id": 17,
+            "label": "Rolandic_Oper_L",
+            "point_count": 16,
+            "fraction": 0.05128205128205128
+          },
+          {
+            "label_id": 57,
+            "label": "Postcentral_L",
+            "point_count": 285,
+            "fraction": 0.9134615384615384
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 38,
+            "fraction": 0.12179487179487179
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 20,
+            "fraction": 0.0641025641025641
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 243,
+            "fraction": 0.7788461538461539
+          },
+          {
+            "label_id": 48,
+            "label": "48 - Retrosubicular area",
+            "point_count": 11,
+            "fraction": 0.035256410256410256
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 27,
+            "label": "L precentral gyrus",
+            "point_count": 108,
+            "fraction": 0.34615384615384615
+          },
+          {
+            "label_id": 41,
+            "label": "L postcentral gyrus",
+            "point_count": 202,
+            "fraction": 0.6474358974358975
+          },
+          {
+            "label_id": 45,
+            "label": "L supramarginal gyrus",
+            "point_count": 2,
+            "fraction": 0.00641025641025641
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 3,
+            "fraction": 0.009615384615384616
+          },
+          {
+            "label_id": 4,
+            "label": "4 - Primary Motor Cortex",
+            "point_count": 28,
+            "fraction": 0.08974358974358974
+          },
+          {
+            "label_id": 6,
+            "label": "6 - Pre-Motor and Supplementary Motor Cortex",
+            "point_count": 174,
+            "fraction": 0.5576923076923077
+          },
+          {
+            "label_id": 9,
+            "label": "9 - Dorsolateral prefrontal cortex",
+            "point_count": 1,
+            "fraction": 0.003205128205128205
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 26,
+            "fraction": 0.08333333333333333
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 80,
+            "fraction": 0.2564102564102564
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 31,
+      "cortex_mni_mm": [
+        -67.0,
+        -26.333333333333332,
+        36.666666666666664
+      ],
+      "sample_count": 313,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 57,
+            "label": "Postcentral_L",
+            "point_count": 8,
+            "fraction": 0.025559105431309903
+          },
+          {
+            "label_id": 63,
+            "label": "SupraMarginal_L",
+            "point_count": 305,
+            "fraction": 0.9744408945686901
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 51,
+            "fraction": 0.16293929712460065
+          },
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 213,
+            "fraction": 0.6805111821086262
+          },
+          {
+            "label_id": 40,
+            "label": "40 - Supramarginal gyrus part of Wernicke's area",
+            "point_count": 49,
+            "fraction": 0.15654952076677317
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 41,
+            "label": "L postcentral gyrus",
+            "point_count": 7,
+            "fraction": 0.022364217252396165
+          },
+          {
+            "label_id": 45,
+            "label": "L supramarginal gyrus",
+            "point_count": 306,
+            "fraction": 0.9776357827476039
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 43,
+            "fraction": 0.13738019169329074
+          },
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 82,
+            "fraction": 0.26198083067092653
+          },
+          {
+            "label_id": 3,
+            "label": "3 - Primary Somatosensory Cortex",
+            "point_count": 37,
+            "fraction": 0.1182108626198083
+          },
+          {
+            "label_id": 40,
+            "label": "40 - Supramarginal gyrus part of Wernicke's area",
+            "point_count": 151,
+            "fraction": 0.48242811501597443
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 32,
+      "cortex_mni_mm": [
+        -56.0,
+        15.0,
+        -23.0
+      ],
+      "sample_count": 270,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 83,
+            "label": "Temporal_Pole_Sup_L",
+            "point_count": 103,
+            "fraction": 0.3814814814814815
+          },
+          {
+            "label_id": 85,
+            "label": "Temporal_Mid_L",
+            "point_count": 52,
+            "fraction": 0.1925925925925926
+          },
+          {
+            "label_id": 87,
+            "label": "Temporal_Pole_Mid_L",
+            "point_count": 115,
+            "fraction": 0.42592592592592593
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 83,
+            "fraction": 0.3074074074074074
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 187,
+            "fraction": 0.6925925925925925
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 81,
+            "label": "L superior temporal gyrus",
+            "point_count": 147,
+            "fraction": 0.5444444444444444
+          },
+          {
+            "label_id": 83,
+            "label": "L middle temporal gyrus",
+            "point_count": 123,
+            "fraction": 0.45555555555555555
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 85,
+            "fraction": 0.3148148148148148
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 185,
+            "fraction": 0.6851851851851852
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 33,
+      "cortex_mni_mm": [
+        -65.66666666666667,
+        -4.0,
+        -5.0
+      ],
+      "sample_count": 302,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 81,
+            "label": "Temporal_Sup_L",
+            "point_count": 142,
+            "fraction": 0.47019867549668876
+          },
+          {
+            "label_id": 85,
+            "label": "Temporal_Mid_L",
+            "point_count": 160,
+            "fraction": 0.5298013245033113
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 216,
+            "fraction": 0.7152317880794702
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 24,
+            "fraction": 0.07947019867549669
+          },
+          {
+            "label_id": 38,
+            "label": "38 - Temporopolar area",
+            "point_count": 2,
+            "fraction": 0.006622516556291391
+          },
+          {
+            "label_id": 48,
+            "label": "48 - Retrosubicular area",
+            "point_count": 60,
+            "fraction": 0.1986754966887417
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 81,
+            "label": "L superior temporal gyrus",
+            "point_count": 201,
+            "fraction": 0.6655629139072847
+          },
+          {
+            "label_id": 83,
+            "label": "L middle temporal gyrus",
+            "point_count": 101,
+            "fraction": 0.3344370860927152
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 227,
+            "fraction": 0.7516556291390728
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 75,
+            "fraction": 0.24834437086092714
+          }
+        ]
+      }
+    },
+    {
+      "channel_id": 34,
+      "cortex_mni_mm": [
+        -68.0,
+        -23.666666666666668,
+        17.333333333333332
+      ],
+      "sample_count": 325,
+      "status": "assigned",
+      "atlases": {
+        "aal": [
+          {
+            "label_id": 57,
+            "label": "Postcentral_L",
+            "point_count": 65,
+            "fraction": 0.2
+          },
+          {
+            "label_id": 63,
+            "label": "SupraMarginal_L",
+            "point_count": 122,
+            "fraction": 0.37538461538461537
+          },
+          {
+            "label_id": 81,
+            "label": "Temporal_Sup_L",
+            "point_count": 121,
+            "fraction": 0.3723076923076923
+          },
+          {
+            "label_id": 85,
+            "label": "Temporal_Mid_L",
+            "point_count": 17,
+            "fraction": 0.052307692307692305
+          }
+        ],
+        "brodmann_mricro": [
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 66,
+            "fraction": 0.20307692307692307
+          },
+          {
+            "label_id": 21,
+            "label": "21 - Middle Temporal gyrus",
+            "point_count": 4,
+            "fraction": 0.012307692307692308
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 209,
+            "fraction": 0.6430769230769231
+          },
+          {
+            "label_id": 42,
+            "label": "42 - Primary and Auditory Association Cortex",
+            "point_count": 16,
+            "fraction": 0.04923076923076923
+          },
+          {
+            "label_id": 48,
+            "label": "48 - Retrosubicular area",
+            "point_count": 30,
+            "fraction": 0.09230769230769231
+          }
+        ],
+        "lpba40": [
+          {
+            "label_id": 41,
+            "label": "L postcentral gyrus",
+            "point_count": 60,
+            "fraction": 0.18461538461538463
+          },
+          {
+            "label_id": 45,
+            "label": "L supramarginal gyrus",
+            "point_count": 54,
+            "fraction": 0.16615384615384615
+          },
+          {
+            "label_id": 81,
+            "label": "L superior temporal gyrus",
+            "point_count": 211,
+            "fraction": 0.6492307692307693
+          }
+        ],
+        "brodmann_talairach": [
+          {
+            "label_id": 1,
+            "label": "1 - Primary Somatosensory Cortex",
+            "point_count": 4,
+            "fraction": 0.012307692307692308
+          },
+          {
+            "label_id": 2,
+            "label": "2 - Primary Somatosensory Cortex",
+            "point_count": 23,
+            "fraction": 0.07076923076923076
+          },
+          {
+            "label_id": 22,
+            "label": "22 - Superior Temporal Gyrus",
+            "point_count": 23,
+            "fraction": 0.07076923076923076
+          },
+          {
+            "label_id": 40,
+            "label": "40 - Supramarginal gyrus part of Wernicke's area",
+            "point_count": 68,
+            "fraction": 0.20923076923076922
+          },
+          {
+            "label_id": 42,
+            "label": "42 - Primary and Auditory Association Cortex",
+            "point_count": 153,
+            "fraction": 0.4707692307692308
+          },
+          {
+            "label_id": 43,
+            "label": "43 - Subcentral area",
+            "point_count": 54,
+            "fraction": 0.16615384615384615
+          }
+        ]
+      }
+    }
+  ]
+}

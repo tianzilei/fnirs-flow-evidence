@@ -1,0 +1,71 @@
+id,provider,request,returned_review,A_final,B_final,common_first,common_final,group_match,group_valid
+1,NVIDIA NIM,minimaxai/minimax-m3.1-flash,minimaxai/minimax-m3.1-flash,12,12,4,10,6,6
+2,NVIDIA NIM,mistralai/mistral-large-4-1t-a52b,mistralai/mistral-large-4-1t-a52b,12,12,0,9,5,5
+4,NVIDIA NIM,nvidia/ising-calibration-1.5-31b,nvidia/ising-calibration-1.5-31b,0,0,0,10,5,6
+5,NVIDIA NIM,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,4,6,0,10,6,6
+6,NVIDIA NIM,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3-ultra-550b-a55b,9,11,2,10,4,6
+8,NVIDIA NIM,nvidia/nemotron-3.5-lightning-30b-a3b,nvidia/nemotron-3.5-lightning-30b-a3b,8,6,3,10,1,6
+9,NVIDIA NIM,nvidia/nemotron-3.5-super-vl-120b-a12b,private/nvidia/nemotron-3.5-super-120b-a12b,12,11,9,10,4,6
+10,NVIDIA NIM,poolside/laguna-xs-2.1,poolside/laguna-xs-2.1,9,10,4,10,3,6
+12,NVIDIA NIM,thinkingmachines/inkling-2-small,thinkingmachines/inkling-2-small,11,12,1,10,6,6
+13,NVIDIA NIM,z-ai/glm-5.3-flash,z-ai/glm-5.3-flash,10,11,2,10,5,6
+14,Volcengine Ark,deepseek-v4.1-flash-economy,deepseek-v4-1-flash-economy-261017,11,11,10,10,6,6
+15,Volcengine Ark,doubao-seed-evolving,doubao-seed-evolving,9,12,0,10,6,6
+16,Volcengine Ark,minimax-m4,minimax-m4,12,12,0,10,6,6
+17,Volcengine Ark,deepseek-v4-flash,deepseek-v4-flash-ga-260731,10,11,10,10,6,6
+18,Volcengine Ark,deepseek-v4-pro,deepseek-v4-pro-ga-260813,10,11,10,10,6,6
+19,Volcengine Ark,doubao-seed-2.0-mini,doubao-seed-2-0-mini-260428,8,9,0,10,4,6
+20,Volcengine Ark,doubao-seed-2.1-lite,doubao-seed-2-1-lite-260915,12,12,10,10,6,6
+21,Volcengine Ark,doubao-seed-2.1-pro,doubao-seed-2-1-pro-260915,12,12,0,10,6,6
+22,Volcengine Ark,doubao-seed-2.1-turbo,doubao-seed-2-1-pro-260915,11,12,0,10,6,6
+23,Volcengine Ark,glm-5.3,glm-5.3,12,12,10,10,6,6
+24,Volcengine Ark,glm-5.3-flash,glm-5-3-flash-260828,9,11,0,10,6,6
+25,Volcengine Ark,glm-5.4,glm-5-4-261123,12,12,0,10,6,6
+26,Volcengine Ark,kimi-k2.8-preview,kimi-k2-8-preview,11,12,0,10,6,6
+27,Volcengine Ark,kimi-k3.1-pro,kimi-k3-1-pro-261024,12,12,0,10,6,6
+28,Aliyun Token Plan,deepseek-v4.1-flash-1017,deepseek-v4.1-flash-1017,11,11,10,10,6,6
+29,Aliyun Token Plan,deepseek-v4-pro-0813,deepseek-v4-pro-0813,12,11,10,10,6,6
+30,Aliyun Token Plan,deepseek-v4-flash-0731,deepseek-v4-flash-0731,10,11,10,10,6,6
+31,Aliyun Token Plan,deepseek-v4-pro,deepseek-v4-pro,11,11,10,10,6,6
+32,Aliyun Token Plan,deepseek-v4.1-flash,deepseek-v4.1-flash,9,11,10,10,6,6
+33,Aliyun Token Plan,glm-5.2,glm-5.2,8,12,0,10,6,6
+34,Aliyun Token Plan,glm-5.3,glm-5.3,9,11,10,10,6,6
+35,Aliyun Token Plan,glm-5.4,glm-5.4,10,11,10,10,6,6
+36,Aliyun Token Plan,qwen3.6-flash,qwen3.6-flash,5,8,10,10,5,6
+37,Aliyun Token Plan,qwen3.7-max,qwen3.7-max,11,11,10,10,6,6
+38,Aliyun Token Plan,qwen3.7-plus,qwen3.7-plus,10,10,10,10,6,6
+39,Aliyun Token Plan,qwen3.8-flash,qwen3.8-flash,11,11,10,10,6,6
+40,Aliyun Token Plan,qwen3.8-max,qwen3.8-max,11,11,10,10,6,6
+41,Aliyun Token Plan,qwen4-max,qwen4-max,11,12,10,10,6,6
+42,Volcengine Ark,deepseek-v4.1-flash,deepseek-v4-1-flash-261017,11,11,10,10,6,6
+43,NVIDIA NIM,thinkingmachines/inkling-2-mini,thinkingmachines/inkling-2-mini,12,11,0,10,6,6
+44,Xiaomi MiMo,mimo-v2.6-pro,mimo-v2.6-pro,11,12,10,10,6,6
+45,Xiaomi MiMo,mimo-v2.6-flash,mimo-v2.6-flash,12,12,10,10,6,6
+46,Xiaomi MiMo,mimo-v2.6-pro-ultraspeed,mimo-v2.6-pro-ultraspeed,11,12,10,10,6,6
+47,OpenCode Go,deepseek-v4.1-flash,deepseek-v4.1-flash,9,11,0,10,6,6
+48,OpenCode Go,deepseek-v4-pro,deepseek-v4-pro,10,11,0,10,6,6
+49,OpenCode Go,glm-5.3,glm-5.3,11,12,10,10,6,6
+50,OpenCode Go,grok-4.7,grok-4.7,10,11,10,10,6,6
+53,OpenCode Go,glm-5.3-flash,glm-5.3-flash,8,11,10,10,6,6
+54,OpenCode Go,gpt-5.6-luna,gpt-5.6-luna,11,10,8,10,6,6
+55,OpenCode Go,gpt-6-luna,gpt-6-luna,10,12,10,10,6,6
+56,OpenCode Go,claude-haiku-5-5,claude-haiku-5-5,10,12,0,10,6,6
+57,OpenCode Go,kimi-k3,kimi-k3,12,11,0,10,6,6
+58,OpenCode Go,mimo-v2.6-flash,mimo-v2.6-flash,10,12,0,10,6,6
+59,OpenCode Go,mimo-v2.6-pro,mimo-v2.6-pro,11,12,0,10,6,6
+60,OpenCode Go,minimax-m3,minimax-m3,12,11,10,10,6,6
+61,OpenCode Go,minimax-m3.1-flash,minimax-m3.1-flash,8,11,10,10,6,6
+62,OpenCode Go,qwen3.8-max,qwen3.8-max,11,11,0,10,5,6
+63,OpenCode Go,qwen3.8-flash,qwen3.8-flash,11,11,0,10,6,6
+64,OpenCode Go,qwen3.7-plus,qwen3.7-plus,11,11,10,10,6,6
+65,OpenCode Go,kimi-k3.1-pro,kimi-k3.1-pro,12,12,10,10,6,6
+66,OpenCode Go,iceman-contributor-free,iceman-contributor-free,10,11,0,10,6,6
+67,OpenCode Go,gemini-4-argon,gemini-4-argon,11,12,10,10,6,6
+68,OpenCode Go,hy4,hy4,11,12,10,10,6,6
+69,OpenCode Go,qwen4-max,qwen4-max,9,12,0,10,6,6
+70,OpenCode Go,longcat-2.5,longcat-2.5,10,12,0,10,6,6
+71,OpenCode Go,step-5,step-5,10,12,10,10,6,6
+72,OpenCode Go,hy4-flash,hy4-flash,9,12,10,10,6,6
+74,OpenCode Go,glm-5.4,glm-5.4,11,11,0,10,6,6
+75,OpenCode Go,minimax-m4,minimax-m4,12,12,10,10,6,6
+76,OpenCode Go,subq-savant-1.4-free,subq-savant-1.4-free,12,12,0,10,6,6

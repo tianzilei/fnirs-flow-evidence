@@ -1,0 +1,14 @@
+operation,parameters
+dataset_discovery,"{""dataset_id"": ""project-local-data""}"
+build_design_matrix,"{""hrf_model"": ""glover"", ""drift_order"": 1, ""high_pass"": 0.01, ""drift_model"": ""polynomial"", ""conditions"": [""15.0"", ""Control"", ""Tapping/Right"", ""Tapping/Left""]}"
+read_run,{}
+optical_density,{}
+motion_correction,"{""method"": ""tddr""}"
+compute_qc,"{""sci_threshold"": 0.8, ""sd_distance_min"": 0.01, ""sd_distance_max"": 0.08}"
+filtering,"{""l_freq"": 0.01, ""h_freq"": 0.2, ""filter_type"": ""bandpass"", ""implementation"": ""fir""}"
+beer_lambert_law,"{""ppf"": 6.0}"
+short_channel_regression,"{""short_channel_threshold"": 0.01, ""method"": ""linear"", ""require_short_channels"": true}"
+first_level_glm,"{""hrf_model"": ""glover"", ""noise_model"": ""ols"", ""nonfinite_policy"": ""error""}"
+estimate_contrast,"{""contrasts"": [{""name"": ""guided_task_contrast"", ""type"": ""contrast"", ""conditions"": [""15.0"", ""Control"", ""Tapping/Right"", ""Tapping/Left""], ""weights"": [0, -1, 0, 1]}]}"
+channel_output,{}
+roi_output,"{""atlas"": ""mni""}"

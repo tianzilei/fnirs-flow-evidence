@@ -1,0 +1,140 @@
+{
+  "from_commit": "bd053597554365f150b5101a963cafce84b4569f42ff0d3599807dde2647afad",
+  "to_commit": "b491fa0503938503bfe67d35745e74593d93dc59a20a60a1295d670556157bf3",
+  "from_flow_hash": "a116825e8ccc6b18329b148946859dedef400642597e46e380cc5650f5709fc7",
+  "to_flow_hash": "cfb648c5fd969786c60411eff16c89169c6e81e487bcb9e51186da9ab3d0b948",
+  "changes": [
+    {
+      "kind": "node_removed",
+      "node_id": "guided_short_channel",
+      "edge_id": null,
+      "path": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "kind": "node_added",
+      "node_id": "empty_preprocessing",
+      "edge_id": null,
+      "path": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "kind": "edge_removed",
+      "node_id": null,
+      "edge_id": "e-guided-short",
+      "path": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "kind": "edge_removed",
+      "node_id": null,
+      "edge_id": "e-guided-short-glm",
+      "path": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "kind": "edge_added",
+      "node_id": null,
+      "edge_id": "e-skip-0",
+      "path": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "kind": "edge_added",
+      "node_id": null,
+      "edge_id": "e-skip-1",
+      "path": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "kind": "edge_changed",
+      "node_id": null,
+      "edge_id": "e-od-motion",
+      "path": "target",
+      "before": "motion_correction",
+      "after": "empty_preprocessing"
+    },
+    {
+      "kind": "edge_changed",
+      "node_id": null,
+      "edge_id": "e-od-motion",
+      "path": "target_handle",
+      "before": "od_data",
+      "after": "marker_in"
+    },
+    {
+      "kind": "flow_changed",
+      "node_id": null,
+      "edge_id": null,
+      "path": "metadata",
+      "before": {
+        "created_at": "",
+        "modified_at": "",
+        "author": "fnirs-flow",
+        "tags": [
+          "task",
+          "glm",
+          "demo",
+          "real-execution"
+        ],
+        "order_policy": {
+          "allow_order_violations": false,
+          "allow_empty_edges": false
+        },
+        "checklist": {
+          "guided_task": {
+            "mode": "own",
+            "version": 1,
+            "selection": {
+              "record_id": "sub-01_task-tapping",
+              "positive": "Tapping/Left",
+              "negative": "Control",
+              "short_channel": "apply",
+              "omission_reason": "",
+              "revision": 3
+            },
+            "input_seal": "11cc51b19de77a2f234434aafb69004483c609cd9810b608797ec54bf6583725",
+            "short_distance_mm": 10.0
+          }
+        }
+      },
+      "after": {
+        "created_at": "",
+        "modified_at": "",
+        "author": "fnirs-flow",
+        "tags": [
+          "task",
+          "glm",
+          "demo",
+          "real-execution"
+        ],
+        "order_policy": {
+          "allow_order_violations": false,
+          "allow_empty_edges": false
+        },
+        "checklist": {
+          "guided_task": {
+            "mode": "own",
+            "version": 1,
+            "selection": {
+              "record_id": "sub-01_task-tapping",
+              "positive": "Tapping/Left",
+              "negative": "Control",
+              "short_channel": "omit",
+              "omission_reason": "Sensitivity analysis without short-channel regression.",
+              "revision": 3
+            },
+            "input_seal": "11cc51b19de77a2f234434aafb69004483c609cd9810b608797ec54bf6583725",
+            "short_distance_mm": 10.0
+          }
+        }
+      }
+    }
+  ]
+}

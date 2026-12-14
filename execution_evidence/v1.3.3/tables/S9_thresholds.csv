@@ -1,0 +1,11 @@
+arm,cutoff,pass_gate,wide_band_pass
+adjusted,0.5,216,216
+adjusted,0.6,216,216
+adjusted,0.7,215,214
+adjusted,0.8,210,210
+adjusted,0.9,199,194
+initial,0.5,66,66
+initial,0.6,66,66
+initial,0.7,66,66
+initial,0.8,66,66
+initial,0.9,60,55

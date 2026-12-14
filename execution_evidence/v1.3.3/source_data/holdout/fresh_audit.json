@@ -1,0 +1,24 @@
+{
+  "archive": "fnirs-flow_s62_fresh_holdout_v2_20261209.zip",
+  "archive_sha256": "c1a5bc2b3dd5e205f67b75d4dbb768d34c441fd7b60c01e42a2462df4a556531",
+  "scorer_sha256": "d0685ea41a8a0db708f517a3c99065475b7f65171f04aa36c412767be7d70bee",
+  "frozen_scorer_sha256": "d0685ea41a8a0db708f517a3c99065475b7f65171f04aa36c412767be7d70bee",
+  "unchanged_fields": [
+    "comparisons",
+    "case_kind",
+    "raw_reference",
+    "reference",
+    "legacy_order",
+    "order",
+    "gated_votes",
+    "valid_jobs",
+    "three_votes",
+    "holds_90_numerically",
+    "failures",
+    "first_only"
+  ],
+  "changed_fields": [
+    "evaluated_at",
+    "provider"
+  ]
+}

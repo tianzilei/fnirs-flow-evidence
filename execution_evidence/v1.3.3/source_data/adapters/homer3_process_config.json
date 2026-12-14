@@ -1,0 +1,44 @@
+{
+  "process_type": "preprocessing",
+  "steps": [
+    {
+      "name": "optical_density",
+      "func": "hmrR_Intensity2OD",
+      "params": {}
+    },
+    {
+      "name": "tddr_motion",
+      "func": "hmrR_MotionCorrectTD",
+      "params": {}
+    },
+    {
+      "name": "bandpass_filter",
+      "func": "hmrR_BandpassFilt",
+      "params": {
+        "lpf": 0.2,
+        "hpf": 0.01,
+        "Order": 2
+      }
+    },
+    {
+      "name": "beer_lambert_law",
+      "func": "hmrR_OD2Conc",
+      "params": {
+        "DPF": [
+          6.0,
+          6.0
+        ]
+      }
+    }
+  ],
+  "unmapped_atoms": [],
+  "unmapped_params": {
+    "bandpass_filter": [
+      "filter_type"
+    ]
+  },
+  "warnings": [
+    "UNMAPPED_PARAMETERS: bandpass_filter: filter_type (no Homer3 equivalent; values were not exported)",
+    "beer_lambert_law: LOSSY_PARAMETER_MAPPING: scalar ppf expanded to both DPF wavelengths"
+  ]
+}

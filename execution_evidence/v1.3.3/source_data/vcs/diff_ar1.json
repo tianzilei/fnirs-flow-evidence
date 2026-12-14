@@ -1,0 +1,24 @@
+{
+  "from_commit": "bd053597554365f150b5101a963cafce84b4569f42ff0d3599807dde2647afad",
+  "to_commit": "2e959b469d27dbed9f86904a61662408296681d6f6dda86f3188cf30228ae1e4",
+  "from_flow_hash": "a116825e8ccc6b18329b148946859dedef400642597e46e380cc5650f5709fc7",
+  "to_flow_hash": "7ada74dac3f1d3eb951d398796b2d7622df2e1c20fd47c3c05990759f86b2c42",
+  "changes": [
+    {
+      "kind": "node_changed",
+      "node_id": "first_level_glm",
+      "edge_id": null,
+      "path": "config",
+      "before": {
+        "hrf_model": "glover",
+        "noise_model": "ols",
+        "nonfinite_policy": "error"
+      },
+      "after": {
+        "hrf_model": "glover",
+        "noise_model": "ar1",
+        "nonfinite_policy": "error"
+      }
+    }
+  ]
+}

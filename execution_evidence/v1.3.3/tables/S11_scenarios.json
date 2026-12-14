@@ -1,0 +1,517 @@
+[
+  {
+    "scenario_id": "task",
+    "name": "Task-Based fNIRS",
+    "description": "Block/event/mixed design task activation analysis",
+    "required_node_types": [
+      "dataset_discovery",
+      "study_design",
+      "event_extraction",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "design_matrix",
+      "first_level_glm",
+      "contrast"
+    ],
+    "optional_node_types": [
+      "short_channel_regression",
+      "systemic_physiology_regression",
+      "nuisance_regression",
+      "bad_channel_detection",
+      "multiple_comparison_correction",
+      "block_averaging",
+      "channel_output",
+      "roi_output"
+    ],
+    "required_atom_types": [
+      "dataset_discovery",
+      "study_design",
+      "event_extraction",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "design_matrix",
+      "first_level_glm",
+      "contrast"
+    ],
+    "optional_atom_types": [
+      "short_channel_regression",
+      "systemic_physiology_regression",
+      "nuisance_regression",
+      "bad_channel_detection",
+      "multiple_comparison_correction",
+      "block_averaging",
+      "channel_output",
+      "roi_output"
+    ],
+    "required_config_fields": [
+      "conditions",
+      "contrasts",
+      "hrf_model"
+    ],
+    "constraints": {
+      "min_conditions": 2,
+      "min_contrasts": 1,
+      "hrf_options": [
+        "canonical",
+        "fir",
+        "finite_impulse_response"
+      ],
+      "motion_correction_methods": [
+        "tddr",
+        "spline",
+        "wavelet",
+        "ica",
+        "pca",
+        "mara",
+        "cbsi",
+        "rls",
+        "kalman",
+        "block_rejection"
+      ]
+    },
+    "default_presets": {
+      "qc": "conservative_qc",
+      "motion": "tddr_motion",
+      "filter": "basic_bandpass",
+      "glm": "standard_task_glm"
+    },
+    "risks": [
+      "Missing contrast specification",
+      "Unconfirmed motion correction preset",
+      "No ROI mapping for ROI-level output",
+      "Motion correction method not validated against literature"
+    ],
+    "reporting_requirements": [
+      "conditions",
+      "contrasts",
+      "hrf_model",
+      "motion_correction_method",
+      "filter_parameters",
+      "qc_thresholds",
+      "short_channel_regression_method"
+    ]
+  },
+  {
+    "scenario_id": "resting_state",
+    "name": "Resting-State fNIRS",
+    "description": "Functional connectivity analysis during rest",
+    "required_node_types": [
+      "dataset_discovery",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "connectivity_analysis"
+    ],
+    "optional_node_types": [
+      "short_channel_regression",
+      "systemic_physiology_regression",
+      "nuisance_regression",
+      "bad_channel_detection",
+      "plv_connectivity",
+      "coherence_connectivity",
+      "wtc_connectivity",
+      "granger_causality",
+      "graph_theory"
+    ],
+    "required_atom_types": [
+      "dataset_discovery",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "connectivity_analysis"
+    ],
+    "optional_atom_types": [
+      "short_channel_regression",
+      "systemic_physiology_regression",
+      "nuisance_regression",
+      "bad_channel_detection",
+      "plv_connectivity",
+      "coherence_connectivity",
+      "wtc_connectivity",
+      "granger_causality",
+      "graph_theory"
+    ],
+    "required_config_fields": [
+      "min_duration_seconds",
+      "frequency_band",
+      "connectivity_metric"
+    ],
+    "constraints": {
+      "min_duration_seconds": 120,
+      "frequency_bands": [
+        "0.01-0.1",
+        "0.01-0.08",
+        "0.009-0.1"
+      ],
+      "connectivity_metrics": [
+        "pearson",
+        "fisher_z",
+        "mutual_information",
+        "plv",
+        "coherence",
+        "wtc",
+        "granger"
+      ]
+    },
+    "default_presets": {
+      "qc": "conservative_qc",
+      "motion": "tddr_motion",
+      "filter": "resting_state_bandpass"
+    },
+    "risks": [
+      "Duration below minimum threshold",
+      "No eye state recording",
+      "Systemic physiology not regressed",
+      "Frequency band mismatch with literature",
+      "Connectivity metric not validated against literature"
+    ],
+    "reporting_requirements": [
+      "duration",
+      "eye_state",
+      "frequency_band",
+      "connectivity_metric",
+      "systemic_regression_method"
+    ]
+  },
+  {
+    "scenario_id": "real_world",
+    "name": "Real-World/Naturalistic fNIRS",
+    "description": "fNIRS during naturalistic behavior, walking, or free movement",
+    "required_node_types": [
+      "dataset_discovery",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "event_reconstruction"
+    ],
+    "optional_node_types": [
+      "behavioral_coding",
+      "sensor_sync",
+      "motion_stratification"
+    ],
+    "required_atom_types": [
+      "dataset_discovery",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "event_reconstruction"
+    ],
+    "optional_atom_types": [
+      "behavioral_coding",
+      "sensor_sync",
+      "motion_stratification"
+    ],
+    "required_config_fields": [
+      "behavioral_sensors",
+      "event_reconstruction_method"
+    ],
+    "constraints": {
+      "sensor_types": [
+        "accelerometer",
+        "gyroscope",
+        "video",
+        "audio",
+        "gps"
+      ],
+      "event_methods": [
+        "threshold",
+        "manual_coding",
+        "automatic"
+      ]
+    },
+    "default_presets": {
+      "qc": "real_world_qc",
+      "motion": "tddr_motion"
+    },
+    "risks": [
+      "Motion artifacts in free movement",
+      "Event reconstruction accuracy",
+      "Sensor synchronization drift"
+    ],
+    "reporting_requirements": [
+      "behavioral_sensors",
+      "event_reconstruction_method",
+      "motion_stratification",
+      "exclusion_criteria"
+    ]
+  },
+  {
+    "scenario_id": "hyperscanning",
+    "name": "Hyperscanning fNIRS",
+    "description": "Simultaneous fNIRS recording from multiple participants",
+    "required_node_types": [
+      "dataset_discovery",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "connectivity_analysis"
+    ],
+    "optional_node_types": [
+      "inter_brain_connectivity",
+      "dyad_analysis",
+      "group_analysis",
+      "sync_error_correction"
+    ],
+    "required_atom_types": [
+      "dataset_discovery",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "connectivity_analysis"
+    ],
+    "optional_atom_types": [
+      "inter_brain_connectivity",
+      "dyad_analysis",
+      "group_analysis",
+      "sync_error_correction"
+    ],
+    "required_config_fields": [
+      "dyad_group_structure",
+      "sync_method",
+      "connectivity_metric"
+    ],
+    "constraints": {
+      "sync_methods": [
+        "hardware_trigger",
+        "audio_sync",
+        "network_sync"
+      ],
+      "min_participants": 2,
+      "connectivity_levels": [
+        "intra_brain",
+        "inter_brain",
+        "dyad",
+        "group"
+      ]
+    },
+    "default_presets": {
+      "qc": "conservative_qc",
+      "motion": "tddr_motion"
+    },
+    "risks": [
+      "Synchronization error between devices",
+      "Pseudo-synchronization in analysis",
+      "Insufficient dyad sample size"
+    ],
+    "reporting_requirements": [
+      "sync_method",
+      "sync_error_ms",
+      "dyad_count",
+      "connectivity_level",
+      "permutation_test_results"
+    ]
+  },
+  {
+    "scenario_id": "machine_learning",
+    "name": "Machine Learning fNIRS",
+    "description": "ML-based classification or regression on fNIRS features",
+    "required_node_types": [
+      "dataset_discovery",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "feature_extraction",
+      "ml_model"
+    ],
+    "optional_node_types": [
+      "feature_selection",
+      "svm_model",
+      "lda_model",
+      "cnn_model",
+      "lstm_model",
+      "transformer_model",
+      "decision_tree_model",
+      "cross_validation",
+      "hyperparameter_tuning",
+      "model_interpretation"
+    ],
+    "required_atom_types": [
+      "dataset_discovery",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "feature_extraction",
+      "ml_model"
+    ],
+    "optional_atom_types": [
+      "feature_selection",
+      "svm_model",
+      "lda_model",
+      "cnn_model",
+      "lstm_model",
+      "transformer_model",
+      "decision_tree_model",
+      "cross_validation",
+      "hyperparameter_tuning",
+      "model_interpretation"
+    ],
+    "required_config_fields": [
+      "split_strategy",
+      "cv_folds",
+      "model_type",
+      "metrics"
+    ],
+    "constraints": {
+      "split_strategies": [
+        "subject_wise",
+        "group_wise",
+        "session_wise"
+      ],
+      "prohibited": [
+        "random_trial_split",
+        "random_window_split",
+        "random",
+        "trial_wise"
+      ],
+      "cv_folds_min": 5,
+      "required_metrics": [
+        "accuracy",
+        "sensitivity",
+        "specificity",
+        "auc"
+      ],
+      "model_types": [
+        "svm",
+        "lda",
+        "cnn",
+        "lstm",
+        "transformer",
+        "random_forest",
+        "decision_tree"
+      ],
+      "cv_strategies": [
+        "leave_one_out",
+        "nested",
+        "10_fold",
+        "5_fold",
+        "leave_one_subject_out"
+      ]
+    },
+    "default_presets": {
+      "qc": "conservative_qc",
+      "motion": "tddr_motion",
+      "ml": "ml_leakage_safe"
+    },
+    "risks": [
+      "Data leakage from random trial splitting",
+      "Preprocessing before train/test split",
+      "No external test set",
+      "Insufficient cross-validation folds",
+      "Nested CV not used for hyperparameter tuning",
+      "Subject-wise split not enforced"
+    ],
+    "reporting_requirements": [
+      "split_strategy",
+      "cv_folds",
+      "model_type",
+      "hyperparameters",
+      "feature_set",
+      "metrics",
+      "external_test_set",
+      "nested_cv_status",
+      "preprocessing_in_fold"
+    ]
+  },
+  {
+    "scenario_id": "multi_site",
+    "name": "Multi-Site fNIRS",
+    "description": "Multi-site fNIRS study with site effect harmonization",
+    "required_node_types": [
+      "dataset_discovery",
+      "site_metadata_extraction",
+      "qc_metrics",
+      "site_level_qc",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "combat_harmonization",
+      "study_design",
+      "design_matrix",
+      "first_level_glm",
+      "contrast"
+    ],
+    "optional_node_types": [
+      "batch_effect_diagnostics",
+      "linear_mixed_effects_glm",
+      "site_covariate_glm",
+      "short_channel_regression",
+      "bad_channel_detection"
+    ],
+    "required_atom_types": [
+      "dataset_discovery",
+      "site_metadata_extraction",
+      "qc_metrics",
+      "site_level_qc",
+      "optical_density",
+      "motion_correction",
+      "filtering",
+      "beer_lambert_law",
+      "combat_harmonization",
+      "study_design",
+      "design_matrix",
+      "first_level_glm",
+      "contrast"
+    ],
+    "optional_atom_types": [
+      "batch_effect_diagnostics",
+      "linear_mixed_effects_glm",
+      "site_covariate_glm",
+      "short_channel_regression",
+      "bad_channel_detection"
+    ],
+    "required_config_fields": [
+      "site_field",
+      "harmonization_method",
+      "min_subjects_per_site"
+    ],
+    "constraints": {
+      "harmonization_methods": [
+        "combat",
+        "limma",
+        "mixed_effects",
+        "covariate"
+      ],
+      "min_sites": 2,
+      "min_subjects_per_site": 5,
+      "required_diagnostics": [
+        "batch_effect_test",
+        "icc_report"
+      ]
+    },
+    "default_presets": {
+      "qc": "conservative_qc",
+      "motion": "tddr_motion",
+      "filter": "basic_bandpass",
+      "harmonization": "combat_default"
+    },
+    "risks": [
+      "Site confounded with demographic variables",
+      "Insufficient subjects per site for stable harmonization",
+      "Batch effects not fully removed",
+      "Biological signal attenuation from over-harmonization",
+      "Site-level QC outlier not excluded"
+    ],
+    "reporting_requirements": [
+      "site_count",
+      "subjects_per_site",
+      "harmonization_method",
+      "batch_effect_diagnostics",
+      "icc_before_after",
+      "site_covariates",
+      "exclusion_by_site"
+    ]
+  }
+]

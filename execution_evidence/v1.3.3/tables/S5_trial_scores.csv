@@ -1,0 +1,13 @@
+mode,trial,project,first_log_line,last_trial_line,completed,matched_tables,bind_points,confirm_points,preview_points,formal_baseline_points,run_id_export_points,recovery_points,total_score
+interrupted,1,4c979c23cbce,215,357,True,6,10,15,15,25,25,10,100
+interrupted,2,d419ccb909e1,366,508,True,6,10,15,15,25,25,10,100
+interrupted,3,f40351324d01,510,652,True,6,10,15,15,25,25,10,100
+interrupted,4,162e18742447,654,796,True,6,10,15,15,25,25,10,100
+lookup,1,b170252c1075,798,924,True,6,10,15,15,25,25,10,100
+lookup,2,711c0902d982,926,1053,True,6,10,15,15,25,25,10,100
+lookup,3,fade553f951a,1055,1182,True,6,10,15,15,25,25,10,100
+lookup,4,8f8d76a26c32,1184,1311,True,6,10,15,15,25,25,10,100
+no_lookup,1,32c0c9258e2d,1313,1316,False,,10,0,0,0,0,0,10
+no_lookup,2,0452c31983bc,1318,1321,False,,10,0,0,0,0,0,10
+no_lookup,3,376b523f62d9,1323,1326,False,,10,0,0,0,0,0,10
+no_lookup,4,84014fb2b5a2,1328,1331,False,,10,0,0,0,0,0,10

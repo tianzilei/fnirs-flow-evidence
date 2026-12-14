@@ -1,0 +1,25 @@
+{
+  "software": "fnirs-flow v1.3.3 public source",
+  "python": "3.10.22",
+  "machine": "Apple M4",
+  "memory_bytes": 17179869184,
+  "platform": "macOS-15.8.3-arm64-arm-64bit",
+  "workers": 4,
+  "threads_per_worker": 1,
+  "input_policy": "Crop exactly one leading sample if it contains non-finite intensities and all subsequent intensities are finite.",
+  "event_policy": "Shift onset indices by the number of cropped samples, with event durations preserved.",
+  "dataset_doi": "10.18112/openneuro.ds007738.v1.0.0",
+  "snirf_entries": 223,
+  "participants": 38,
+  "snirf_bytes": 38804020232,
+  "software_dependencies": {
+    "mne": "1.12.1",
+    "mne-nirs": "0.7.3",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "h5py": "3.16.0",
+    "statsmodels": "0.15.0"
+  },
+  "source_commit": "e1afb32821297166791c5efde98b3cef6d0b09df"
+}

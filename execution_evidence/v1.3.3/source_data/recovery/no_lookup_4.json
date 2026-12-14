@@ -1,0 +1,18 @@
+{
+  "result": {
+    "mode": "no_lookup",
+    "trial": 4,
+    "project": "84014fb2b5a2",
+    "plan_id": "7b66c8f7f28508a038d12faba22fc37340f22a1b8ec863a5ee58b94cd1517fec",
+    "dropped": 1,
+    "completed": false,
+    "reason": "Client has no approval ID and no lookup or repeat signature allowed"
+  },
+  "dropped": [
+    {
+      "method": "POST",
+      "route": "/confirmation",
+      "status": 200
+    }
+  ]
+}

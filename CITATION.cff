@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this evidence archive, cite the repository and identify the evidence files used."
+message: "Cite the archive and identify the collection and files used. Cite the original datasets and the software version separately."
 title: "fnirs-flow-evidence: Evidence and traceability archive for fNIRS workflow methods"
 type: dataset
 authors:
@@ -17,4 +17,4 @@ keywords:
   - reproducibility
   - workflow provenance
   - MethodAtom
-abstract: "A versioned public archive of source identifiers, evidence-linked fNIRS workflow objects, candidate parameters, risk and reporting rules, and execution and evaluation records for the fnirs-flow v1.3.1 study."
+abstract: "This archive contains the v2.0.0 literature evidence library and the registry used by fnirs-flow v1.3.3. It includes derived finger-tapping and whole-head fNIRS results, workflow histories, interoperability tests, numerical comparisons, figure data and recorded model evaluations. Offline scripts verify the results and score 12 local recovery trials from the original client receipts and server requests."

@@ -1,0 +1,9 @@
+coordinate_set_id,row_index,source_row_index,label,point_type,head_x,head_y,head_z,projected_mni_x,projected_mni_y,projected_mni_z,projection_algorithm,projection_stage,coordinate_stage,source_file_size
+head,1,1,CH1,channel,-65.0,-20.0,62.0,-57.0,-21.333333333333332,55.333333333333336,NIRS-SPM_v4_r1_projection_CS_python_rewrite,head_surface_mni_to_cortical_surface_mni,mni_cortex,137
+head,2,2,CH2,channel,65.0,-20.0,62.0,58.0,-21.333333333333332,55.333333333333336,NIRS-SPM_v4_r1_projection_CS_python_rewrite,head_surface_mni_to_cortical_surface_mni,mni_cortex,137
+head,3,3,CH3,channel,-52.0,45.0,53.0,-40.333333333333336,35.333333333333336,42.333333333333336,NIRS-SPM_v4_r1_projection_CS_python_rewrite,head_surface_mni_to_cortical_surface_mni,mni_cortex,137
+head,4,4,CH4,channel,52.0,45.0,53.0,42.333333333333336,35.666666666666664,43.666666666666664,NIRS-SPM_v4_r1_projection_CS_python_rewrite,head_surface_mni_to_cortical_surface_mni,mni_cortex,137
+head,5,5,CH5,channel,0.0,-30.0,92.0,1.0,-31.0,76.0,NIRS-SPM_v4_r1_projection_CS_python_rewrite,head_surface_mni_to_cortical_surface_mni,mni_cortex,137
+head,6,6,CH6,channel,-38.0,-80.0,52.0,-36.666666666666664,-77.66666666666667,49.666666666666664,NIRS-SPM_v4_r1_projection_CS_python_rewrite,head_surface_mni_to_cortical_surface_mni,mni_cortex,137
+head,7,7,CH7,channel,38.0,-80.0,52.0,36.333333333333336,-77.33333333333333,49.333333333333336,NIRS-SPM_v4_r1_projection_CS_python_rewrite,head_surface_mni_to_cortical_surface_mni,mni_cortex,137
+head,8,8,CH8,channel,0.0,80.0,20.0,0.3333333333333333,67.0,15.666666666666666,NIRS-SPM_v4_r1_projection_CS_python_rewrite,head_surface_mni_to_cortical_surface_mni,mni_cortex,137

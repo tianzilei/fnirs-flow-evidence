@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "head": {
+    "mode": "branch",
+    "branch": "main",
+    "commit_id": "bd053597554365f150b5101a963cafce84b4569f42ff0d3599807dde2647afad"
+  },
+  "refs": {
+    "heads": {
+      "main": "bd053597554365f150b5101a963cafce84b4569f42ff0d3599807dde2647afad",
+      "branch-ar1": "2e959b469d27dbed9f86904a61662408296681d6f6dda86f3188cf30228ae1e4",
+      "branch-joint": "efa4f972006584d65b4c22fd25e60b4ea963a36f03e611e1a5440d98496943db",
+      "branch-skip": "b491fa0503938503bfe67d35745e74593d93dc59a20a60a1295d670556157bf3"
+    }
+  },
+  "revision": 10
+}

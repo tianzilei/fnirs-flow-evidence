@@ -1,0 +1,112 @@
+{
+  "dataset": "ds007738-download",
+  "created_at": "2026-12-13T07:22:02.458764+00:00",
+  "total_runs": 223,
+  "processed_results": 223,
+  "status_counts": {
+    "completed": 55,
+    "data_invalid": 1,
+    "preprocessed_no_glm": 11,
+    "qc_failed": 156
+  },
+  "task_status_counts": {
+    "covert": {
+      "completed": 22,
+      "qc_failed": 38
+    },
+    "longvisualorient": {
+      "qc_failed": 24
+    },
+    "overt": {
+      "completed": 22,
+      "qc_failed": 38
+    },
+    "resting": {
+      "preprocessed_no_glm": 10,
+      "qc_failed": 14
+    },
+    "videoattend": {
+      "qc_failed": 24
+    },
+    "visualorient": {
+      "completed": 11,
+      "qc_failed": 18,
+      "preprocessed_no_glm": 1,
+      "data_invalid": 1
+    }
+  },
+  "qc": {
+    "sci_threshold": 0.8,
+    "min_sci_pass_rate": 0.5,
+    "mean_sci_pass_rate": 0.29524762858096193,
+    "std_sci_pass_rate": 0.30487463797757886
+  },
+  "contrast_summary": {
+    "Control_Left_minus_Control_Right_beta": {
+      "n_runs": 11,
+      "mean_of_run_means": 9.356790904513589e-10,
+      "std_of_run_means": 1.4172638336615412e-08
+    },
+    "Covert_Left_minus_Covert_Right_beta": {
+      "n_runs": 22,
+      "mean_of_run_means": 1.116320985419774e-09,
+      "std_of_run_means": 1.0990507345267235e-08
+    },
+    "Overt_Left_minus_Overt_Right_beta": {
+      "n_runs": 22,
+      "mean_of_run_means": -4.0615260310159135e-09,
+      "std_of_run_means": 9.255735200478417e-09
+    }
+  },
+  "invalid_runs": [
+    {
+      "run_id": "sub-24_task-visualorient_run-01",
+      "relative_path": "sub-24/nirs/sub-24_task-visualorient_run-01_nirs.snirf",
+      "message": "SNIRF file could not be read because required metadata are malformed or missing.",
+      "snirf_validation": {
+        "reader_error": "iteration over a 0-d array",
+        "missing_groups": [
+          "/nirs/probe"
+        ],
+        "measurement_list_count": 795,
+        "scalar_wavelength_actual_count": 795,
+        "classification_reason": "SNIRF metadata are structurally incomplete for the MNE SNIRF reader."
+      }
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "11 runs were preprocessed but had no usable task events",
+      "1 source runs are structurally invalid"
+    ],
+    "report_counts": {
+      "import": 222,
+      "od": 222,
+      "qc": 222,
+      "motion": 66,
+      "filter": 66,
+      "hb": 66,
+      "design": 55,
+      "glm": 55
+    },
+    "expected_report_counts": {
+      "import": 222,
+      "od": 222,
+      "qc": 222,
+      "motion": 66,
+      "filter": 66,
+      "hb": 66,
+      "design": 55,
+      "glm": 55
+    },
+    "missing_source_runs": [],
+    "noncanonical_contrast_runs": [],
+    "missing_channel_csv_runs": []
+  },
+  "analysis_version": "2.0",
+  "run_results_dir": "initial/derivatives/run_results",
+  "channel_results_dir": "initial/derivatives/channel_results",
+  "elapsed_seconds": 118.442
+}

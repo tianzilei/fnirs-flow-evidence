@@ -1,14 +1,12 @@
-# Literature-to-Flow Evidence Schema
+# 从文献提取记录到工作流对象
 
-生成日期：2026-07-09
+原始结构设计于 2026 年 7 月 9 日。本文说明如何把[提取表](literature_extraction_tables.md)中的方法拆成可追溯的工作流对象，并记录候选参数、适用场景和报告要求。
 
-本文定义从 fNIRS 文献提取表到 fnirs-flow 节点库的中间层。目标不是把每篇文献直接变成一个 flow，而是把文献方法拆成可追溯、可组合、可验证的 method atom，再根据证据等级生成参数候选、preset node、风险规则和报告清单。
-
-机器可读 schema：`schemas/literature_flow_evidence.schema.json`
+[JSON 结构文件](literature_flow_evidence.schema.json)接受 `0.1.0` 和 `0.2.0` 两个结构版本。后者引入 `AtomEvidenceLink` 和 `target_atom_type`。公开文献快照为 [v2.0.0](../S5_validation_and_qa/library_manifest.json)，实验使用的软件为 [fnirs-flow v1.3.3](../execution_evidence/v1.3.3/registry/README.md)。
 
 ## 1. 核心原则
 
-文献证据进入 flow 系统前必须先分流：
+下表说明证据与对象之间的对应关系。
 
 | 证据类型 | 进入对象 | 说明 |
 |---|---|---|
@@ -16,6 +14,7 @@
 | 参数值或范围 | `ParameterCandidate` | 先作为候选，不自动升级为强默认 |
 | 方法学风险 | `RiskRuleCandidate` | 例如 ML window split、缺失 contrast、缺失 Fisher z |
 | 综述/指南/共识 | `ReportingRequirement` | 优先进入报告清单和最低报告集 |
+| 来源与对象的证据关系 | `AtomEvidenceLink` | 记录来源 ID、证据用途和可用的目标 ID |
 | 节点库映射 | `NodeEvidenceLink` | 把 atom、参数、风险和报告要求链接到 node template |
 | flow 位置约束 | `FlowSlotContract` | 限制某个 slot 允许放入哪些 node/operation |
 
@@ -83,7 +82,7 @@ mbll_conversion
 | conditional | 只在特定场景、设备、任务或数据类型下使用 |
 | no | 只作为候选、敏感性分析或文献说明 |
 
-当前阶段建议绝大多数参数使用 `conditional` 或 `no`。尤其是 QC 阈值、运动校正阈值、短通道参数、GLM contrast 和 ML 性能设置，不应直接升级为全局默认。
+[文献快照的 562 个候选参数](../S3_methodatom_traceability/parameter_candidates.csv)和[软件注册表的 475 个候选参数](../execution_evidence/v1.3.3/registry/parameter_candidates.csv)均标记为 `promote_to_default=no`。应用时需结合研究设计和设备条件核对。
 
 ## 4. FlowSlotContract
 
@@ -256,32 +255,16 @@ analysis_methods.leakage_risk
 | background_only | 不进入节点库 | 引言中的一般领域背景 |
 | exclude | 不使用 | 非功能性 NIRS 或来源不足 |
 
-## 7. 推荐 CSV 中间表
+## 7. 公开表之间的关联
 
-如果继续用 CSV 管理中间层，建议新增以下文件：
+1. 从[方法表](../S3_methodatom_traceability/method_atoms.csv)取得 `atom_id`，在[证据链接表](../S3_methodatom_traceability/atom_evidence_links.csv)中筛选 `target_object_type=method_atom`，再按 `target_object_id` 匹配。
+2. 通过 `source_id` 查询[文献来源](../S3_methodatom_traceability/sources.csv)。外部手册的例外见[追溯示例](../S3_methodatom_traceability/README.md)。
+3. 缺少目标 ID 时，查看方法本身的 `evidence_refs`，保留其原有证据层级。部分字段只说明综合来源，不能据此推定某一篇论文直接支持该方法。
+4. 结合[槽位约束](../S3_methodatom_traceability/flow_slot_contracts.csv)和[风险与报告要求](../S4_risk_and_reporting_rules/README.md)检查输入、输出和必要字段。
 
-```text
-outputs/literature_extraction/method_atoms.csv
-outputs/literature_extraction/parameter_candidates.csv
-outputs/literature_extraction/flow_slot_contracts.csv
-outputs/literature_extraction/risk_rule_candidates.csv
-outputs/literature_extraction/reporting_requirements.csv
-outputs/literature_extraction/node_evidence_links.csv
-outputs/literature_extraction/readiness_profiles.csv
-```
+## 8. 复核重点
 
-这些表与 JSON schema 同构；CSV 中复杂字段使用 JSON 字符串。
-
-## 8. 下一轮提取优先级
-
-下一轮不要继续扩大低相关 pending 文献。优先处理：
-
-1. 244 条 `include_for_code_reconstruction=true` 的直接候选。
-2. 83 条 ML leakage 风险记录。
-3. QC、filter、motion correction、short-channel 几何字段缺口。
-4. task GLM 的 design matrix、contrast、nuisance、multiple comparison。
-5. resting/hyperscanning 的 connectivity metric、frequency band、null model。
-6. 175 条 `conditional` 证据，转成 risk rule 或 reporting requirement。
+开发期的复核项目涵盖代码重建候选、机器学习数据泄漏、质量控制、滤波、运动校正和短通道几何信息。任务 GLM 需核对设计矩阵、对比、混杂项和多重比较。静息态和超扫描需核对连接指标、频段和零模型。公开快照的实际条目数及复核状态以[质量汇总](../S5_validation_and_qa/library_summary.csv)为准。
 
 ## 9. 单篇提取输出判断
 

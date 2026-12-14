@@ -1,0 +1,67 @@
+provider,request,flow_models,matched_csv
+NVIDIA NIM,minimaxai/minimax-m3.1-flash,minimaxai/minimax-m3.1-flash,6
+NVIDIA NIM,mistralai/mistral-large-4-1t-a52b,mistralai/mistral-large-4-1t-a52b,6
+NVIDIA NIM,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,6
+NVIDIA NIM,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3-ultra-550b-a55b,6
+NVIDIA NIM,nvidia/nemotron-3.5-lightning-30b-a3b,nvidia/nemotron-3.5-lightning-30b-a3b,6
+NVIDIA NIM,nvidia/nemotron-3.5-super-vl-120b-a12b,private/nvidia/nemotron-3.5-super-120b-a12b,6
+NVIDIA NIM,poolside/laguna-xs-2.1,poolside/laguna-xs-2.1,6
+Volcengine Ark,deepseek-v4.1-flash-economy,deepseek-v4-1-flash-economy-261017,6
+Volcengine Ark,doubao-seed-evolving,doubao-seed-evolving,6
+Volcengine Ark,minimax-m4,minimax-m4,6
+Volcengine Ark,deepseek-v4-flash,deepseek-v4-flash-ga-260731,6
+Volcengine Ark,deepseek-v4-pro,deepseek-v4-pro-ga-260813,6
+Volcengine Ark,doubao-seed-2.0-mini,doubao-seed-2-0-mini-260428,6
+Volcengine Ark,doubao-seed-2.1-lite,doubao-seed-2-1-lite-260915,6
+Volcengine Ark,doubao-seed-2.1-pro,doubao-seed-2-1-pro-260915,6
+Volcengine Ark,doubao-seed-2.1-turbo,doubao-seed-2-1-pro-260915,6
+Volcengine Ark,glm-5.3,glm-5.3,6
+Volcengine Ark,glm-5.3-flash,glm-5-3-flash-260828,6
+Volcengine Ark,glm-5.4,glm-5-4-261123,6
+Volcengine Ark,kimi-k2.8-preview,kimi-k2-8-preview,6
+Volcengine Ark,kimi-k3.1-pro,kimi-k3-1-pro-261024,6
+Aliyun Token Plan,deepseek-v4.1-flash-1017,deepseek-v4.1-flash-1017,6
+Aliyun Token Plan,deepseek-v4-pro-0813,deepseek-v4-pro-0813,6
+Aliyun Token Plan,deepseek-v4-flash-0731,deepseek-v4-flash-0731,6
+Aliyun Token Plan,deepseek-v4-pro,deepseek-v4-pro,6
+Aliyun Token Plan,deepseek-v4.1-flash,deepseek-v4.1-flash,6
+Aliyun Token Plan,glm-5.2,glm-5.2,6
+Aliyun Token Plan,glm-5.3,glm-5.3,6
+Aliyun Token Plan,glm-5.4,glm-5.4,6
+Aliyun Token Plan,qwen3.6-flash,qwen3.6-flash,6
+Aliyun Token Plan,qwen3.7-max,qwen3.7-max,6
+Aliyun Token Plan,qwen3.7-plus,qwen3.7-plus,6
+Aliyun Token Plan,qwen3.8-flash,qwen3.8-flash,6
+Aliyun Token Plan,qwen3.8-max,qwen3.8-max,6
+Aliyun Token Plan,qwen4-max,qwen4-max,6
+Volcengine Ark,deepseek-v4.1-flash,deepseek-v4-1-flash-261017,6
+Xiaomi MiMo,mimo-v2.6-pro,mimo-v2.6-pro,6
+Xiaomi MiMo,mimo-v2.6-flash,mimo-v2.6-flash,6
+Xiaomi MiMo,mimo-v2.6-pro-ultraspeed,mimo-v2.6-pro-ultraspeed,6
+OpenCode Go,deepseek-v4.1-flash,deepseek-v4.1-flash,6
+OpenCode Go,deepseek-v4-pro,deepseek-v4-pro,6
+OpenCode Go,glm-5.3,glm-5.3,6
+OpenCode Go,grok-4.7,grok-4.7,6
+OpenCode Go,glm-5.3-flash,glm-5.3-flash,6
+OpenCode Go,gpt-5.6-luna,gpt-5.6-luna,6
+OpenCode Go,gpt-6-luna,gpt-6-luna,6
+OpenCode Go,claude-haiku-5-5,claude-haiku-5-5,6
+OpenCode Go,kimi-k3,kimi-k3,6
+OpenCode Go,mimo-v2.6-flash,mimo-v2.6-flash,6
+OpenCode Go,mimo-v2.6-pro,mimo-v2.6-pro,6
+OpenCode Go,minimax-m3,minimax-m3,6
+OpenCode Go,minimax-m3.1-flash,minimax-m3.1-flash,6
+OpenCode Go,qwen3.8-max,qwen3.8-max,6
+OpenCode Go,qwen3.8-flash,qwen3.8-flash,6
+OpenCode Go,qwen3.7-plus,qwen3.7-plus,6
+OpenCode Go,kimi-k3.1-pro,kimi-k3.1-pro,6
+OpenCode Go,iceman-contributor-free,iceman-contributor-free,6
+OpenCode Go,gemini-4-argon,gemini-4-argon,6
+OpenCode Go,hy4,hy4,6
+OpenCode Go,qwen4-max,qwen4-max,6
+OpenCode Go,longcat-2.5,longcat-2.5,6
+OpenCode Go,step-5,step-5,6
+OpenCode Go,hy4-flash,hy4-flash,6
+OpenCode Go,glm-5.4,glm-5.4,6
+OpenCode Go,minimax-m4,minimax-m4,6
+OpenCode Go,subq-savant-1.4-free,subq-savant-1.4-free,6

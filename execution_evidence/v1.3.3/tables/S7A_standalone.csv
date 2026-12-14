@@ -1,0 +1,26 @@
+field,value,member,start_line,end_line,excerpt,requires_preview_context
+formal_recording_count,5,group_summary.csv,2,2,"0,5,1.6308295780197264e-08,8.020415428011489e-09",False
+preview_participant,"""sub-01""",README.md,3,3,The matching WebUI preview used sub-01. This is a cross-reference to the recorded preview metadata in preview_context.json. The standalone script fits all five formal recordings and has no preview step of its own.,True
+filter_low_hz,0.01,standalone_mne_nirs.py,86,87,"    cleaned.filter(0.01, 0.2, method=""fir"", fir_design=""firwin"", fir_window=""hamming"",
+                   phase=""zero"", pad=""reflect_limited"", verbose=False)",False
+filter_high_hz,0.2,standalone_mne_nirs.py,86,87,"    cleaned.filter(0.01, 0.2, method=""fir"", fir_design=""firwin"", fir_window=""hamming"",
+                   phase=""zero"", pad=""reflect_limited"", verbose=False)",False
+short_channel_threshold_m,0.01,standalone_mne_nirs.py,59,59,"    mask = short_channels(haemoglobin.info, threshold=0.01)",False
+condition_order,"[""15.0"", ""Control"", ""Tapping/Right"", ""Tapping/Left""]",standalone_mne_nirs.py,28,28,"CONDITIONS = [""15.0"", ""Control"", ""Tapping/Right"", ""Tapping/Left""]",False
+contrast_weights,"[0, -1, 0, 1]",standalone_mne_nirs.py,29,29,"CONTRAST = np.array([0, -1, 0, 1])",False
+noise_model,"""ols""",standalone_mne_nirs.py,92,92,"    glm = run_glm(corrected, design, noise_model=""ols"", n_jobs=1, verbose=0)",False
+python_version,"""3.10.22""",run.json,2,2,"  ""python"": ""3.10.22"",",False
+sub01_channel0_beta,1.4795291334938545e-08,recording_contrasts.csv,2,2,"sub-01_task-tapping,0,S1_D1 hbo,1.4795291334938545e-08",False
+group_channel0_mean,1.6308295780197264e-08,group_summary.csv,2,2,"0,5,1.6308295780197264e-08,8.020415428011489e-09",False
+sub01_input_files,"[""sub-01_task-tapping_nirs.snirf"", ""sub-01_task-tapping_events.tsv""]",standalone_mne_nirs.py,80,91,"    record = f""{subject}_task-tapping""
+    stem = data_root / subject / ""nirs"" / record
+    raw = mne.io.read_raw_snirf(f""{stem}_nirs.snirf"", preload=True, verbose=False)
+    od = optical_density(raw)
+    sci = scalp_coupling_index(od, l_freq=0.7, h_freq=1.5, verbose=False)
+    cleaned = temporal_derivative_distribution_repair(od)
+    cleaned.filter(0.01, 0.2, method=""fir"", fir_design=""firwin"", fir_window=""hamming"",
+                   phase=""zero"", pad=""reflect_limited"", verbose=False)
+    hb = beer_lambert_law(cleaned, ppf=6.0)
+    corrected, short_mask = sequential_short_regression(hb)
+    fs = float(corrected.info[""sfreq""])
+    design = task_design(Path(f""{stem}_events.tsv""), len(corrected.times), fs)",False

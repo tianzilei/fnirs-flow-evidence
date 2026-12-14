@@ -1,0 +1,21 @@
+{
+  "archive": "fnirs-flow_s62_calibration_holdout_20261209.zip",
+  "archive_sha256": "0e34d0911d5d1f04a97918d476966629411cbf78e156b1d2fc0b3680c417a86d",
+  "scorer_sha256": "d0685ea41a8a0db708f517a3c99065475b7f65171f04aa36c412767be7d70bee",
+  "frozen_scorer_sha256": "d0685ea41a8a0db708f517a3c99065475b7f65171f04aa36c412767be7d70bee",
+  "unchanged_fields": [
+    "settings",
+    "freeze",
+    "judgments",
+    "predictions",
+    "holdout_baseline_predictions",
+    "holdout",
+    "holdout_baseline",
+    "by_scenario",
+    "calibration",
+    "calibration_baseline"
+  ],
+  "changed_fields": [
+    "evaluated"
+  ]
+}

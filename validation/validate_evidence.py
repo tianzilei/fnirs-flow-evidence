@@ -113,7 +113,7 @@ def main() -> int:
     print("Evidence validation: PASS")
     print(f"- CSV tables checked: {len(CSV_SPECS)}")
     print(f"- JSON files checked: {len(JSON_FILES)}")
-    print(f"- Runtime sources: {len(sources)}")
+    print(f"- Literature snapshot sources: {len(sources)}")
     print(f"- AtomEvidenceLinks: {len(links)}")
     print("- Source-link foreign keys: valid")
     if ALLOWED_EXTERNAL_SOURCE_IDS:

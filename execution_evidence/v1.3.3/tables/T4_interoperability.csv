@@ -1,0 +1,7 @@
+path,scope,result,artifact
+Homer3,CFG to Flow to JSON and re-import,4/4 operators. Scalar PPF expanded and filter_type omitted on export.,source_data/adapters/homer3_mapping_report.md
+AnalyzIR,R-style file parsed back by fnirs-flow,"4/4 operators, retained TDDR, both cutoffs and PPF",source_data/adapters/analyzir_export_report.md
+Cedalion and MNE,OD array bridge plus independent MNE-NIRS fit,280/280 equal to single backend. Native worker branches checked separately.,source_data/hybrid.csv
+NIRS-SPM,8 projected points and 58 supplied cortical coordinates,264/264 atlas count tables match direct 10 mm sphere counts,tables/S12_atlas.csv
+GUDHI,40 signed filtrations over 28 HbO nodes,14040/14040 H1 intervals exact including 2048 essential,source_data/H1_intervals.csv
+DOT,Two wavelengths and 3 parcels,"60 values, max absolute error 4.441e-16",source_data/DOT.csv

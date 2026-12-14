@@ -1,0 +1,770 @@
+dataset,channel,atlas,label_id,label,point_count,fraction
+projected,1,aal,57,Postcentral_L,172,0.6798418972332015
+projected,1,aal,61,Parietal_Inf_L,71,0.28063241106719367
+projected,1,aal,63,SupraMarginal_L,10,0.039525691699604744
+projected,1,brodmann_mricro,1,1 - Primary Somatosensory Cortex,56,0.22134387351778656
+projected,1,brodmann_mricro,2,2 - Primary Somatosensory Cortex,7,0.02766798418972332
+projected,1,brodmann_mricro,3,3 - Primary Somatosensory Cortex,142,0.5612648221343873
+projected,1,brodmann_mricro,4,4 - Primary Motor Cortex,47,0.1857707509881423
+projected,1,brodmann_mricro,40,40 - Supramarginal gyrus part of Wernicke's area,1,0.003952569169960474
+projected,1,lpba40,41,L postcentral gyrus,175,0.691699604743083
+projected,1,lpba40,45,L supramarginal gyrus,78,0.308300395256917
+projected,1,brodmann_talairach,1,1 - Primary Somatosensory Cortex,65,0.25691699604743085
+projected,1,brodmann_talairach,2,2 - Primary Somatosensory Cortex,87,0.3438735177865613
+projected,1,brodmann_talairach,3,3 - Primary Somatosensory Cortex,69,0.2727272727272727
+projected,1,brodmann_talairach,4,4 - Primary Motor Cortex,10,0.039525691699604744
+projected,1,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,13,0.05138339920948617
+projected,1,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,9,0.03557312252964427
+projected,2,aal,2,Precentral_R,2,0.007751937984496124
+projected,2,aal,58,Postcentral_R,175,0.6782945736434108
+projected,2,aal,60,Parietal_Sup_R,3,0.011627906976744186
+projected,2,aal,62,Parietal_Inf_R,28,0.10852713178294573
+projected,2,aal,64,SupraMarginal_R,50,0.1937984496124031
+projected,2,brodmann_mricro,1,1 - Primary Somatosensory Cortex,94,0.3643410852713178
+projected,2,brodmann_mricro,3,3 - Primary Somatosensory Cortex,105,0.4069767441860465
+projected,2,brodmann_mricro,4,4 - Primary Motor Cortex,59,0.22868217054263565
+projected,2,lpba40,42,R postcentral gyrus,39,0.1511627906976744
+projected,2,lpba40,46,R supramarginal gyrus,219,0.8488372093023255
+projected,2,brodmann_talairach,1,1 - Primary Somatosensory Cortex,66,0.2558139534883721
+projected,2,brodmann_talairach,2,2 - Primary Somatosensory Cortex,73,0.28294573643410853
+projected,2,brodmann_talairach,3,3 - Primary Somatosensory Cortex,89,0.3449612403100775
+projected,2,brodmann_talairach,4,4 - Primary Motor Cortex,6,0.023255813953488372
+projected,2,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,8,0.031007751937984496
+projected,2,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,16,0.06201550387596899
+projected,3,aal,7,Frontal_Mid_L,220,1.0
+projected,3,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,137,0.6227272727272727
+projected,3,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",10,0.045454545454545456
+projected,3,brodmann_mricro,45,45 - pars triangularis Broca's area,30,0.13636363636363635
+projected,3,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,43,0.19545454545454546
+projected,3,lpba40,23,L middle frontal gyrus,220,1.0
+projected,3,brodmann_talairach,8,8 - Includes Frontal eye fields,91,0.41363636363636364
+projected,3,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,126,0.5727272727272728
+projected,3,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,3,0.013636363636363636
+projected,4,aal,8,Frontal_Mid_R,218,1.0
+projected,4,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,150,0.6880733944954128
+projected,4,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",8,0.03669724770642202
+projected,4,brodmann_mricro,45,45 - pars triangularis Broca's area,23,0.10550458715596331
+projected,4,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,37,0.16972477064220184
+projected,4,lpba40,24,R middle frontal gyrus,218,1.0
+projected,4,brodmann_talairach,8,8 - Includes Frontal eye fields,107,0.4908256880733945
+projected,4,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,111,0.5091743119266054
+projected,5,aal,69,Paracentral_Lobule_L,142,0.4879725085910653
+projected,5,aal,70,Paracentral_Lobule_R,149,0.5120274914089347
+projected,5,brodmann_mricro,4,4 - Primary Motor Cortex,291,1.0
+projected,5,lpba40,21,L superior frontal gyrus,3,0.010309278350515464
+projected,5,lpba40,27,L precentral gyrus,18,0.061855670103092786
+projected,5,lpba40,28,R precentral gyrus,87,0.29896907216494845
+projected,5,lpba40,41,L postcentral gyrus,51,0.17525773195876287
+projected,5,lpba40,42,R postcentral gyrus,131,0.45017182130584193
+projected,5,lpba40,44,R superior parietal gyrus,1,0.003436426116838488
+projected,5,brodmann_talairach,3,3 - Primary Somatosensory Cortex,2,0.006872852233676976
+projected,5,brodmann_talairach,4,4 - Primary Motor Cortex,32,0.10996563573883161
+projected,5,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,257,0.8831615120274914
+projected,6,aal,51,Occipital_Mid_L,34,0.14655172413793102
+projected,6,aal,59,Parietal_Sup_L,36,0.15517241379310345
+projected,6,aal,61,Parietal_Inf_L,91,0.3922413793103448
+projected,6,aal,65,Angular_L,71,0.30603448275862066
+projected,6,brodmann_mricro,7,7 - Somatosensory Association Cortex,174,0.75
+projected,6,brodmann_mricro,19,19 - V3,34,0.14655172413793102
+projected,6,brodmann_mricro,39,"39 - Angular gyrus, part of Wernicke's area",24,0.10344827586206896
+projected,6,lpba40,43,L superior parietal gyrus,11,0.04741379310344827
+projected,6,lpba40,47,L angular gyrus,200,0.8620689655172413
+projected,6,lpba40,61,L superior occipital gyrus,16,0.06896551724137931
+projected,6,lpba40,63,L middle occipital gyrus,5,0.021551724137931036
+projected,6,brodmann_talairach,7,7 - Somatosensory Association Cortex,151,0.6508620689655172
+projected,6,brodmann_talairach,19,19 - V3,81,0.34913793103448276
+projected,7,aal,50,Occipital_Sup_R,55,0.2412280701754386
+projected,7,aal,52,Occipital_Mid_R,9,0.039473684210526314
+projected,7,aal,60,Parietal_Sup_R,80,0.3508771929824561
+projected,7,aal,66,Angular_R,84,0.3684210526315789
+projected,7,brodmann_mricro,7,7 - Somatosensory Association Cortex,162,0.7105263157894737
+projected,7,brodmann_mricro,19,19 - V3,54,0.23684210526315788
+projected,7,brodmann_mricro,39,"39 - Angular gyrus, part of Wernicke's area",12,0.05263157894736842
+projected,7,lpba40,44,R superior parietal gyrus,3,0.013157894736842105
+projected,7,lpba40,48,R angular gyrus,147,0.6447368421052632
+projected,7,lpba40,62,R superior occipital gyrus,26,0.11403508771929824
+projected,7,lpba40,64,R middle occipital gyrus,52,0.22807017543859648
+projected,7,brodmann_talairach,7,7 - Somatosensory Association Cortex,161,0.706140350877193
+projected,7,brodmann_talairach,19,19 - V3,67,0.29385964912280704
+projected,8,aal,3,Frontal_Sup_L,6,0.02127659574468085
+projected,8,aal,23,Frontal_Sup_Medial_L,180,0.6382978723404256
+projected,8,aal,24,Frontal_Sup_Medial_R,96,0.3404255319148936
+projected,8,brodmann_mricro,10,10 - Frontopolar area,282,1.0
+projected,8,lpba40,21,L superior frontal gyrus,126,0.44680851063829785
+projected,8,lpba40,22,R superior frontal gyrus,149,0.5283687943262412
+projected,8,lpba40,24,R middle frontal gyrus,7,0.024822695035460994
+projected,8,brodmann_talairach,10,10 - Frontopolar area,282,1.0
+channel_nfri_mni_estimation_sample,1,aal,2,Precentral_R,15,0.061224489795918366
+channel_nfri_mni_estimation_sample,1,aal,8,Frontal_Mid_R,230,0.9387755102040817
+channel_nfri_mni_estimation_sample,1,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,159,0.6489795918367347
+channel_nfri_mni_estimation_sample,1,brodmann_mricro,8,8 - Includes Frontal eye fields,2,0.00816326530612245
+channel_nfri_mni_estimation_sample,1,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,84,0.34285714285714286
+channel_nfri_mni_estimation_sample,1,lpba40,24,R middle frontal gyrus,152,0.6204081632653061
+channel_nfri_mni_estimation_sample,1,lpba40,28,R precentral gyrus,93,0.3795918367346939
+channel_nfri_mni_estimation_sample,1,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,210,0.8571428571428571
+channel_nfri_mni_estimation_sample,1,brodmann_talairach,8,8 - Includes Frontal eye fields,35,0.14285714285714285
+channel_nfri_mni_estimation_sample,2,aal,8,Frontal_Mid_R,231,1.0
+channel_nfri_mni_estimation_sample,2,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,107,0.46320346320346323
+channel_nfri_mni_estimation_sample,2,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",53,0.22943722943722944
+channel_nfri_mni_estimation_sample,2,brodmann_mricro,45,45 - pars triangularis Broca's area,47,0.20346320346320346
+channel_nfri_mni_estimation_sample,2,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,24,0.1038961038961039
+channel_nfri_mni_estimation_sample,2,lpba40,24,R middle frontal gyrus,231,1.0
+channel_nfri_mni_estimation_sample,2,brodmann_talairach,8,8 - Includes Frontal eye fields,90,0.38961038961038963
+channel_nfri_mni_estimation_sample,2,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,141,0.6103896103896104
+channel_nfri_mni_estimation_sample,3,aal,8,Frontal_Mid_R,234,1.0
+channel_nfri_mni_estimation_sample,3,brodmann_mricro,45,45 - pars triangularis Broca's area,43,0.18376068376068377
+channel_nfri_mni_estimation_sample,3,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,191,0.8162393162393162
+channel_nfri_mni_estimation_sample,3,lpba40,24,R middle frontal gyrus,184,0.7863247863247863
+channel_nfri_mni_estimation_sample,3,lpba40,26,R inferior frontal gyrus,50,0.21367521367521367
+channel_nfri_mni_estimation_sample,3,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,2,0.008547008547008548
+channel_nfri_mni_estimation_sample,3,brodmann_talairach,10,10 - Frontopolar area,199,0.8504273504273504
+channel_nfri_mni_estimation_sample,3,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,33,0.14102564102564102
+channel_nfri_mni_estimation_sample,4,aal,2,Precentral_R,84,0.3333333333333333
+channel_nfri_mni_estimation_sample,4,aal,8,Frontal_Mid_R,42,0.16666666666666666
+channel_nfri_mni_estimation_sample,4,aal,58,Postcentral_R,126,0.5
+channel_nfri_mni_estimation_sample,4,brodmann_mricro,3,3 - Primary Somatosensory Cortex,48,0.19047619047619047
+channel_nfri_mni_estimation_sample,4,brodmann_mricro,4,4 - Primary Motor Cortex,128,0.5079365079365079
+channel_nfri_mni_estimation_sample,4,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,76,0.30158730158730157
+channel_nfri_mni_estimation_sample,4,lpba40,28,R precentral gyrus,13,0.051587301587301584
+channel_nfri_mni_estimation_sample,4,lpba40,42,R postcentral gyrus,166,0.6587301587301587
+channel_nfri_mni_estimation_sample,4,lpba40,46,R supramarginal gyrus,73,0.2896825396825397
+channel_nfri_mni_estimation_sample,4,brodmann_talairach,1,1 - Primary Somatosensory Cortex,24,0.09523809523809523
+channel_nfri_mni_estimation_sample,4,brodmann_talairach,3,3 - Primary Somatosensory Cortex,105,0.4166666666666667
+channel_nfri_mni_estimation_sample,4,brodmann_talairach,4,4 - Primary Motor Cortex,47,0.1865079365079365
+channel_nfri_mni_estimation_sample,4,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,76,0.30158730158730157
+channel_nfri_mni_estimation_sample,5,aal,2,Precentral_R,127,0.4847328244274809
+channel_nfri_mni_estimation_sample,5,aal,8,Frontal_Mid_R,63,0.24045801526717558
+channel_nfri_mni_estimation_sample,5,aal,12,Frontal_Inf_Oper_R,72,0.2748091603053435
+channel_nfri_mni_estimation_sample,5,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,90,0.3435114503816794
+channel_nfri_mni_estimation_sample,5,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,49,0.18702290076335878
+channel_nfri_mni_estimation_sample,5,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",123,0.46946564885496184
+channel_nfri_mni_estimation_sample,5,lpba40,24,R middle frontal gyrus,104,0.3969465648854962
+channel_nfri_mni_estimation_sample,5,lpba40,26,R inferior frontal gyrus,1,0.003816793893129771
+channel_nfri_mni_estimation_sample,5,lpba40,28,R precentral gyrus,157,0.5992366412213741
+channel_nfri_mni_estimation_sample,5,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,31,0.1183206106870229
+channel_nfri_mni_estimation_sample,5,brodmann_talairach,8,8 - Includes Frontal eye fields,80,0.3053435114503817
+channel_nfri_mni_estimation_sample,5,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,151,0.5763358778625954
+channel_nfri_mni_estimation_sample,6,aal,8,Frontal_Mid_R,79,0.2872727272727273
+channel_nfri_mni_estimation_sample,6,aal,14,Frontal_Inf_Tri_R,196,0.7127272727272728
+channel_nfri_mni_estimation_sample,6,brodmann_mricro,45,45 - pars triangularis Broca's area,275,1.0
+channel_nfri_mni_estimation_sample,6,lpba40,24,R middle frontal gyrus,74,0.2690909090909091
+channel_nfri_mni_estimation_sample,6,lpba40,26,R inferior frontal gyrus,201,0.730909090909091
+channel_nfri_mni_estimation_sample,6,brodmann_talairach,45,45 - pars triangularis Broca's area,12,0.04363636363636364
+channel_nfri_mni_estimation_sample,6,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,263,0.9563636363636364
+channel_nfri_mni_estimation_sample,7,aal,8,Frontal_Mid_R,174,0.6796875
+channel_nfri_mni_estimation_sample,7,aal,10,Frontal_Mid_Orb_R,71,0.27734375
+channel_nfri_mni_estimation_sample,7,aal,14,Frontal_Inf_Tri_R,10,0.0390625
+channel_nfri_mni_estimation_sample,7,aal,16,Frontal_Inf_Orb_R,1,0.00390625
+channel_nfri_mni_estimation_sample,7,brodmann_mricro,10,10 - Frontopolar area,88,0.34375
+channel_nfri_mni_estimation_sample,7,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,168,0.65625
+channel_nfri_mni_estimation_sample,7,lpba40,24,R middle frontal gyrus,45,0.17578125
+channel_nfri_mni_estimation_sample,7,lpba40,26,R inferior frontal gyrus,211,0.82421875
+channel_nfri_mni_estimation_sample,7,brodmann_talairach,10,10 - Frontopolar area,236,0.921875
+channel_nfri_mni_estimation_sample,7,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,20,0.078125
+channel_nfri_mni_estimation_sample,8,aal,2,Precentral_R,65,0.22336769759450173
+channel_nfri_mni_estimation_sample,8,aal,58,Postcentral_R,226,0.7766323024054983
+channel_nfri_mni_estimation_sample,8,brodmann_mricro,1,1 - Primary Somatosensory Cortex,15,0.05154639175257732
+channel_nfri_mni_estimation_sample,8,brodmann_mricro,3,3 - Primary Somatosensory Cortex,34,0.11683848797250859
+channel_nfri_mni_estimation_sample,8,brodmann_mricro,4,4 - Primary Motor Cortex,70,0.24054982817869416
+channel_nfri_mni_estimation_sample,8,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,66,0.2268041237113402
+channel_nfri_mni_estimation_sample,8,brodmann_mricro,43,43 - Subcentral area,106,0.3642611683848797
+channel_nfri_mni_estimation_sample,8,lpba40,28,R precentral gyrus,61,0.20962199312714777
+channel_nfri_mni_estimation_sample,8,lpba40,42,R postcentral gyrus,187,0.6426116838487973
+channel_nfri_mni_estimation_sample,8,lpba40,46,R supramarginal gyrus,43,0.14776632302405499
+channel_nfri_mni_estimation_sample,8,brodmann_talairach,4,4 - Primary Motor Cortex,2,0.006872852233676976
+channel_nfri_mni_estimation_sample,8,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,289,0.993127147766323
+channel_nfri_mni_estimation_sample,9,aal,2,Precentral_R,59,0.19666666666666666
+channel_nfri_mni_estimation_sample,9,aal,12,Frontal_Inf_Oper_R,147,0.49
+channel_nfri_mni_estimation_sample,9,aal,14,Frontal_Inf_Tri_R,92,0.30666666666666664
+channel_nfri_mni_estimation_sample,9,aal,18,Rolandic_Oper_R,2,0.006666666666666667
+channel_nfri_mni_estimation_sample,9,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,76,0.25333333333333335
+channel_nfri_mni_estimation_sample,9,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",162,0.54
+channel_nfri_mni_estimation_sample,9,brodmann_mricro,45,45 - pars triangularis Broca's area,62,0.20666666666666667
+channel_nfri_mni_estimation_sample,9,lpba40,26,R inferior frontal gyrus,78,0.26
+channel_nfri_mni_estimation_sample,9,lpba40,28,R precentral gyrus,222,0.74
+channel_nfri_mni_estimation_sample,9,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,70,0.23333333333333334
+channel_nfri_mni_estimation_sample,9,brodmann_talairach,44,"44 - pars opercularis, part of Broca's area",81,0.27
+channel_nfri_mni_estimation_sample,9,brodmann_talairach,45,45 - pars triangularis Broca's area,144,0.48
+channel_nfri_mni_estimation_sample,9,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,5,0.016666666666666666
+channel_nfri_mni_estimation_sample,10,aal,8,Frontal_Mid_R,8,0.027210884353741496
+channel_nfri_mni_estimation_sample,10,aal,14,Frontal_Inf_Tri_R,224,0.7619047619047619
+channel_nfri_mni_estimation_sample,10,aal,16,Frontal_Inf_Orb_R,62,0.2108843537414966
+channel_nfri_mni_estimation_sample,10,brodmann_mricro,45,45 - pars triangularis Broca's area,250,0.8503401360544217
+channel_nfri_mni_estimation_sample,10,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,44,0.14965986394557823
+channel_nfri_mni_estimation_sample,10,lpba40,26,R inferior frontal gyrus,294,1.0
+channel_nfri_mni_estimation_sample,10,brodmann_talairach,10,10 - Frontopolar area,15,0.05102040816326531
+channel_nfri_mni_estimation_sample,10,brodmann_talairach,45,45 - pars triangularis Broca's area,77,0.2619047619047619
+channel_nfri_mni_estimation_sample,10,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,83,0.282312925170068
+channel_nfri_mni_estimation_sample,10,brodmann_talairach,47,47 - Inferior prefrontal gyrus,119,0.40476190476190477
+channel_nfri_mni_estimation_sample,11,aal,58,Postcentral_R,12,0.03908794788273615
+channel_nfri_mni_estimation_sample,11,aal,64,SupraMarginal_R,295,0.9609120521172638
+channel_nfri_mni_estimation_sample,11,brodmann_mricro,1,1 - Primary Somatosensory Cortex,100,0.3257328990228013
+channel_nfri_mni_estimation_sample,11,brodmann_mricro,2,2 - Primary Somatosensory Cortex,170,0.5537459283387622
+channel_nfri_mni_estimation_sample,11,brodmann_mricro,40,40 - Supramarginal gyrus part of Wernicke's area,37,0.12052117263843648
+channel_nfri_mni_estimation_sample,11,lpba40,42,R postcentral gyrus,1,0.003257328990228013
+channel_nfri_mni_estimation_sample,11,lpba40,46,R supramarginal gyrus,306,0.996742671009772
+channel_nfri_mni_estimation_sample,11,brodmann_talairach,1,1 - Primary Somatosensory Cortex,63,0.20521172638436483
+channel_nfri_mni_estimation_sample,11,brodmann_talairach,2,2 - Primary Somatosensory Cortex,69,0.2247557003257329
+channel_nfri_mni_estimation_sample,11,brodmann_talairach,3,3 - Primary Somatosensory Cortex,45,0.1465798045602606
+channel_nfri_mni_estimation_sample,11,brodmann_talairach,4,4 - Primary Motor Cortex,20,0.06514657980456026
+channel_nfri_mni_estimation_sample,11,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,7,0.02280130293159609
+channel_nfri_mni_estimation_sample,11,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,103,0.3355048859934853
+channel_nfri_mni_estimation_sample,12,aal,2,Precentral_R,67,0.21003134796238246
+channel_nfri_mni_estimation_sample,12,aal,18,Rolandic_Oper_R,27,0.08463949843260188
+channel_nfri_mni_estimation_sample,12,aal,58,Postcentral_R,225,0.7053291536050157
+channel_nfri_mni_estimation_sample,12,brodmann_mricro,4,4 - Primary Motor Cortex,1,0.003134796238244514
+channel_nfri_mni_estimation_sample,12,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,79,0.2476489028213166
+channel_nfri_mni_estimation_sample,12,brodmann_mricro,22,22 - Superior Temporal Gyrus,7,0.0219435736677116
+channel_nfri_mni_estimation_sample,12,brodmann_mricro,43,43 - Subcentral area,223,0.6990595611285266
+channel_nfri_mni_estimation_sample,12,brodmann_mricro,48,48 - Retrosubicular area,9,0.02821316614420063
+channel_nfri_mni_estimation_sample,12,lpba40,28,R precentral gyrus,78,0.2445141065830721
+channel_nfri_mni_estimation_sample,12,lpba40,42,R postcentral gyrus,233,0.7304075235109718
+channel_nfri_mni_estimation_sample,12,lpba40,46,R supramarginal gyrus,8,0.025078369905956112
+channel_nfri_mni_estimation_sample,12,brodmann_talairach,3,3 - Primary Somatosensory Cortex,1,0.003134796238244514
+channel_nfri_mni_estimation_sample,12,brodmann_talairach,4,4 - Primary Motor Cortex,24,0.07523510971786834
+channel_nfri_mni_estimation_sample,12,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,202,0.6332288401253918
+channel_nfri_mni_estimation_sample,12,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,17,0.05329153605015674
+channel_nfri_mni_estimation_sample,12,brodmann_talairach,22,22 - Superior Temporal Gyrus,17,0.05329153605015674
+channel_nfri_mni_estimation_sample,12,brodmann_talairach,43,43 - Subcentral area,48,0.15047021943573669
+channel_nfri_mni_estimation_sample,12,brodmann_talairach,44,"44 - pars opercularis, part of Broca's area",8,0.025078369905956112
+channel_nfri_mni_estimation_sample,12,brodmann_talairach,45,45 - pars triangularis Broca's area,2,0.006269592476489028
+channel_nfri_mni_estimation_sample,13,aal,12,Frontal_Inf_Oper_R,105,0.33653846153846156
+channel_nfri_mni_estimation_sample,13,aal,14,Frontal_Inf_Tri_R,161,0.5160256410256411
+channel_nfri_mni_estimation_sample,13,aal,16,Frontal_Inf_Orb_R,24,0.07692307692307693
+channel_nfri_mni_estimation_sample,13,aal,18,Rolandic_Oper_R,14,0.04487179487179487
+channel_nfri_mni_estimation_sample,13,aal,84,Temporal_Pole_Sup_R,8,0.02564102564102564
+channel_nfri_mni_estimation_sample,13,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,10,0.03205128205128205
+channel_nfri_mni_estimation_sample,13,brodmann_mricro,38,38 - Temporopolar area,63,0.20192307692307693
+channel_nfri_mni_estimation_sample,13,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",41,0.13141025641025642
+channel_nfri_mni_estimation_sample,13,brodmann_mricro,45,45 - pars triangularis Broca's area,115,0.3685897435897436
+channel_nfri_mni_estimation_sample,13,brodmann_mricro,48,48 - Retrosubicular area,83,0.266025641025641
+channel_nfri_mni_estimation_sample,13,lpba40,26,R inferior frontal gyrus,206,0.6602564102564102
+channel_nfri_mni_estimation_sample,13,lpba40,28,R precentral gyrus,75,0.2403846153846154
+channel_nfri_mni_estimation_sample,13,lpba40,82,R superior temporal gyrus,31,0.09935897435897435
+channel_nfri_mni_estimation_sample,13,brodmann_talairach,22,22 - Superior Temporal Gyrus,21,0.0673076923076923
+channel_nfri_mni_estimation_sample,13,brodmann_talairach,44,"44 - pars opercularis, part of Broca's area",36,0.11538461538461539
+channel_nfri_mni_estimation_sample,13,brodmann_talairach,45,45 - pars triangularis Broca's area,161,0.5160256410256411
+channel_nfri_mni_estimation_sample,13,brodmann_talairach,47,47 - Inferior prefrontal gyrus,94,0.30128205128205127
+channel_nfri_mni_estimation_sample,14,aal,10,Frontal_Mid_Orb_R,26,0.0948905109489051
+channel_nfri_mni_estimation_sample,14,aal,16,Frontal_Inf_Orb_R,248,0.9051094890510949
+channel_nfri_mni_estimation_sample,14,brodmann_mricro,38,38 - Temporopolar area,5,0.01824817518248175
+channel_nfri_mni_estimation_sample,14,brodmann_mricro,45,45 - pars triangularis Broca's area,13,0.04744525547445255
+channel_nfri_mni_estimation_sample,14,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,79,0.28832116788321166
+channel_nfri_mni_estimation_sample,14,brodmann_mricro,47,47 - Inferior prefrontal gyrus,177,0.6459854014598541
+channel_nfri_mni_estimation_sample,14,lpba40,26,R inferior frontal gyrus,80,0.291970802919708
+channel_nfri_mni_estimation_sample,14,lpba40,32,R lateral orbitofrontal gyrus,194,0.708029197080292
+channel_nfri_mni_estimation_sample,14,brodmann_talairach,11,11 - Orbitofrontal area,33,0.12043795620437957
+channel_nfri_mni_estimation_sample,14,brodmann_talairach,47,47 - Inferior prefrontal gyrus,241,0.8795620437956204
+channel_nfri_mni_estimation_sample,15,aal,18,Rolandic_Oper_R,7,0.021739130434782608
+channel_nfri_mni_estimation_sample,15,aal,58,Postcentral_R,45,0.13975155279503104
+channel_nfri_mni_estimation_sample,15,aal,64,SupraMarginal_R,130,0.40372670807453415
+channel_nfri_mni_estimation_sample,15,aal,82,Temporal_Sup_R,140,0.43478260869565216
+channel_nfri_mni_estimation_sample,15,brodmann_mricro,2,2 - Primary Somatosensory Cortex,89,0.27639751552795033
+channel_nfri_mni_estimation_sample,15,brodmann_mricro,22,22 - Superior Temporal Gyrus,187,0.5807453416149069
+channel_nfri_mni_estimation_sample,15,brodmann_mricro,40,40 - Supramarginal gyrus part of Wernicke's area,1,0.003105590062111801
+channel_nfri_mni_estimation_sample,15,brodmann_mricro,43,43 - Subcentral area,43,0.13354037267080746
+channel_nfri_mni_estimation_sample,15,brodmann_mricro,48,48 - Retrosubicular area,2,0.006211180124223602
+channel_nfri_mni_estimation_sample,15,lpba40,42,R postcentral gyrus,63,0.1956521739130435
+channel_nfri_mni_estimation_sample,15,lpba40,46,R supramarginal gyrus,96,0.2981366459627329
+channel_nfri_mni_estimation_sample,15,lpba40,82,R superior temporal gyrus,163,0.5062111801242236
+channel_nfri_mni_estimation_sample,15,brodmann_talairach,1,1 - Primary Somatosensory Cortex,21,0.06521739130434782
+channel_nfri_mni_estimation_sample,15,brodmann_talairach,2,2 - Primary Somatosensory Cortex,23,0.07142857142857142
+channel_nfri_mni_estimation_sample,15,brodmann_talairach,3,3 - Primary Somatosensory Cortex,3,0.009316770186335404
+channel_nfri_mni_estimation_sample,15,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,82,0.2546583850931677
+channel_nfri_mni_estimation_sample,15,brodmann_talairach,42,42 - Primary and Auditory Association Cortex,109,0.3385093167701863
+channel_nfri_mni_estimation_sample,15,brodmann_talairach,43,43 - Subcentral area,84,0.2608695652173913
+channel_nfri_mni_estimation_sample,16,aal,18,Rolandic_Oper_R,14,0.04697986577181208
+channel_nfri_mni_estimation_sample,16,aal,80,Heschl_R,5,0.016778523489932886
+channel_nfri_mni_estimation_sample,16,aal,82,Temporal_Sup_R,241,0.8087248322147651
+channel_nfri_mni_estimation_sample,16,aal,84,Temporal_Pole_Sup_R,38,0.12751677852348994
+channel_nfri_mni_estimation_sample,16,brodmann_mricro,21,21 - Middle Temporal gyrus,136,0.4563758389261745
+channel_nfri_mni_estimation_sample,16,brodmann_mricro,22,22 - Superior Temporal Gyrus,37,0.12416107382550336
+channel_nfri_mni_estimation_sample,16,brodmann_mricro,38,38 - Temporopolar area,8,0.026845637583892617
+channel_nfri_mni_estimation_sample,16,brodmann_mricro,48,48 - Retrosubicular area,117,0.3926174496644295
+channel_nfri_mni_estimation_sample,16,lpba40,28,R precentral gyrus,1,0.003355704697986577
+channel_nfri_mni_estimation_sample,16,lpba40,42,R postcentral gyrus,15,0.050335570469798654
+channel_nfri_mni_estimation_sample,16,lpba40,82,R superior temporal gyrus,252,0.8456375838926175
+channel_nfri_mni_estimation_sample,16,lpba40,84,R middle temporal gyrus,30,0.10067114093959731
+channel_nfri_mni_estimation_sample,16,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,6,0.020134228187919462
+channel_nfri_mni_estimation_sample,16,brodmann_talairach,21,21 - Middle Temporal gyrus,135,0.45302013422818793
+channel_nfri_mni_estimation_sample,16,brodmann_talairach,22,22 - Superior Temporal Gyrus,157,0.5268456375838926
+channel_nfri_mni_estimation_sample,17,aal,84,Temporal_Pole_Sup_R,125,0.4699248120300752
+channel_nfri_mni_estimation_sample,17,aal,86,Temporal_Mid_R,1,0.0037593984962406013
+channel_nfri_mni_estimation_sample,17,aal,88,Temporal_Pole_Mid_R,140,0.5263157894736842
+channel_nfri_mni_estimation_sample,17,brodmann_mricro,21,21 - Middle Temporal gyrus,50,0.18796992481203006
+channel_nfri_mni_estimation_sample,17,brodmann_mricro,38,38 - Temporopolar area,216,0.8120300751879699
+channel_nfri_mni_estimation_sample,17,lpba40,82,R superior temporal gyrus,110,0.41353383458646614
+channel_nfri_mni_estimation_sample,17,lpba40,84,R middle temporal gyrus,156,0.5864661654135338
+channel_nfri_mni_estimation_sample,17,brodmann_talairach,21,21 - Middle Temporal gyrus,37,0.13909774436090225
+channel_nfri_mni_estimation_sample,17,brodmann_talairach,38,38 - Temporopolar area,229,0.8609022556390977
+channel_nfri_mni_estimation_sample,18,aal,3,Frontal_Sup_L,4,0.01694915254237288
+channel_nfri_mni_estimation_sample,18,aal,7,Frontal_Mid_L,232,0.9830508474576272
+channel_nfri_mni_estimation_sample,18,brodmann_mricro,45,45 - pars triangularis Broca's area,32,0.13559322033898305
+channel_nfri_mni_estimation_sample,18,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,204,0.864406779661017
+channel_nfri_mni_estimation_sample,18,lpba40,23,L middle frontal gyrus,236,1.0
+channel_nfri_mni_estimation_sample,18,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,10,0.0423728813559322
+channel_nfri_mni_estimation_sample,18,brodmann_talairach,10,10 - Frontopolar area,190,0.8050847457627118
+channel_nfri_mni_estimation_sample,18,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,36,0.15254237288135594
+channel_nfri_mni_estimation_sample,19,aal,7,Frontal_Mid_L,223,1.0
+channel_nfri_mni_estimation_sample,19,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,111,0.4977578475336323
+channel_nfri_mni_estimation_sample,19,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",41,0.18385650224215247
+channel_nfri_mni_estimation_sample,19,brodmann_mricro,45,45 - pars triangularis Broca's area,45,0.20179372197309417
+channel_nfri_mni_estimation_sample,19,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,26,0.11659192825112108
+channel_nfri_mni_estimation_sample,19,lpba40,23,L middle frontal gyrus,223,1.0
+channel_nfri_mni_estimation_sample,19,brodmann_talairach,8,8 - Includes Frontal eye fields,94,0.42152466367713004
+channel_nfri_mni_estimation_sample,19,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,127,0.5695067264573991
+channel_nfri_mni_estimation_sample,19,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,2,0.008968609865470852
+channel_nfri_mni_estimation_sample,20,aal,1,Precentral_L,101,0.4105691056910569
+channel_nfri_mni_estimation_sample,20,aal,7,Frontal_Mid_L,145,0.5894308943089431
+channel_nfri_mni_estimation_sample,20,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,189,0.7682926829268293
+channel_nfri_mni_estimation_sample,20,brodmann_mricro,8,8 - Includes Frontal eye fields,12,0.04878048780487805
+channel_nfri_mni_estimation_sample,20,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,45,0.18292682926829268
+channel_nfri_mni_estimation_sample,20,lpba40,23,L middle frontal gyrus,208,0.8455284552845529
+channel_nfri_mni_estimation_sample,20,lpba40,27,L precentral gyrus,38,0.15447154471544716
+channel_nfri_mni_estimation_sample,20,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,217,0.8821138211382114
+channel_nfri_mni_estimation_sample,20,brodmann_talairach,8,8 - Includes Frontal eye fields,29,0.11788617886178862
+channel_nfri_mni_estimation_sample,21,aal,3,Frontal_Sup_L,5,0.019762845849802372
+channel_nfri_mni_estimation_sample,21,aal,7,Frontal_Mid_L,178,0.7035573122529645
+channel_nfri_mni_estimation_sample,21,aal,9,Frontal_Mid_Orb_L,62,0.2450592885375494
+channel_nfri_mni_estimation_sample,21,aal,13,Frontal_Inf_Tri_L,8,0.03162055335968379
+channel_nfri_mni_estimation_sample,21,brodmann_mricro,10,10 - Frontopolar area,96,0.3794466403162055
+channel_nfri_mni_estimation_sample,21,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,157,0.6205533596837944
+channel_nfri_mni_estimation_sample,21,lpba40,23,L middle frontal gyrus,92,0.36363636363636365
+channel_nfri_mni_estimation_sample,21,lpba40,25,L inferior frontal gyrus,161,0.6363636363636364
+channel_nfri_mni_estimation_sample,21,brodmann_talairach,10,10 - Frontopolar area,226,0.8932806324110671
+channel_nfri_mni_estimation_sample,21,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,27,0.1067193675889328
+channel_nfri_mni_estimation_sample,22,aal,7,Frontal_Mid_L,100,0.36363636363636365
+channel_nfri_mni_estimation_sample,22,aal,13,Frontal_Inf_Tri_L,175,0.6363636363636364
+channel_nfri_mni_estimation_sample,22,brodmann_mricro,45,45 - pars triangularis Broca's area,275,1.0
+channel_nfri_mni_estimation_sample,22,lpba40,23,L middle frontal gyrus,173,0.6290909090909091
+channel_nfri_mni_estimation_sample,22,lpba40,25,L inferior frontal gyrus,102,0.3709090909090909
+channel_nfri_mni_estimation_sample,22,brodmann_talairach,45,45 - pars triangularis Broca's area,2,0.007272727272727273
+channel_nfri_mni_estimation_sample,22,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,273,0.9927272727272727
+channel_nfri_mni_estimation_sample,23,aal,1,Precentral_L,160,0.5860805860805861
+channel_nfri_mni_estimation_sample,23,aal,7,Frontal_Mid_L,83,0.304029304029304
+channel_nfri_mni_estimation_sample,23,aal,11,Frontal_Inf_Oper_L,24,0.08791208791208792
+channel_nfri_mni_estimation_sample,23,aal,13,Frontal_Inf_Tri_L,6,0.02197802197802198
+channel_nfri_mni_estimation_sample,23,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,101,0.36996336996337
+channel_nfri_mni_estimation_sample,23,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,45,0.16483516483516483
+channel_nfri_mni_estimation_sample,23,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",127,0.4652014652014652
+channel_nfri_mni_estimation_sample,23,lpba40,23,L middle frontal gyrus,152,0.5567765567765568
+channel_nfri_mni_estimation_sample,23,lpba40,27,L precentral gyrus,121,0.4432234432234432
+channel_nfri_mni_estimation_sample,23,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,42,0.15384615384615385
+channel_nfri_mni_estimation_sample,23,brodmann_talairach,8,8 - Includes Frontal eye fields,72,0.26373626373626374
+channel_nfri_mni_estimation_sample,23,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,159,0.5824175824175825
+channel_nfri_mni_estimation_sample,24,aal,1,Precentral_L,35,0.14227642276422764
+channel_nfri_mni_estimation_sample,24,aal,57,Postcentral_L,208,0.8455284552845529
+channel_nfri_mni_estimation_sample,24,aal,61,Parietal_Inf_L,3,0.012195121951219513
+channel_nfri_mni_estimation_sample,24,brodmann_mricro,3,3 - Primary Somatosensory Cortex,58,0.23577235772357724
+channel_nfri_mni_estimation_sample,24,brodmann_mricro,4,4 - Primary Motor Cortex,114,0.4634146341463415
+channel_nfri_mni_estimation_sample,24,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,74,0.3008130081300813
+channel_nfri_mni_estimation_sample,24,lpba40,27,L precentral gyrus,65,0.26422764227642276
+channel_nfri_mni_estimation_sample,24,lpba40,41,L postcentral gyrus,181,0.7357723577235772
+channel_nfri_mni_estimation_sample,24,brodmann_talairach,1,1 - Primary Somatosensory Cortex,38,0.15447154471544716
+channel_nfri_mni_estimation_sample,24,brodmann_talairach,2,2 - Primary Somatosensory Cortex,1,0.0040650406504065045
+channel_nfri_mni_estimation_sample,24,brodmann_talairach,3,3 - Primary Somatosensory Cortex,92,0.37398373983739835
+channel_nfri_mni_estimation_sample,24,brodmann_talairach,4,4 - Primary Motor Cortex,44,0.17886178861788618
+channel_nfri_mni_estimation_sample,24,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,71,0.2886178861788618
+channel_nfri_mni_estimation_sample,25,aal,7,Frontal_Mid_L,4,0.013422818791946308
+channel_nfri_mni_estimation_sample,25,aal,9,Frontal_Mid_Orb_L,6,0.020134228187919462
+channel_nfri_mni_estimation_sample,25,aal,13,Frontal_Inf_Tri_L,229,0.7684563758389261
+channel_nfri_mni_estimation_sample,25,aal,15,Frontal_Inf_Orb_L,59,0.19798657718120805
+channel_nfri_mni_estimation_sample,25,brodmann_mricro,45,45 - pars triangularis Broca's area,211,0.7080536912751678
+channel_nfri_mni_estimation_sample,25,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,87,0.29194630872483224
+channel_nfri_mni_estimation_sample,25,lpba40,25,L inferior frontal gyrus,297,0.9966442953020134
+channel_nfri_mni_estimation_sample,25,lpba40,31,L lateral orbitofrontal gyrus,1,0.003355704697986577
+channel_nfri_mni_estimation_sample,25,brodmann_talairach,10,10 - Frontopolar area,30,0.10067114093959731
+channel_nfri_mni_estimation_sample,25,brodmann_talairach,45,45 - pars triangularis Broca's area,59,0.19798657718120805
+channel_nfri_mni_estimation_sample,25,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,89,0.2986577181208054
+channel_nfri_mni_estimation_sample,25,brodmann_talairach,47,47 - Inferior prefrontal gyrus,120,0.40268456375838924
+channel_nfri_mni_estimation_sample,26,aal,1,Precentral_L,9,0.0297029702970297
+channel_nfri_mni_estimation_sample,26,aal,11,Frontal_Inf_Oper_L,160,0.528052805280528
+channel_nfri_mni_estimation_sample,26,aal,13,Frontal_Inf_Tri_L,134,0.44224422442244227
+channel_nfri_mni_estimation_sample,26,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,63,0.2079207920792079
+channel_nfri_mni_estimation_sample,26,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",175,0.5775577557755776
+channel_nfri_mni_estimation_sample,26,brodmann_mricro,45,45 - pars triangularis Broca's area,65,0.2145214521452145
+channel_nfri_mni_estimation_sample,26,lpba40,25,L inferior frontal gyrus,227,0.7491749174917491
+channel_nfri_mni_estimation_sample,26,lpba40,27,L precentral gyrus,76,0.2508250825082508
+channel_nfri_mni_estimation_sample,26,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,55,0.18151815181518152
+channel_nfri_mni_estimation_sample,26,brodmann_talairach,44,"44 - pars opercularis, part of Broca's area",95,0.31353135313531355
+channel_nfri_mni_estimation_sample,26,brodmann_talairach,45,45 - pars triangularis Broca's area,148,0.4884488448844885
+channel_nfri_mni_estimation_sample,26,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,5,0.0165016501650165
+channel_nfri_mni_estimation_sample,27,aal,1,Precentral_L,31,0.10652920962199312
+channel_nfri_mni_estimation_sample,27,aal,57,Postcentral_L,258,0.8865979381443299
+channel_nfri_mni_estimation_sample,27,aal,63,SupraMarginal_L,2,0.006872852233676976
+channel_nfri_mni_estimation_sample,27,brodmann_mricro,1,1 - Primary Somatosensory Cortex,33,0.1134020618556701
+channel_nfri_mni_estimation_sample,27,brodmann_mricro,3,3 - Primary Somatosensory Cortex,35,0.12027491408934708
+channel_nfri_mni_estimation_sample,27,brodmann_mricro,4,4 - Primary Motor Cortex,74,0.2542955326460481
+channel_nfri_mni_estimation_sample,27,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,38,0.13058419243986255
+channel_nfri_mni_estimation_sample,27,brodmann_mricro,43,43 - Subcentral area,111,0.38144329896907214
+channel_nfri_mni_estimation_sample,27,lpba40,27,L precentral gyrus,87,0.29896907216494845
+channel_nfri_mni_estimation_sample,27,lpba40,41,L postcentral gyrus,195,0.6701030927835051
+channel_nfri_mni_estimation_sample,27,lpba40,45,L supramarginal gyrus,9,0.030927835051546393
+channel_nfri_mni_estimation_sample,27,brodmann_talairach,3,3 - Primary Somatosensory Cortex,1,0.003436426116838488
+channel_nfri_mni_estimation_sample,27,brodmann_talairach,4,4 - Primary Motor Cortex,15,0.05154639175257732
+channel_nfri_mni_estimation_sample,27,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,275,0.9450171821305842
+channel_nfri_mni_estimation_sample,28,aal,9,Frontal_Mid_Orb_L,17,0.0625
+channel_nfri_mni_estimation_sample,28,aal,15,Frontal_Inf_Orb_L,255,0.9375
+channel_nfri_mni_estimation_sample,28,brodmann_mricro,38,38 - Temporopolar area,1,0.003676470588235294
+channel_nfri_mni_estimation_sample,28,brodmann_mricro,45,45 - pars triangularis Broca's area,15,0.05514705882352941
+channel_nfri_mni_estimation_sample,28,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,94,0.34558823529411764
+channel_nfri_mni_estimation_sample,28,brodmann_mricro,47,47 - Inferior prefrontal gyrus,162,0.5955882352941176
+channel_nfri_mni_estimation_sample,28,lpba40,25,L inferior frontal gyrus,54,0.19852941176470587
+channel_nfri_mni_estimation_sample,28,lpba40,31,L lateral orbitofrontal gyrus,218,0.8014705882352942
+channel_nfri_mni_estimation_sample,28,brodmann_talairach,11,11 - Orbitofrontal area,43,0.15808823529411764
+channel_nfri_mni_estimation_sample,28,brodmann_talairach,47,47 - Inferior prefrontal gyrus,229,0.8419117647058824
+channel_nfri_mni_estimation_sample,29,aal,11,Frontal_Inf_Oper_L,43,0.14144736842105263
+channel_nfri_mni_estimation_sample,29,aal,13,Frontal_Inf_Tri_L,166,0.5460526315789473
+channel_nfri_mni_estimation_sample,29,aal,15,Frontal_Inf_Orb_L,31,0.10197368421052631
+channel_nfri_mni_estimation_sample,29,aal,17,Rolandic_Oper_L,13,0.04276315789473684
+channel_nfri_mni_estimation_sample,29,aal,83,Temporal_Pole_Sup_L,51,0.16776315789473684
+channel_nfri_mni_estimation_sample,29,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,7,0.023026315789473683
+channel_nfri_mni_estimation_sample,29,brodmann_mricro,38,38 - Temporopolar area,113,0.3717105263157895
+channel_nfri_mni_estimation_sample,29,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",18,0.05921052631578947
+channel_nfri_mni_estimation_sample,29,brodmann_mricro,45,45 - pars triangularis Broca's area,53,0.17434210526315788
+channel_nfri_mni_estimation_sample,29,brodmann_mricro,48,48 - Retrosubicular area,113,0.3717105263157895
+channel_nfri_mni_estimation_sample,29,lpba40,25,L inferior frontal gyrus,256,0.8421052631578947
+channel_nfri_mni_estimation_sample,29,lpba40,27,L precentral gyrus,15,0.049342105263157895
+channel_nfri_mni_estimation_sample,29,lpba40,81,L superior temporal gyrus,33,0.10855263157894737
+channel_nfri_mni_estimation_sample,29,brodmann_talairach,22,22 - Superior Temporal Gyrus,57,0.1875
+channel_nfri_mni_estimation_sample,29,brodmann_talairach,38,38 - Temporopolar area,14,0.046052631578947366
+channel_nfri_mni_estimation_sample,29,brodmann_talairach,44,"44 - pars opercularis, part of Broca's area",26,0.08552631578947369
+channel_nfri_mni_estimation_sample,29,brodmann_talairach,45,45 - pars triangularis Broca's area,98,0.3223684210526316
+channel_nfri_mni_estimation_sample,29,brodmann_talairach,47,47 - Inferior prefrontal gyrus,109,0.35855263157894735
+channel_nfri_mni_estimation_sample,30,aal,1,Precentral_L,8,0.02564102564102564
+channel_nfri_mni_estimation_sample,30,aal,11,Frontal_Inf_Oper_L,3,0.009615384615384616
+channel_nfri_mni_estimation_sample,30,aal,17,Rolandic_Oper_L,16,0.05128205128205128
+channel_nfri_mni_estimation_sample,30,aal,57,Postcentral_L,285,0.9134615384615384
+channel_nfri_mni_estimation_sample,30,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,38,0.12179487179487179
+channel_nfri_mni_estimation_sample,30,brodmann_mricro,22,22 - Superior Temporal Gyrus,20,0.0641025641025641
+channel_nfri_mni_estimation_sample,30,brodmann_mricro,43,43 - Subcentral area,243,0.7788461538461539
+channel_nfri_mni_estimation_sample,30,brodmann_mricro,48,48 - Retrosubicular area,11,0.035256410256410256
+channel_nfri_mni_estimation_sample,30,lpba40,27,L precentral gyrus,108,0.34615384615384615
+channel_nfri_mni_estimation_sample,30,lpba40,41,L postcentral gyrus,202,0.6474358974358975
+channel_nfri_mni_estimation_sample,30,lpba40,45,L supramarginal gyrus,2,0.00641025641025641
+channel_nfri_mni_estimation_sample,30,brodmann_talairach,3,3 - Primary Somatosensory Cortex,3,0.009615384615384616
+channel_nfri_mni_estimation_sample,30,brodmann_talairach,4,4 - Primary Motor Cortex,28,0.08974358974358974
+channel_nfri_mni_estimation_sample,30,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,174,0.5576923076923077
+channel_nfri_mni_estimation_sample,30,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,1,0.003205128205128205
+channel_nfri_mni_estimation_sample,30,brodmann_talairach,22,22 - Superior Temporal Gyrus,26,0.08333333333333333
+channel_nfri_mni_estimation_sample,30,brodmann_talairach,43,43 - Subcentral area,80,0.2564102564102564
+channel_nfri_mni_estimation_sample,31,aal,57,Postcentral_L,8,0.025559105431309903
+channel_nfri_mni_estimation_sample,31,aal,63,SupraMarginal_L,305,0.9744408945686901
+channel_nfri_mni_estimation_sample,31,brodmann_mricro,1,1 - Primary Somatosensory Cortex,51,0.16293929712460065
+channel_nfri_mni_estimation_sample,31,brodmann_mricro,2,2 - Primary Somatosensory Cortex,213,0.6805111821086262
+channel_nfri_mni_estimation_sample,31,brodmann_mricro,40,40 - Supramarginal gyrus part of Wernicke's area,49,0.15654952076677317
+channel_nfri_mni_estimation_sample,31,lpba40,41,L postcentral gyrus,7,0.022364217252396165
+channel_nfri_mni_estimation_sample,31,lpba40,45,L supramarginal gyrus,306,0.9776357827476039
+channel_nfri_mni_estimation_sample,31,brodmann_talairach,1,1 - Primary Somatosensory Cortex,43,0.13738019169329074
+channel_nfri_mni_estimation_sample,31,brodmann_talairach,2,2 - Primary Somatosensory Cortex,82,0.26198083067092653
+channel_nfri_mni_estimation_sample,31,brodmann_talairach,3,3 - Primary Somatosensory Cortex,37,0.1182108626198083
+channel_nfri_mni_estimation_sample,31,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,151,0.48242811501597443
+channel_nfri_mni_estimation_sample,32,aal,83,Temporal_Pole_Sup_L,103,0.3814814814814815
+channel_nfri_mni_estimation_sample,32,aal,85,Temporal_Mid_L,52,0.1925925925925926
+channel_nfri_mni_estimation_sample,32,aal,87,Temporal_Pole_Mid_L,115,0.42592592592592593
+channel_nfri_mni_estimation_sample,32,brodmann_mricro,21,21 - Middle Temporal gyrus,83,0.3074074074074074
+channel_nfri_mni_estimation_sample,32,brodmann_mricro,38,38 - Temporopolar area,187,0.6925925925925925
+channel_nfri_mni_estimation_sample,32,lpba40,81,L superior temporal gyrus,147,0.5444444444444444
+channel_nfri_mni_estimation_sample,32,lpba40,83,L middle temporal gyrus,123,0.45555555555555555
+channel_nfri_mni_estimation_sample,32,brodmann_talairach,21,21 - Middle Temporal gyrus,85,0.3148148148148148
+channel_nfri_mni_estimation_sample,32,brodmann_talairach,38,38 - Temporopolar area,185,0.6851851851851852
+channel_nfri_mni_estimation_sample,33,aal,81,Temporal_Sup_L,142,0.47019867549668876
+channel_nfri_mni_estimation_sample,33,aal,85,Temporal_Mid_L,160,0.5298013245033113
+channel_nfri_mni_estimation_sample,33,brodmann_mricro,21,21 - Middle Temporal gyrus,216,0.7152317880794702
+channel_nfri_mni_estimation_sample,33,brodmann_mricro,22,22 - Superior Temporal Gyrus,24,0.07947019867549669
+channel_nfri_mni_estimation_sample,33,brodmann_mricro,38,38 - Temporopolar area,2,0.006622516556291391
+channel_nfri_mni_estimation_sample,33,brodmann_mricro,48,48 - Retrosubicular area,60,0.1986754966887417
+channel_nfri_mni_estimation_sample,33,lpba40,81,L superior temporal gyrus,201,0.6655629139072847
+channel_nfri_mni_estimation_sample,33,lpba40,83,L middle temporal gyrus,101,0.3344370860927152
+channel_nfri_mni_estimation_sample,33,brodmann_talairach,21,21 - Middle Temporal gyrus,227,0.7516556291390728
+channel_nfri_mni_estimation_sample,33,brodmann_talairach,22,22 - Superior Temporal Gyrus,75,0.24834437086092714
+channel_nfri_mni_estimation_sample,34,aal,57,Postcentral_L,65,0.2
+channel_nfri_mni_estimation_sample,34,aal,63,SupraMarginal_L,122,0.37538461538461537
+channel_nfri_mni_estimation_sample,34,aal,81,Temporal_Sup_L,121,0.3723076923076923
+channel_nfri_mni_estimation_sample,34,aal,85,Temporal_Mid_L,17,0.052307692307692305
+channel_nfri_mni_estimation_sample,34,brodmann_mricro,2,2 - Primary Somatosensory Cortex,66,0.20307692307692307
+channel_nfri_mni_estimation_sample,34,brodmann_mricro,21,21 - Middle Temporal gyrus,4,0.012307692307692308
+channel_nfri_mni_estimation_sample,34,brodmann_mricro,22,22 - Superior Temporal Gyrus,209,0.6430769230769231
+channel_nfri_mni_estimation_sample,34,brodmann_mricro,42,42 - Primary and Auditory Association Cortex,16,0.04923076923076923
+channel_nfri_mni_estimation_sample,34,brodmann_mricro,48,48 - Retrosubicular area,30,0.09230769230769231
+channel_nfri_mni_estimation_sample,34,lpba40,41,L postcentral gyrus,60,0.18461538461538463
+channel_nfri_mni_estimation_sample,34,lpba40,45,L supramarginal gyrus,54,0.16615384615384615
+channel_nfri_mni_estimation_sample,34,lpba40,81,L superior temporal gyrus,211,0.6492307692307693
+channel_nfri_mni_estimation_sample,34,brodmann_talairach,1,1 - Primary Somatosensory Cortex,4,0.012307692307692308
+channel_nfri_mni_estimation_sample,34,brodmann_talairach,2,2 - Primary Somatosensory Cortex,23,0.07076923076923076
+channel_nfri_mni_estimation_sample,34,brodmann_talairach,22,22 - Superior Temporal Gyrus,23,0.07076923076923076
+channel_nfri_mni_estimation_sample,34,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,68,0.20923076923076922
+channel_nfri_mni_estimation_sample,34,brodmann_talairach,42,42 - Primary and Auditory Association Cortex,153,0.4707692307692308
+channel_nfri_mni_estimation_sample,34,brodmann_talairach,43,43 - Subcentral area,54,0.16615384615384615
+channel_NIRS_fMRI,1,aal,3,Frontal_Sup_L,189,0.6798561151079137
+channel_NIRS_fMRI,1,aal,7,Frontal_Mid_L,43,0.15467625899280577
+channel_NIRS_fMRI,1,aal,19,Supp_Motor_Area_L,45,0.1618705035971223
+channel_NIRS_fMRI,1,aal,23,Frontal_Sup_Medial_L,1,0.0035971223021582736
+channel_NIRS_fMRI,1,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,50,0.17985611510791366
+channel_NIRS_fMRI,1,brodmann_mricro,8,8 - Includes Frontal eye fields,228,0.8201438848920863
+channel_NIRS_fMRI,1,lpba40,21,L superior frontal gyrus,278,1.0
+channel_NIRS_fMRI,1,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,265,0.9532374100719424
+channel_NIRS_fMRI,1,brodmann_talairach,8,8 - Includes Frontal eye fields,13,0.046762589928057555
+channel_NIRS_fMRI,2,aal,1,Precentral_L,45,0.16129032258064516
+channel_NIRS_fMRI,2,aal,3,Frontal_Sup_L,234,0.8387096774193549
+channel_NIRS_fMRI,2,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,279,1.0
+channel_NIRS_fMRI,2,lpba40,21,L superior frontal gyrus,216,0.7741935483870968
+channel_NIRS_fMRI,2,lpba40,23,L middle frontal gyrus,12,0.043010752688172046
+channel_NIRS_fMRI,2,lpba40,27,L precentral gyrus,51,0.1827956989247312
+channel_NIRS_fMRI,2,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,279,1.0
+channel_NIRS_fMRI,3,aal,1,Precentral_L,84,0.2709677419354839
+channel_NIRS_fMRI,3,aal,57,Postcentral_L,226,0.7290322580645161
+channel_NIRS_fMRI,3,brodmann_mricro,1,1 - Primary Somatosensory Cortex,1,0.0032258064516129032
+channel_NIRS_fMRI,3,brodmann_mricro,3,3 - Primary Somatosensory Cortex,33,0.1064516129032258
+channel_NIRS_fMRI,3,brodmann_mricro,4,4 - Primary Motor Cortex,230,0.7419354838709677
+channel_NIRS_fMRI,3,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,46,0.14838709677419354
+channel_NIRS_fMRI,3,lpba40,27,L precentral gyrus,68,0.21935483870967742
+channel_NIRS_fMRI,3,lpba40,41,L postcentral gyrus,194,0.6258064516129033
+channel_NIRS_fMRI,3,lpba40,43,L superior parietal gyrus,48,0.15483870967741936
+channel_NIRS_fMRI,3,brodmann_talairach,1,1 - Primary Somatosensory Cortex,15,0.04838709677419355
+channel_NIRS_fMRI,3,brodmann_talairach,2,2 - Primary Somatosensory Cortex,7,0.02258064516129032
+channel_NIRS_fMRI,3,brodmann_talairach,3,3 - Primary Somatosensory Cortex,86,0.27741935483870966
+channel_NIRS_fMRI,3,brodmann_talairach,4,4 - Primary Motor Cortex,128,0.4129032258064516
+channel_NIRS_fMRI,3,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,74,0.23870967741935484
+channel_NIRS_fMRI,4,aal,3,Frontal_Sup_L,173,0.7330508474576272
+channel_NIRS_fMRI,4,aal,7,Frontal_Mid_L,63,0.2669491525423729
+channel_NIRS_fMRI,4,brodmann_mricro,8,8 - Includes Frontal eye fields,108,0.4576271186440678
+channel_NIRS_fMRI,4,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,128,0.5423728813559322
+channel_NIRS_fMRI,4,lpba40,21,L superior frontal gyrus,197,0.8347457627118644
+channel_NIRS_fMRI,4,lpba40,23,L middle frontal gyrus,39,0.1652542372881356
+channel_NIRS_fMRI,4,brodmann_talairach,8,8 - Includes Frontal eye fields,236,1.0
+channel_NIRS_fMRI,5,aal,3,Frontal_Sup_L,7,0.026515151515151516
+channel_NIRS_fMRI,5,aal,7,Frontal_Mid_L,257,0.9734848484848485
+channel_NIRS_fMRI,5,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,84,0.3181818181818182
+channel_NIRS_fMRI,5,brodmann_mricro,8,8 - Includes Frontal eye fields,131,0.4962121212121212
+channel_NIRS_fMRI,5,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,49,0.1856060606060606
+channel_NIRS_fMRI,5,lpba40,21,L superior frontal gyrus,61,0.23106060606060605
+channel_NIRS_fMRI,5,lpba40,23,L middle frontal gyrus,203,0.7689393939393939
+channel_NIRS_fMRI,5,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,211,0.7992424242424242
+channel_NIRS_fMRI,5,brodmann_talairach,8,8 - Includes Frontal eye fields,53,0.20075757575757575
+channel_NIRS_fMRI,6,aal,1,Precentral_L,266,0.9743589743589743
+channel_NIRS_fMRI,6,aal,57,Postcentral_L,7,0.02564102564102564
+channel_NIRS_fMRI,6,brodmann_mricro,4,4 - Primary Motor Cortex,143,0.5238095238095238
+channel_NIRS_fMRI,6,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,130,0.47619047619047616
+channel_NIRS_fMRI,6,lpba40,27,L precentral gyrus,168,0.6153846153846154
+channel_NIRS_fMRI,6,lpba40,41,L postcentral gyrus,105,0.38461538461538464
+channel_NIRS_fMRI,6,brodmann_talairach,3,3 - Primary Somatosensory Cortex,29,0.10622710622710622
+channel_NIRS_fMRI,6,brodmann_talairach,4,4 - Primary Motor Cortex,22,0.08058608058608059
+channel_NIRS_fMRI,6,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,222,0.8131868131868132
+channel_NIRS_fMRI,7,aal,57,Postcentral_L,167,0.5985663082437276
+channel_NIRS_fMRI,7,aal,59,Parietal_Sup_L,111,0.3978494623655914
+channel_NIRS_fMRI,7,aal,61,Parietal_Inf_L,1,0.0035842293906810036
+channel_NIRS_fMRI,7,brodmann_mricro,1,1 - Primary Somatosensory Cortex,76,0.2724014336917563
+channel_NIRS_fMRI,7,brodmann_mricro,2,2 - Primary Somatosensory Cortex,51,0.1827956989247312
+channel_NIRS_fMRI,7,brodmann_mricro,3,3 - Primary Somatosensory Cortex,67,0.24014336917562723
+channel_NIRS_fMRI,7,brodmann_mricro,4,4 - Primary Motor Cortex,16,0.05734767025089606
+channel_NIRS_fMRI,7,brodmann_mricro,7,7 - Somatosensory Association Cortex,60,0.21505376344086022
+channel_NIRS_fMRI,7,brodmann_mricro,40,40 - Supramarginal gyrus part of Wernicke's area,9,0.03225806451612903
+channel_NIRS_fMRI,7,lpba40,41,L postcentral gyrus,48,0.17204301075268819
+channel_NIRS_fMRI,7,lpba40,43,L superior parietal gyrus,231,0.8279569892473119
+channel_NIRS_fMRI,7,brodmann_talairach,1,1 - Primary Somatosensory Cortex,31,0.1111111111111111
+channel_NIRS_fMRI,7,brodmann_talairach,2,2 - Primary Somatosensory Cortex,97,0.34767025089605735
+channel_NIRS_fMRI,7,brodmann_talairach,3,3 - Primary Somatosensory Cortex,23,0.08243727598566308
+channel_NIRS_fMRI,7,brodmann_talairach,5,5 - Somatosensory Association Cortex,122,0.43727598566308246
+channel_NIRS_fMRI,7,brodmann_talairach,7,7 - Somatosensory Association Cortex,5,0.017921146953405017
+channel_NIRS_fMRI,7,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,1,0.0035842293906810036
+channel_NIRS_fMRI,8,aal,7,Frontal_Mid_L,232,1.0
+channel_NIRS_fMRI,8,brodmann_mricro,8,8 - Includes Frontal eye fields,32,0.13793103448275862
+channel_NIRS_fMRI,8,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,200,0.8620689655172413
+channel_NIRS_fMRI,8,lpba40,21,L superior frontal gyrus,1,0.004310344827586207
+channel_NIRS_fMRI,8,lpba40,23,L middle frontal gyrus,231,0.9956896551724138
+channel_NIRS_fMRI,8,brodmann_talairach,8,8 - Includes Frontal eye fields,231,0.9956896551724138
+channel_NIRS_fMRI,8,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,1,0.004310344827586207
+channel_NIRS_fMRI,9,aal,1,Precentral_L,197,0.8008130081300813
+channel_NIRS_fMRI,9,aal,7,Frontal_Mid_L,39,0.15853658536585366
+channel_NIRS_fMRI,9,aal,57,Postcentral_L,10,0.04065040650406504
+channel_NIRS_fMRI,9,brodmann_mricro,4,4 - Primary Motor Cortex,6,0.024390243902439025
+channel_NIRS_fMRI,9,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,240,0.975609756097561
+channel_NIRS_fMRI,9,lpba40,23,L middle frontal gyrus,98,0.3983739837398374
+channel_NIRS_fMRI,9,lpba40,27,L precentral gyrus,148,0.6016260162601627
+channel_NIRS_fMRI,9,brodmann_talairach,4,4 - Primary Motor Cortex,3,0.012195121951219513
+channel_NIRS_fMRI,9,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,243,0.9878048780487805
+channel_NIRS_fMRI,10,aal,1,Precentral_L,25,0.09578544061302682
+channel_NIRS_fMRI,10,aal,57,Postcentral_L,236,0.9042145593869731
+channel_NIRS_fMRI,10,brodmann_mricro,1,1 - Primary Somatosensory Cortex,77,0.2950191570881226
+channel_NIRS_fMRI,10,brodmann_mricro,2,2 - Primary Somatosensory Cortex,5,0.019157088122605363
+channel_NIRS_fMRI,10,brodmann_mricro,3,3 - Primary Somatosensory Cortex,128,0.4904214559386973
+channel_NIRS_fMRI,10,brodmann_mricro,4,4 - Primary Motor Cortex,51,0.19540229885057472
+channel_NIRS_fMRI,10,lpba40,41,L postcentral gyrus,223,0.8544061302681992
+channel_NIRS_fMRI,10,lpba40,43,L superior parietal gyrus,22,0.0842911877394636
+channel_NIRS_fMRI,10,lpba40,45,L supramarginal gyrus,16,0.06130268199233716
+channel_NIRS_fMRI,10,brodmann_talairach,1,1 - Primary Somatosensory Cortex,80,0.3065134099616858
+channel_NIRS_fMRI,10,brodmann_talairach,2,2 - Primary Somatosensory Cortex,55,0.210727969348659
+channel_NIRS_fMRI,10,brodmann_talairach,3,3 - Primary Somatosensory Cortex,101,0.38697318007662834
+channel_NIRS_fMRI,10,brodmann_talairach,4,4 - Primary Motor Cortex,1,0.0038314176245210726
+channel_NIRS_fMRI,10,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,3,0.011494252873563218
+channel_NIRS_fMRI,10,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,21,0.08045977011494253
+channel_NIRS_fMRI,11,aal,7,Frontal_Mid_L,223,0.9780701754385965
+channel_NIRS_fMRI,11,aal,13,Frontal_Inf_Tri_L,5,0.021929824561403508
+channel_NIRS_fMRI,11,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,14,0.06140350877192982
+channel_NIRS_fMRI,11,brodmann_mricro,45,45 - pars triangularis Broca's area,110,0.4824561403508772
+channel_NIRS_fMRI,11,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,104,0.45614035087719296
+channel_NIRS_fMRI,11,lpba40,23,L middle frontal gyrus,228,1.0
+channel_NIRS_fMRI,11,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,104,0.45614035087719296
+channel_NIRS_fMRI,11,brodmann_talairach,10,10 - Frontopolar area,11,0.04824561403508772
+channel_NIRS_fMRI,11,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,113,0.4956140350877193
+channel_NIRS_fMRI,12,aal,1,Precentral_L,112,0.42748091603053434
+channel_NIRS_fMRI,12,aal,7,Frontal_Mid_L,150,0.5725190839694656
+channel_NIRS_fMRI,12,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,93,0.3549618320610687
+channel_NIRS_fMRI,12,brodmann_mricro,9,9 - Dorsolateral prefrontal cortex,115,0.4389312977099237
+channel_NIRS_fMRI,12,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",54,0.20610687022900764
+channel_NIRS_fMRI,12,lpba40,23,L middle frontal gyrus,201,0.767175572519084
+channel_NIRS_fMRI,12,lpba40,27,L precentral gyrus,61,0.23282442748091603
+channel_NIRS_fMRI,12,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,82,0.31297709923664124
+channel_NIRS_fMRI,12,brodmann_talairach,8,8 - Includes Frontal eye fields,134,0.5114503816793893
+channel_NIRS_fMRI,12,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,46,0.17557251908396945
+channel_NIRS_fMRI,13,aal,57,Postcentral_L,180,0.7003891050583657
+channel_NIRS_fMRI,13,aal,61,Parietal_Inf_L,56,0.2178988326848249
+channel_NIRS_fMRI,13,aal,63,SupraMarginal_L,21,0.08171206225680934
+channel_NIRS_fMRI,13,brodmann_mricro,1,1 - Primary Somatosensory Cortex,27,0.10505836575875487
+channel_NIRS_fMRI,13,brodmann_mricro,2,2 - Primary Somatosensory Cortex,1,0.0038910505836575876
+channel_NIRS_fMRI,13,brodmann_mricro,3,3 - Primary Somatosensory Cortex,146,0.5680933852140078
+channel_NIRS_fMRI,13,brodmann_mricro,4,4 - Primary Motor Cortex,71,0.27626459143968873
+channel_NIRS_fMRI,13,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,12,0.04669260700389105
+channel_NIRS_fMRI,13,lpba40,27,L precentral gyrus,2,0.007782101167315175
+channel_NIRS_fMRI,13,lpba40,41,L postcentral gyrus,208,0.8093385214007782
+channel_NIRS_fMRI,13,lpba40,45,L supramarginal gyrus,47,0.1828793774319066
+channel_NIRS_fMRI,13,brodmann_talairach,1,1 - Primary Somatosensory Cortex,48,0.1867704280155642
+channel_NIRS_fMRI,13,brodmann_talairach,2,2 - Primary Somatosensory Cortex,64,0.2490272373540856
+channel_NIRS_fMRI,13,brodmann_talairach,3,3 - Primary Somatosensory Cortex,80,0.311284046692607
+channel_NIRS_fMRI,13,brodmann_talairach,4,4 - Primary Motor Cortex,24,0.0933852140077821
+channel_NIRS_fMRI,13,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,41,0.15953307392996108
+channel_NIRS_fMRI,14,aal,61,Parietal_Inf_L,259,1.0
+channel_NIRS_fMRI,14,brodmann_mricro,2,2 - Primary Somatosensory Cortex,2,0.007722007722007722
+channel_NIRS_fMRI,14,brodmann_mricro,40,40 - Supramarginal gyrus part of Wernicke's area,257,0.9922779922779923
+channel_NIRS_fMRI,14,lpba40,43,L superior parietal gyrus,3,0.011583011583011582
+channel_NIRS_fMRI,14,lpba40,45,L supramarginal gyrus,160,0.6177606177606177
+channel_NIRS_fMRI,14,lpba40,47,L angular gyrus,96,0.37065637065637064
+channel_NIRS_fMRI,14,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,259,1.0
+channel_NIRS_fMRI,15,aal,7,Frontal_Mid_L,27,0.09375
+channel_NIRS_fMRI,15,aal,11,Frontal_Inf_Oper_L,26,0.09027777777777778
+channel_NIRS_fMRI,15,aal,13,Frontal_Inf_Tri_L,235,0.8159722222222222
+channel_NIRS_fMRI,15,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",100,0.3472222222222222
+channel_NIRS_fMRI,15,brodmann_mricro,45,45 - pars triangularis Broca's area,188,0.6527777777777778
+channel_NIRS_fMRI,15,lpba40,23,L middle frontal gyrus,142,0.4930555555555556
+channel_NIRS_fMRI,15,lpba40,25,L inferior frontal gyrus,146,0.5069444444444444
+channel_NIRS_fMRI,15,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,79,0.2743055555555556
+channel_NIRS_fMRI,15,brodmann_talairach,45,45 - pars triangularis Broca's area,73,0.2534722222222222
+channel_NIRS_fMRI,15,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,136,0.4722222222222222
+channel_NIRS_fMRI,16,aal,1,Precentral_L,40,0.13793103448275862
+channel_NIRS_fMRI,16,aal,57,Postcentral_L,250,0.8620689655172413
+channel_NIRS_fMRI,16,brodmann_mricro,1,1 - Primary Somatosensory Cortex,25,0.08620689655172414
+channel_NIRS_fMRI,16,brodmann_mricro,3,3 - Primary Somatosensory Cortex,35,0.1206896551724138
+channel_NIRS_fMRI,16,brodmann_mricro,4,4 - Primary Motor Cortex,76,0.2620689655172414
+channel_NIRS_fMRI,16,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,49,0.16896551724137931
+channel_NIRS_fMRI,16,brodmann_mricro,43,43 - Subcentral area,105,0.3620689655172414
+channel_NIRS_fMRI,16,lpba40,27,L precentral gyrus,99,0.3413793103448276
+channel_NIRS_fMRI,16,lpba40,41,L postcentral gyrus,186,0.6413793103448275
+channel_NIRS_fMRI,16,lpba40,45,L supramarginal gyrus,5,0.017241379310344827
+channel_NIRS_fMRI,16,brodmann_talairach,4,4 - Primary Motor Cortex,9,0.03103448275862069
+channel_NIRS_fMRI,16,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,281,0.9689655172413794
+channel_NIRS_fMRI,17,aal,61,Parietal_Inf_L,95,0.32094594594594594
+channel_NIRS_fMRI,17,aal,63,SupraMarginal_L,201,0.6790540540540541
+channel_NIRS_fMRI,17,brodmann_mricro,1,1 - Primary Somatosensory Cortex,1,0.0033783783783783786
+channel_NIRS_fMRI,17,brodmann_mricro,2,2 - Primary Somatosensory Cortex,75,0.2533783783783784
+channel_NIRS_fMRI,17,brodmann_mricro,40,40 - Supramarginal gyrus part of Wernicke's area,220,0.7432432432432432
+channel_NIRS_fMRI,17,lpba40,45,L supramarginal gyrus,296,1.0
+channel_NIRS_fMRI,17,brodmann_talairach,1,1 - Primary Somatosensory Cortex,18,0.060810810810810814
+channel_NIRS_fMRI,17,brodmann_talairach,2,2 - Primary Somatosensory Cortex,36,0.12162162162162163
+channel_NIRS_fMRI,17,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,242,0.8175675675675675
+channel_NIRS_fMRI,18,aal,13,Frontal_Inf_Tri_L,255,0.8388157894736842
+channel_NIRS_fMRI,18,aal,15,Frontal_Inf_Orb_L,49,0.1611842105263158
+channel_NIRS_fMRI,18,brodmann_mricro,45,45 - pars triangularis Broca's area,257,0.8453947368421053
+channel_NIRS_fMRI,18,brodmann_mricro,46,46 - Dorsolateral prefrontal cortex,47,0.15460526315789475
+channel_NIRS_fMRI,18,lpba40,25,L inferior frontal gyrus,304,1.0
+channel_NIRS_fMRI,18,brodmann_talairach,10,10 - Frontopolar area,21,0.06907894736842106
+channel_NIRS_fMRI,18,brodmann_talairach,45,45 - pars triangularis Broca's area,78,0.2565789473684211
+channel_NIRS_fMRI,18,brodmann_talairach,46,46 - Dorsolateral prefrontal cortex,89,0.29276315789473684
+channel_NIRS_fMRI,18,brodmann_talairach,47,47 - Inferior prefrontal gyrus,116,0.3815789473684211
+channel_NIRS_fMRI,19,aal,1,Precentral_L,62,0.20261437908496732
+channel_NIRS_fMRI,19,aal,11,Frontal_Inf_Oper_L,124,0.40522875816993464
+channel_NIRS_fMRI,19,aal,17,Rolandic_Oper_L,10,0.032679738562091505
+channel_NIRS_fMRI,19,aal,57,Postcentral_L,110,0.35947712418300654
+channel_NIRS_fMRI,19,brodmann_mricro,6,6 - Pre-Motor and Supplementary Motor Cortex,187,0.6111111111111112
+channel_NIRS_fMRI,19,brodmann_mricro,43,43 - Subcentral area,86,0.28104575163398693
+channel_NIRS_fMRI,19,brodmann_mricro,44,"44 - pars opercularis, part of Broca's area",30,0.09803921568627451
+channel_NIRS_fMRI,19,brodmann_mricro,48,48 - Retrosubicular area,3,0.00980392156862745
+channel_NIRS_fMRI,19,lpba40,25,L inferior frontal gyrus,27,0.08823529411764706
+channel_NIRS_fMRI,19,lpba40,27,L precentral gyrus,254,0.8300653594771242
+channel_NIRS_fMRI,19,lpba40,41,L postcentral gyrus,25,0.08169934640522876
+channel_NIRS_fMRI,19,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,155,0.5065359477124183
+channel_NIRS_fMRI,19,brodmann_talairach,9,9 - Dorsolateral prefrontal cortex,43,0.14052287581699346
+channel_NIRS_fMRI,19,brodmann_talairach,44,"44 - pars opercularis, part of Broca's area",78,0.2549019607843137
+channel_NIRS_fMRI,19,brodmann_talairach,45,45 - pars triangularis Broca's area,30,0.09803921568627451
+channel_NIRS_fMRI,20,aal,57,Postcentral_L,90,0.2786377708978328
+channel_NIRS_fMRI,20,aal,63,SupraMarginal_L,233,0.7213622291021672
+channel_NIRS_fMRI,20,brodmann_mricro,1,1 - Primary Somatosensory Cortex,3,0.009287925696594427
+channel_NIRS_fMRI,20,brodmann_mricro,2,2 - Primary Somatosensory Cortex,233,0.7213622291021672
+channel_NIRS_fMRI,20,brodmann_mricro,22,22 - Superior Temporal Gyrus,22,0.06811145510835913
+channel_NIRS_fMRI,20,brodmann_mricro,42,42 - Primary and Auditory Association Cortex,3,0.009287925696594427
+channel_NIRS_fMRI,20,brodmann_mricro,43,43 - Subcentral area,25,0.07739938080495357
+channel_NIRS_fMRI,20,brodmann_mricro,48,48 - Retrosubicular area,37,0.11455108359133127
+channel_NIRS_fMRI,20,lpba40,41,L postcentral gyrus,56,0.17337461300309598
+channel_NIRS_fMRI,20,lpba40,45,L supramarginal gyrus,240,0.7430340557275542
+channel_NIRS_fMRI,20,lpba40,81,L superior temporal gyrus,27,0.08359133126934984
+channel_NIRS_fMRI,20,brodmann_talairach,1,1 - Primary Somatosensory Cortex,58,0.17956656346749225
+channel_NIRS_fMRI,20,brodmann_talairach,2,2 - Primary Somatosensory Cortex,79,0.24458204334365324
+channel_NIRS_fMRI,20,brodmann_talairach,3,3 - Primary Somatosensory Cortex,18,0.05572755417956656
+channel_NIRS_fMRI,20,brodmann_talairach,6,6 - Pre-Motor and Supplementary Motor Cortex,3,0.009287925696594427
+channel_NIRS_fMRI,20,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,132,0.4086687306501548
+channel_NIRS_fMRI,20,brodmann_talairach,42,42 - Primary and Auditory Association Cortex,6,0.018575851393188854
+channel_NIRS_fMRI,20,brodmann_talairach,43,43 - Subcentral area,27,0.08359133126934984
+channel_NIRS_fMRI,21,aal,63,SupraMarginal_L,156,0.527027027027027
+channel_NIRS_fMRI,21,aal,65,Angular_L,85,0.28716216216216217
+channel_NIRS_fMRI,21,aal,81,Temporal_Sup_L,34,0.11486486486486487
+channel_NIRS_fMRI,21,aal,85,Temporal_Mid_L,21,0.07094594594594594
+channel_NIRS_fMRI,21,brodmann_mricro,21,21 - Middle Temporal gyrus,9,0.030405405405405407
+channel_NIRS_fMRI,21,brodmann_mricro,22,22 - Superior Temporal Gyrus,148,0.5
+channel_NIRS_fMRI,21,brodmann_mricro,39,"39 - Angular gyrus, part of Wernicke's area",57,0.19256756756756757
+channel_NIRS_fMRI,21,brodmann_mricro,40,40 - Supramarginal gyrus part of Wernicke's area,67,0.22635135135135134
+channel_NIRS_fMRI,21,brodmann_mricro,48,48 - Retrosubicular area,15,0.05067567567567568
+channel_NIRS_fMRI,21,lpba40,45,L supramarginal gyrus,96,0.32432432432432434
+channel_NIRS_fMRI,21,lpba40,47,L angular gyrus,178,0.6013513513513513
+channel_NIRS_fMRI,21,lpba40,81,L superior temporal gyrus,22,0.07432432432432433
+channel_NIRS_fMRI,21,brodmann_talairach,22,22 - Superior Temporal Gyrus,44,0.14864864864864866
+channel_NIRS_fMRI,21,brodmann_talairach,39,"39 - Angular gyrus, part of Wernicke's area",63,0.21283783783783783
+channel_NIRS_fMRI,21,brodmann_talairach,40,40 - Supramarginal gyrus part of Wernicke's area,189,0.6385135135135135
+channel_NIRS_fMRI,22,aal,11,Frontal_Inf_Oper_L,17,0.056291390728476824
+channel_NIRS_fMRI,22,aal,13,Frontal_Inf_Tri_L,146,0.48344370860927155
+channel_NIRS_fMRI,22,aal,15,Frontal_Inf_Orb_L,76,0.25165562913907286
+channel_NIRS_fMRI,22,aal,17,Rolandic_Oper_L,2,0.006622516556291391
+channel_NIRS_fMRI,22,aal,83,Temporal_Pole_Sup_L,61,0.20198675496688742
+channel_NIRS_fMRI,22,brodmann_mricro,38,38 - Temporopolar area,168,0.5562913907284768
+channel_NIRS_fMRI,22,brodmann_mricro,45,45 - pars triangularis Broca's area,59,0.19536423841059603
+channel_NIRS_fMRI,22,brodmann_mricro,48,48 - Retrosubicular area,75,0.24834437086092714
+channel_NIRS_fMRI,22,lpba40,25,L inferior frontal gyrus,217,0.7185430463576159
+channel_NIRS_fMRI,22,lpba40,27,L precentral gyrus,2,0.006622516556291391
+channel_NIRS_fMRI,22,lpba40,31,L lateral orbitofrontal gyrus,13,0.04304635761589404
+channel_NIRS_fMRI,22,lpba40,81,L superior temporal gyrus,70,0.23178807947019867
+channel_NIRS_fMRI,22,brodmann_talairach,22,22 - Superior Temporal Gyrus,36,0.11920529801324503
+channel_NIRS_fMRI,22,brodmann_talairach,38,38 - Temporopolar area,31,0.10264900662251655
+channel_NIRS_fMRI,22,brodmann_talairach,45,45 - pars triangularis Broca's area,65,0.2152317880794702
+channel_NIRS_fMRI,22,brodmann_talairach,47,47 - Inferior prefrontal gyrus,170,0.5629139072847682
+channel_NIRS_fMRI,23,aal,17,Rolandic_Oper_L,6,0.018867924528301886
+channel_NIRS_fMRI,23,aal,57,Postcentral_L,15,0.04716981132075472
+channel_NIRS_fMRI,23,aal,79,Heschl_L,8,0.025157232704402517
+channel_NIRS_fMRI,23,aal,81,Temporal_Sup_L,160,0.5031446540880503
+channel_NIRS_fMRI,23,aal,85,Temporal_Mid_L,129,0.4056603773584906
+channel_NIRS_fMRI,23,brodmann_mricro,21,21 - Middle Temporal gyrus,78,0.24528301886792453
+channel_NIRS_fMRI,23,brodmann_mricro,22,22 - Superior Temporal Gyrus,221,0.6949685534591195
+channel_NIRS_fMRI,23,brodmann_mricro,48,48 - Retrosubicular area,19,0.059748427672955975
+channel_NIRS_fMRI,23,lpba40,41,L postcentral gyrus,54,0.16981132075471697
+channel_NIRS_fMRI,23,lpba40,81,L superior temporal gyrus,208,0.6540880503144654
+channel_NIRS_fMRI,23,lpba40,83,L middle temporal gyrus,56,0.1761006289308176
+channel_NIRS_fMRI,23,brodmann_talairach,21,21 - Middle Temporal gyrus,74,0.23270440251572327
+channel_NIRS_fMRI,23,brodmann_talairach,22,22 - Superior Temporal Gyrus,143,0.449685534591195
+channel_NIRS_fMRI,23,brodmann_talairach,42,42 - Primary and Auditory Association Cortex,101,0.31761006289308175
+channel_NIRS_fMRI,24,aal,81,Temporal_Sup_L,99,0.3103448275862069
+channel_NIRS_fMRI,24,aal,85,Temporal_Mid_L,220,0.6896551724137931
+channel_NIRS_fMRI,24,brodmann_mricro,21,21 - Middle Temporal gyrus,127,0.3981191222570533
+channel_NIRS_fMRI,24,brodmann_mricro,22,22 - Superior Temporal Gyrus,189,0.5924764890282131
+channel_NIRS_fMRI,24,brodmann_mricro,37,37 - Fusiform gyrus,3,0.009404388714733543
+channel_NIRS_fMRI,24,lpba40,81,L superior temporal gyrus,139,0.43573667711598746
+channel_NIRS_fMRI,24,lpba40,83,L middle temporal gyrus,180,0.5642633228840125
+channel_NIRS_fMRI,24,brodmann_talairach,21,21 - Middle Temporal gyrus,73,0.22884012539184953
+channel_NIRS_fMRI,24,brodmann_talairach,22,22 - Superior Temporal Gyrus,246,0.7711598746081505

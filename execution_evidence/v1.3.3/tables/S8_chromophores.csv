@@ -1,0 +1,17 @@
+arm,task,contrast,chromophore,n_runs,n_participants,mean_M,sd_M,median_M
+adjusted,covert,Covert_Left_minus_Covert_Right_beta,hbo,56,28,-1.3277796552207472e-09,1.5418354627641938e-08,4.370599927480705e-11
+adjusted,covert,Covert_Left_minus_Covert_Right_beta,hbr,56,28,-1.8322751714565943e-09,7.0163411196653416e-09,-3.6471421631941417e-10
+adjusted,longvisualorient,overtorient_Left_minus_overtorient_Right_beta,hbo,24,8,-2.3251704865623446e-09,1.1013602198831504e-08,-2.4814029780554053e-09
+adjusted,longvisualorient,overtorient_Left_minus_overtorient_Right_beta,hbr,24,8,1.2335619948740058e-09,7.119678999767263e-09,6.860528754849332e-10
+adjusted,overt,Overt_Left_minus_Overt_Right_beta,hbo,53,27,-4.446961017092447e-09,1.2580511704701392e-08,-7.477779181940248e-09
+adjusted,overt,Overt_Left_minus_Overt_Right_beta,hbr,53,27,-1.4515916498492814e-10,6.223169513036048e-09,-1.6793375390059296e-09
+adjusted,videoattend,Overtcontrol_Left_minus_Overtcontrol_Right_beta,hbo,24,8,5.480988400613523e-09,1.2523665447835439e-08,8.389515530735038e-09
+adjusted,videoattend,Overtcontrol_Left_minus_Overtcontrol_Right_beta,hbr,24,8,2.0981833781542627e-09,4.805967128130699e-09,2.79204382228794e-09
+adjusted,visualorient,Control_Left_minus_Control_Right_beta,hbo,26,26,4.931281797637601e-09,2.056806943220644e-08,6.31058269428198e-09
+adjusted,visualorient,Control_Left_minus_Control_Right_beta,hbr,26,26,-1.2147233373065613e-09,2.0168018669562946e-08,-7.033734202315398e-10
+initial,covert,Covert_Left_minus_Covert_Right_beta,hbo,22,11,6.3093305229897356e-09,1.4778493021167572e-08,2.2369225027912066e-09
+initial,covert,Covert_Left_minus_Covert_Right_beta,hbr,22,11,-4.076688552150186e-09,8.806636251283696e-09,-1.730441661641623e-10
+initial,overt,Overt_Left_minus_Overt_Right_beta,hbo,22,11,-9.45971159668787e-09,1.1868349213716175e-08,-9.782100017810228e-09
+initial,overt,Overt_Left_minus_Overt_Right_beta,hbr,22,11,1.3366595346560437e-09,6.628590159448203e-09,-1.2675774890460797e-09
+initial,visualorient,Control_Left_minus_Control_Right_beta,hbo,11,11,2.3300633300891257e-09,2.3135044826769467e-08,3.8503834728842084e-09
+initial,visualorient,Control_Left_minus_Control_Right_beta,hbr,11,11,-4.5870514918640926e-10,1.9767581104623436e-08,1.1632827256620005e-09

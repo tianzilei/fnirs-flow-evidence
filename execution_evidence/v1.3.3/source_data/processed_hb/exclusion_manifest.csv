@@ -1,0 +1,1 @@
+subject_id,session_id,fnirs_record_id,record_pair_id,stage,scope_type,scope_id,model_id,channel,chromophore,actual_channel_count,expected_channel_count,probe_role,status,reason_code,message,observed_value,threshold,policy_id,source_artifact

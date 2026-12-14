@@ -1,0 +1,123 @@
+{
+  "dataset": "ds007738-download",
+  "created_at": "2026-12-13T07:26:14.013865+00:00",
+  "total_runs": 223,
+  "processed_results": 223,
+  "status_counts": {
+    "completed": 183,
+    "data_invalid": 1,
+    "preprocessed_no_glm": 27,
+    "qc_failed": 12
+  },
+  "task_status_counts": {
+    "covert": {
+      "completed": 56,
+      "qc_failed": 4
+    },
+    "longvisualorient": {
+      "completed": 24
+    },
+    "overt": {
+      "completed": 53,
+      "qc_failed": 4,
+      "preprocessed_no_glm": 3
+    },
+    "resting": {
+      "preprocessed_no_glm": 22,
+      "qc_failed": 2
+    },
+    "videoattend": {
+      "completed": 24
+    },
+    "visualorient": {
+      "completed": 26,
+      "qc_failed": 2,
+      "preprocessed_no_glm": 2,
+      "data_invalid": 1
+    }
+  },
+  "qc": {
+    "sci_threshold": 0.8,
+    "min_sci_pass_rate": 0.5,
+    "mean_sci_pass_rate": 0.7313027313027315,
+    "std_sci_pass_rate": 0.13677043992584798
+  },
+  "contrast_summary": {
+    "Control_Left_minus_Control_Right_beta": {
+      "n_runs": 26,
+      "mean_of_run_means": 1.8582792301655203e-09,
+      "std_of_run_means": 1.557944803816591e-08
+    },
+    "Covert_Left_minus_Covert_Right_beta": {
+      "n_runs": 56,
+      "mean_of_run_means": -1.5800274133386705e-09,
+      "std_of_run_means": 1.1140703388567952e-08
+    },
+    "Overt_Left_minus_Overt_Right_beta": {
+      "n_runs": 53,
+      "mean_of_run_means": -2.2122253952131526e-09,
+      "std_of_run_means": 9.437862333955085e-09
+    },
+    "Overtcontrol_Left_minus_Overtcontrol_Right_beta": {
+      "n_runs": 24,
+      "mean_of_run_means": 3.7895858893838936e-09,
+      "std_of_run_means": 1.0978561896516575e-08
+    },
+    "overtorient_Left_minus_overtorient_Right_beta": {
+      "n_runs": 24,
+      "mean_of_run_means": -5.45804245844169e-10,
+      "std_of_run_means": 1.1395636911955291e-08
+    }
+  },
+  "invalid_runs": [
+    {
+      "run_id": "sub-24_task-visualorient_run-01",
+      "relative_path": "sub-24/nirs/sub-24_task-visualorient_run-01_nirs.snirf",
+      "message": "SNIRF file could not be read because required metadata are malformed or missing.",
+      "snirf_validation": {
+        "reader_error": "iteration over a 0-d array",
+        "missing_groups": [
+          "/nirs/probe"
+        ],
+        "measurement_list_count": 795,
+        "scalar_wavelength_actual_count": 795,
+        "classification_reason": "SNIRF metadata are structurally incomplete for the MNE SNIRF reader."
+      }
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "27 runs were preprocessed but had no usable task events",
+      "1 source runs are structurally invalid"
+    ],
+    "report_counts": {
+      "import": 222,
+      "od": 222,
+      "qc": 222,
+      "motion": 210,
+      "filter": 210,
+      "hb": 210,
+      "design": 183,
+      "glm": 183
+    },
+    "expected_report_counts": {
+      "import": 222,
+      "od": 222,
+      "qc": 222,
+      "motion": 210,
+      "filter": 210,
+      "hb": 210,
+      "design": 183,
+      "glm": 183
+    },
+    "missing_source_runs": [],
+    "noncanonical_contrast_runs": [],
+    "missing_channel_csv_runs": []
+  },
+  "analysis_version": "2.1",
+  "run_results_dir": "adjusted/derivatives/run_results",
+  "channel_results_dir": "adjusted/derivatives/channel_results",
+  "elapsed_seconds": 251.14
+}

@@ -1,0 +1,7 @@
+scenario,name,required,optional,description
+task,Task-Based fNIRS,10,8,Block/event/mixed design task activation analysis
+resting_state,Resting-State fNIRS,6,9,Functional connectivity analysis during rest
+real_world,Real-World/Naturalistic fNIRS,6,3,"fNIRS during naturalistic behavior, walking, or free movement"
+hyperscanning,Hyperscanning fNIRS,6,4,Simultaneous fNIRS recording from multiple participants
+machine_learning,Machine Learning fNIRS,7,10,ML-based classification or regression on fNIRS features
+multi_site,Multi-Site fNIRS,13,5,Multi-site fNIRS study with site effect harmonization

@@ -1,0 +1,1111 @@
+{
+  "model760": {
+    "atom_id": "model760",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "4a718cbbb5ab1868fe0f3338c123108cb3bb5c32230639de6295188623b2f1b4",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": []
+    },
+    "operation": "dot_adjoint_sensitivity",
+    "parameter_sources": {
+      "observations": "flow_config",
+      "voxel_volume_mm3": "flow_config"
+    },
+    "result": {
+      "brain_mask": [
+        true,
+        true,
+        true
+      ],
+      "channel_names": [
+        "S1_D1 760",
+        "S2_D2 760",
+        "S3_D3 760"
+      ],
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sensitivity_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "wavelength_nm": 760.0
+    },
+    "run_id": "example",
+    "template_definition_sha256": "e450738df11fefa03114415bf18bc9fa71c6cb57f11577b908e8b84929ec20b2",
+    "template_id": "atom_dot_adjoint_sensitivity"
+  },
+  "model850": {
+    "atom_id": "model850",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "103135b343ff2851666ecee6349009af4fe439e006c70b39796dcc9e24aecf30",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": []
+    },
+    "operation": "dot_adjoint_sensitivity",
+    "parameter_sources": {
+      "observations": "flow_config",
+      "voxel_volume_mm3": "flow_config"
+    },
+    "result": {
+      "brain_mask": [
+        true,
+        true,
+        true
+      ],
+      "channel_names": [
+        "S1_D1 850",
+        "S2_D2 850",
+        "S3_D3 850"
+      ],
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sensitivity_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "wavelength_nm": 850.0
+    },
+    "run_id": "example",
+    "template_definition_sha256": "e450738df11fefa03114415bf18bc9fa71c6cb57f11577b908e8b84929ec20b2",
+    "template_id": "atom_dot_adjoint_sensitivity"
+  },
+  "coverage760": {
+    "atom_id": "coverage760",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "14b65d545d140fef34429c77be1476e56ccdd6740c1a8b83ac518ea33f126d48",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-model760-60eb87bc30d45c78edb95181d6d6546c5bf43809287a8c4bc4009ba161e0b19c",
+          "sha256": "60eb87bc30d45c78edb95181d6d6546c5bf43809287a8c4bc4009ba161e0b19c",
+          "uri": "project://outputs/derivatives/scientific/example/60eb87bc30d45c78_result.json"
+        }
+      ]
+    },
+    "operation": "cortical_reachability",
+    "parameter_sources": {
+      "minimum_sensitivity_mm": "flow_config",
+      "observations": "flow_config"
+    },
+    "result": {
+      "brain_mask": [
+        true,
+        true,
+        true
+      ],
+      "channel_names": [
+        "S1_D1 760",
+        "S2_D2 760",
+        "S3_D3 760"
+      ],
+      "covered": [
+        true,
+        true,
+        true
+      ],
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sensitivity_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "summed_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wavelength_nm": 760.0
+    },
+    "run_id": "example",
+    "template_definition_sha256": "602b418a74627adc6c337fab35aaa241f3314cad42c2646cfda5f9fadba8594b",
+    "template_id": "atom_cortical_reachability"
+  },
+  "coverage850": {
+    "atom_id": "coverage850",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "14b65d545d140fef34429c77be1476e56ccdd6740c1a8b83ac518ea33f126d48",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-model850-5ba4c901593195b31f7c1119794825d30d3ee0a28339670028d61f10b9409e29",
+          "sha256": "5ba4c901593195b31f7c1119794825d30d3ee0a28339670028d61f10b9409e29",
+          "uri": "project://outputs/derivatives/scientific/example/5ba4c901593195b3_result.json"
+        }
+      ]
+    },
+    "operation": "cortical_reachability",
+    "parameter_sources": {
+      "minimum_sensitivity_mm": "flow_config",
+      "observations": "flow_config"
+    },
+    "result": {
+      "brain_mask": [
+        true,
+        true,
+        true
+      ],
+      "channel_names": [
+        "S1_D1 850",
+        "S2_D2 850",
+        "S3_D3 850"
+      ],
+      "covered": [
+        true,
+        true,
+        true
+      ],
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sensitivity_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "summed_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wavelength_nm": 850.0
+    },
+    "run_id": "example",
+    "template_definition_sha256": "602b418a74627adc6c337fab35aaa241f3314cad42c2646cfda5f9fadba8594b",
+    "template_id": "atom_cortical_reachability"
+  },
+  "inverse760": {
+    "atom_id": "inverse760",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "899f38188fb4149ce88cb5838c9b28a73592f4a18b096e773678e487cc482663",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-coverage760-83f8ef8da5222f789c8b16d6bae6eb187574e1e869ea8388797b07adad5b0de5",
+          "sha256": "83f8ef8da5222f789c8b16d6bae6eb187574e1e869ea8388797b07adad5b0de5",
+          "uri": "project://outputs/derivatives/scientific/example/83f8ef8da5222f78_result.json"
+        }
+      ]
+    },
+    "operation": "dot_spatial_inverse",
+    "parameter_sources": {
+      "lambda1": "flow_config",
+      "lambda2_brain": "flow_config",
+      "lambda2_scalp": "flow_config"
+    },
+    "result": {
+      "brain_mask": [
+        true,
+        true,
+        true
+      ],
+      "channel_names": [
+        "S1_D1 760",
+        "S2_D2 760",
+        "S3_D3 760"
+      ],
+      "covered": [
+        true,
+        true,
+        true
+      ],
+      "inverse_per_mm": [
+        [
+          0.7999999999999997,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.7999999999999997,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.7999999999999997
+        ]
+      ],
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ridge": 0.22727272727272724,
+      "summed_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wavelength_nm": 760.0
+    },
+    "run_id": "example",
+    "template_definition_sha256": "4ae52f5ade2f295e748b171b43044e50cee9b716e417966d3a799771067eb1dc",
+    "template_id": "atom_dot_spatial_inverse"
+  },
+  "inverse850": {
+    "atom_id": "inverse850",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "899f38188fb4149ce88cb5838c9b28a73592f4a18b096e773678e487cc482663",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-coverage850-690fc682df0f5c36fc861b9fd7025ac97967bc4b50b697fda4d9b3059ab0e5a0",
+          "sha256": "690fc682df0f5c36fc861b9fd7025ac97967bc4b50b697fda4d9b3059ab0e5a0",
+          "uri": "project://outputs/derivatives/scientific/example/690fc682df0f5c36_result.json"
+        }
+      ]
+    },
+    "operation": "dot_spatial_inverse",
+    "parameter_sources": {
+      "lambda1": "flow_config",
+      "lambda2_brain": "flow_config",
+      "lambda2_scalp": "flow_config"
+    },
+    "result": {
+      "brain_mask": [
+        true,
+        true,
+        true
+      ],
+      "channel_names": [
+        "S1_D1 850",
+        "S2_D2 850",
+        "S3_D3 850"
+      ],
+      "covered": [
+        true,
+        true,
+        true
+      ],
+      "inverse_per_mm": [
+        [
+          0.7999999999999997,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.7999999999999997,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.7999999999999997
+        ]
+      ],
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ridge": 0.22727272727272724,
+      "summed_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wavelength_nm": 850.0
+    },
+    "run_id": "example",
+    "template_definition_sha256": "4ae52f5ade2f295e748b171b43044e50cee9b716e417966d3a799771067eb1dc",
+    "template_id": "atom_dot_spatial_inverse"
+  },
+  "image760": {
+    "atom_id": "image760",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "0fc20d72e00f3a1fe138f6964a3726e21d493eb6c3ec940cab57b70ea14f17c0",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-inverse760-b9aa9deb09b658acb70ee4553b5e30b1b0f80668eae7eb21edc03d71eab14e42",
+          "sha256": "b9aa9deb09b658acb70ee4553b5e30b1b0f80668eae7eb21edc03d71eab14e42",
+          "uri": "project://outputs/derivatives/scientific/example/b9aa9deb09b658ac_result.json"
+        }
+      ]
+    },
+    "operation": "dot_absorption_reconstruction",
+    "parameter_sources": {
+      "alignment_id": "flow_config",
+      "channel_names": "flow_config"
+    },
+    "result": {
+      "absorption_per_mm": [
+        [
+          0.027354213802547322,
+          1.087798032247969,
+          0.9797768628687455,
+          -0.40824566143013385,
+          -0.2383756088851576,
+          -0.42190735442674,
+          0.4557810860575679,
+          -0.04485155123649406,
+          0.5975084930052349,
+          -1.477859839179287,
+          1.253239019759616,
+          -0.07714572812449641,
+          0.5443027626193168,
+          -0.10925306718146216,
+          -0.3032788536598825,
+          0.37048812687806926,
+          0.6596108220240902,
+          -0.16202389655476115,
+          -0.12222894285615762,
+          0.5485588886474062
+        ],
+        [
+          0.2781204788124075,
+          0.19803659277027796,
+          0.8790502147315264,
+          -1.0276646230442756,
+          -0.529290344284438,
+          -0.6705335685725394,
+          -1.3872118769862807,
+          0.10114764415759693,
+          0.42224336999641904,
+          -0.5910320251806449,
+          1.1085176595969266,
+          0.657539469328348,
+          0.501901183068428,
+          0.3213656731527758,
+          0.7645356515589078,
+          -1.0655838716344814,
+          0.4911437265998913,
+          0.48222146682675815,
+          -1.4141748617143794,
+          0.27762408164350366
+        ],
+        [
+          -0.8053319479816567,
+          1.0057508907785144,
+          -1.009390394755656,
+          0.45355637258779896,
+          1.0414943969621513,
+          -1.2797354304411832,
+          -0.2420142723866098,
+          -1.047373454013039,
+          0.19524328642872038,
+          1.2115001045397233,
+          1.6188448233377575,
+          -1.4224915543068115,
+          -0.4599592045768479,
+          0.562836074664729,
+          1.2634981216745769,
+          0.33696851542263795,
+          -0.5969215980725673,
+          0.2377052077099507,
+          -0.013295360784666595,
+          -0.16299257791053545
+        ]
+      ],
+      "alignment_sha256": "8cae6731f4ca0f40a7bca65a72f3d454724c1457bb67a149ae7282ae5f134c0b",
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sample_grid": [
+        20,
+        10.0,
+        0,
+        "None"
+      ],
+      "source_indices": [
+        0,
+        1,
+        2
+      ],
+      "summed_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wavelength_nm": 760.0
+    },
+    "run_id": "example",
+    "template_definition_sha256": "fa38edd4a3cef67d3206ff9fa87ee325782e0de93f6616e828405b2ae36baa39",
+    "template_id": "atom_dot_absorption_reconstruction"
+  },
+  "image850": {
+    "atom_id": "image850",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "0fc20d72e00f3a1fe138f6964a3726e21d493eb6c3ec940cab57b70ea14f17c0",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-inverse850-5ed7a954f4e970b28613d50823b2ee833584ee2f4c47b6f1371ead5a824ab4a6",
+          "sha256": "5ed7a954f4e970b28613d50823b2ee833584ee2f4c47b6f1371ead5a824ab4a6",
+          "uri": "project://outputs/derivatives/scientific/example/5ed7a954f4e970b2_result.json"
+        }
+      ]
+    },
+    "operation": "dot_absorption_reconstruction",
+    "parameter_sources": {
+      "alignment_id": "flow_config",
+      "channel_names": "flow_config"
+    },
+    "result": {
+      "absorption_per_mm": [
+        [
+          -0.6962725135577367,
+          -1.211506802985116,
+          0.3159854901996239,
+          -0.5364526589503034,
+          -1.5362724720944223,
+          -0.6512429311562874,
+          -0.37407804711419745,
+          -0.9545619819458085,
+          -1.1939711072504267,
+          0.02931026155584406,
+          0.7177994053821978,
+          -0.1865056623683654,
+          -0.5948768236070756,
+          0.3079950469983265,
+          0.5737886457555069,
+          -0.24000847879078183,
+          0.43573424633671415,
+          0.8343003812663627,
+          -0.1655651489666591,
+          -0.6508124335852575
+        ],
+        [
+          -0.20033707736797465,
+          0.6252181568493592,
+          -0.35124975011013476,
+          -0.01459268611928026,
+          0.2742812138541243,
+          -0.701009350995366,
+          0.4788773185443073,
+          -0.08397055081893455,
+          0.39398609894339415,
+          -0.4174700050694301,
+          0.8689612346220138,
+          0.4841615827435792,
+          -0.14242001977546934,
+          0.5055657256748879,
+          1.0078041290868998,
+          1.4329404107983905,
+          -1.2588610963521751,
+          0.7065054492980154,
+          0.3720548068107049,
+          -0.07508862414907516
+        ],
+        [
+          -0.5875768788379361,
+          0.30980780475440434,
+          0.24630370109264885,
+          -0.07438730206108017,
+          -0.177350351760536,
+          -1.027933256431738,
+          -0.3889405337131465,
+          0.9651597370773135,
+          -0.15244660549282252,
+          -1.1517578534704997,
+          1.0675542455610527,
+          0.424212326786336,
+          1.686469622900242,
+          0.05000973551337596,
+          -0.3691076632413536,
+          -1.1581157590204367,
+          1.0590706960511032,
+          2.055609210392409,
+          -0.6567479497790998,
+          -0.5176701121793585
+        ]
+      ],
+      "alignment_sha256": "8cae6731f4ca0f40a7bca65a72f3d454724c1457bb67a149ae7282ae5f134c0b",
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sample_grid": [
+        20,
+        10.0,
+        0,
+        "None"
+      ],
+      "source_indices": [
+        0,
+        1,
+        2
+      ],
+      "summed_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wavelength_nm": 850.0
+    },
+    "run_id": "example",
+    "template_definition_sha256": "fa38edd4a3cef67d3206ff9fa87ee325782e0de93f6616e828405b2ae36baa39",
+    "template_id": "atom_dot_absorption_reconstruction"
+  },
+  "mix": {
+    "atom_id": "mix",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "727f46b3ac62bc075fa08cb2c4ff3b5c99f6e5a4ea5e554cf6b09657a27ac896",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-image760-f93a8e71e9d93451ac30acfced7f2a3c1127d6e7dcfd016f6cee61a18ff05fc8",
+          "sha256": "f93a8e71e9d93451ac30acfced7f2a3c1127d6e7dcfd016f6cee61a18ff05fc8",
+          "uri": "project://outputs/derivatives/scientific/example/f93a8e71e9d93451_result.json"
+        },
+        {
+          "artifact_id": "example-image850-b59f71d4cc3436bf25cbe6bcf014fe1d63ff1b0096df1d21411c234c93367b5e",
+          "sha256": "b59f71d4cc3436bf25cbe6bcf014fe1d63ff1b0096df1d21411c234c93367b5e",
+          "uri": "project://outputs/derivatives/scientific/example/b59f71d4cc3436bf_result.json"
+        }
+      ]
+    },
+    "operation": "dot_spectral_unmixing",
+    "parameter_sources": {
+      "extinction_per_mm_molar": "flow_config",
+      "wavelengths_nm": "flow_config"
+    },
+    "result": {
+      "alignment_sha256": "8cae6731f4ca0f40a7bca65a72f3d454724c1457bb67a149ae7282ae5f134c0b",
+      "hbo": [
+        [
+          -0.2839798481836041,
+          -0.7021623276436402,
+          -0.06956117649389953,
+          -0.13293193129409456,
+          -0.5668338670607374,
+          -0.17611570157716697,
+          -0.24078743605719255,
+          -0.3728544825310246,
+          -0.5970901415012176,
+          0.30729607245819496,
+          0.036471958200955945,
+          -0.05917311932244688,
+          -0.3468112819666936,
+          0.14504863223562303,
+          0.29017122903417925,
+          -0.17010101689192658,
+          0.04237153412986762,
+          0.36612493181749733,
+          -0.041780271015432115,
+          -0.37003675116358425
+        ],
+        [
+          -0.13575892670967132,
+          0.21047994418568808,
+          -0.31630994299035914,
+          0.19969585016114302,
+          0.21557055439853728,
+          -0.1462970266836385,
+          0.4689933028149791,
+          -0.05381774915909321,
+          0.07314576557807384,
+          -0.04878159699164306,
+          0.12588096192942022,
+          0.062156739231762084,
+          -0.15734824452387333,
+          0.13795315563939997,
+          0.25021452132297833,
+          0.7862929386462524,
+          -0.6017731838608482,
+          0.1861578863538545,
+          0.4316568950671578,
+          -0.08556026598833079
+        ],
+        [
+          -0.07396436193884307,
+          -0.07722705625394116,
+          0.3003995593881907,
+          -0.12046619534199185,
+          -0.27923902009664464,
+          -0.15522621648445856,
+          -0.10717335900793663,
+          0.5955385856335332,
+          -0.10002729948287306,
+          -0.7030031622961445,
+          0.10325273355686959,
+          0.4541832415758967,
+          0.7665796900754663,
+          -0.0925633207275954,
+          -0.4003426896314568,
+          -0.5306400066927022,
+          0.5430125980349547,
+          0.7747026426149733,
+          -0.26004010775470654,
+          -0.17446952928963633
+        ]
+      ],
+      "hbr": [
+        [
+          0.15566703099307572,
+          0.8949801799458045,
+          0.5246690196813225,
+          -0.13765686506801963,
+          0.1642291290877899,
+          -0.12289582642478653,
+          0.3482842610573802,
+          0.16400146564726528,
+          0.5972993172532263,
+          -0.8925779558187409,
+          0.6083835307793299,
+          -0.008986304401024764,
+          0.44555702229300514,
+          -0.1271508497085426,
+          -0.29672504134703087,
+          0.2702945718849979,
+          0.3086196439471113,
+          -0.26407441418612926,
+          -0.04022433592036275,
+          0.45929781990549523
+        ],
+        [
+          0.2069397027610394,
+          -0.00622167570770506,
+          0.5976800788609428,
+          -0.6136802366027093,
+          -0.3724304493414876,
+          -0.26211827094445045,
+          -0.9281025899006299,
+          0.07748269665834506,
+          0.1745488022091726,
+          -0.2711252140945009,
+          0.49131834883375314,
+          0.2976913650482929,
+          0.32962471379615066,
+          0.0917062587566879,
+          0.25716056511796476,
+          -0.9259384051403668,
+          0.5464584552303698,
+          0.1480317902364518,
+          -0.9229158783907686,
+          0.18159217381591722
+        ],
+        [
+          -0.36568379302140686,
+          0.5414889735162278,
+          -0.6548949770719232,
+          0.2870112839648954,
+          0.6603667085293979,
+          -0.5622546069783624,
+          -0.06742045668933658,
+          -0.8214560198232862,
+          0.14763529295579672,
+          0.9572516334179338,
+          0.7577960448904439,
+          -0.9383373979413541,
+          -0.6132694473261571,
+          0.3276996976961622,
+          0.8319204056530168,
+          0.43380426105767006,
+          -0.569967098053761,
+          -0.2684987174525113,
+          0.12337237348501999,
+          0.005738475689550437
+        ]
+      ],
+      "mni_mm": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sample_grid": [
+        20,
+        10.0,
+        0,
+        "None"
+      ],
+      "source_indices": [
+        0,
+        1,
+        2
+      ],
+      "summed_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "unit": "M"
+    },
+    "run_id": "example",
+    "template_definition_sha256": "1f67593e4fb514919d95506ccd0c78699ca33ff2188bea24b341f6e49996e45c",
+    "template_id": "atom_dot_spectral_unmixing"
+  },
+  "parcels": {
+    "atom_id": "parcels",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "1c999d1d7d5b7f734080b5d3c1f3ffe150bb2f465c2135a3637f2701af8f7ae8",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-mix-116937ad59da0f8300b2d09d1ac101d1837e5aa18f969858da11c65cf137d129",
+          "sha256": "116937ad59da0f8300b2d09d1ac101d1837e5aa18f969858da11c65cf137d129",
+          "uri": "project://outputs/derivatives/scientific/example/116937ad59da0f83_result.json"
+        }
+      ]
+    },
+    "operation": "cortical_parcellation",
+    "parameter_sources": {
+      "chromophore": "flow_config",
+      "parcel_labels": "flow_config",
+      "weighting": "flow_config"
+    },
+    "result": {
+      "alignment_sha256": "8cae6731f4ca0f40a7bca65a72f3d454724c1457bb67a149ae7282ae5f134c0b",
+      "chromophore": "hbo",
+      "haemoglobin": [
+        [
+          -0.2839798481836041,
+          -0.7021623276436402,
+          -0.06956117649389953,
+          -0.13293193129409456,
+          -0.5668338670607374,
+          -0.17611570157716697,
+          -0.24078743605719255,
+          -0.3728544825310246,
+          -0.5970901415012176,
+          0.30729607245819496,
+          0.036471958200955945,
+          -0.05917311932244688,
+          -0.3468112819666936,
+          0.14504863223562303,
+          0.29017122903417925,
+          -0.17010101689192658,
+          0.04237153412986762,
+          0.36612493181749733,
+          -0.041780271015432115,
+          -0.37003675116358425
+        ],
+        [
+          -0.13575892670967132,
+          0.21047994418568808,
+          -0.31630994299035914,
+          0.19969585016114302,
+          0.21557055439853728,
+          -0.1462970266836385,
+          0.4689933028149791,
+          -0.05381774915909321,
+          0.07314576557807384,
+          -0.04878159699164306,
+          0.12588096192942022,
+          0.062156739231762084,
+          -0.15734824452387333,
+          0.13795315563939997,
+          0.25021452132297833,
+          0.7862929386462524,
+          -0.6017731838608482,
+          0.1861578863538545,
+          0.4316568950671578,
+          -0.08556026598833079
+        ],
+        [
+          -0.07396436193884307,
+          -0.07722705625394116,
+          0.3003995593881907,
+          -0.12046619534199185,
+          -0.27923902009664464,
+          -0.15522621648445856,
+          -0.10717335900793663,
+          0.5955385856335332,
+          -0.10002729948287306,
+          -0.7030031622961445,
+          0.10325273355686959,
+          0.4541832415758967,
+          0.7665796900754663,
+          -0.0925633207275954,
+          -0.4003426896314568,
+          -0.5306400066927022,
+          0.5430125980349547,
+          0.7747026426149733,
+          -0.26004010775470654,
+          -0.17446952928963633
+        ]
+      ],
+      "parcels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sample_grid": [
+        20,
+        10.0,
+        0,
+        "None"
+      ],
+      "source_indices": [
+        0,
+        1,
+        2
+      ],
+      "uncovered": [],
+      "unit": "M"
+    },
+    "run_id": "example",
+    "template_definition_sha256": "6c0f08d7c0a450f870cd69ddf71f3f0eb156537879ce207536c43930927088ec",
+    "template_id": "atom_cortical_parcellation"
+  },
+  "fc": {
+    "atom_id": "fc",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "c4a1a345401c312beef9bed899cda531dfd9ab07a73f685c9507748d4fb04b40",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-parcels-b60570f50b20eb58f7c180eb39bd1d832ec4d57bb169ac59280817484afc1b25",
+          "sha256": "b60570f50b20eb58f7c180eb39bd1d832ec4d57bb169ac59280817484afc1b25",
+          "uri": "project://outputs/derivatives/scientific/example/b60570f50b20eb58_result.json"
+        }
+      ]
+    },
+    "operation": "pearson",
+    "parameter_sources": {
+      "method": "flow_config"
+    },
+    "result": {
+      "chromophore": "hbo",
+      "connectivity_matrix": [
+        [
+          1.0,
+          -0.03248835448968431,
+          0.010672608332146843
+        ],
+        [
+          -0.03248835448968431,
+          1.0,
+          -0.4803331148448895
+        ],
+        [
+          0.010672608332146841,
+          -0.48033311484488955,
+          1.0
+        ]
+      ],
+      "node_names": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "run_id": "example",
+    "template_definition_sha256": "c2515aa585505ec831cb630646755a11d5b5faf59288302875c42f63989f3963",
+    "template_id": "connectivity_analysis"
+  },
+  "network": {
+    "atom_id": "network",
+    "backend_id": "mne_nirs",
+    "compiled_parameters_sha256": "33b8672aa738f7a49782fca35f669a68c23c502175990e195f4f49aacd1be3d5",
+    "lineage": {
+      "attempt_id": "",
+      "input_artifacts": [
+        {
+          "artifact_id": "example-fc-92abe243ce47c3dd5abeafab0a41ebcb2a8396c088fcc0700256307256c46fb2",
+          "sha256": "92abe243ce47c3dd5abeafab0a41ebcb2a8396c088fcc0700256307256c46fb2",
+          "uri": "project://outputs/derivatives/scientific/example/92abe243ce47c3dd_result.json"
+        }
+      ]
+    },
+    "operation": "graph_theory",
+    "parameter_sources": {
+      "threshold": "flow_config"
+    },
+    "result": {
+      "clustering": {
+        "0": 0.11454366545462959,
+        "1": 0.11454366545462959,
+        "2": 0.11454366545462959
+      },
+      "degree": {
+        "0": 2,
+        "1": 2,
+        "2": 2
+      },
+      "density": 1.0,
+      "n_edges": 3,
+      "n_nodes": 3,
+      "threshold": 0.0,
+      "weight_normalization": "max_abs"
+    },
+    "run_id": "example",
+    "template_definition_sha256": "5e876e29f3f1abd1cf02d6386b1bc111b92842c6c9f42bb4c91355838277eef5",
+    "template_id": "graph_theory"
+  }
+}

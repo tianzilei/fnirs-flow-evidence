@@ -1,0 +1,6 @@
+branch,compared_with,n,exact,median_abs_M,max_abs_M,recording,channel
+cli,gui,280,280,0.0,0.0,,
+contrast_beta,gui,280,0,2.796904446194925e-21,8.399522812108464e-20,sub-01_task-tapping,S4_D4 hbo
+joint,gui,280,48,1.1998530039140994e-09,5.890811997152296e-08,sub-04_task-tapping,S6_D8 hbo
+ar1,gui,280,0,2.04704634178351e-09,1.5946213440591885e-07,sub-04_task-tapping,S8_D16 hbo
+skip,gui,280,32,6.0792743872693736e-09,5.1058950117367464e-08,sub-03_task-tapping,S5_D6 hbo

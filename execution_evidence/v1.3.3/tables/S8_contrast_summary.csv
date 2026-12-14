@@ -1,0 +1,9 @@
+arm,contrast,n_runs,mean_of_run_means,std_of_run_means
+initial,Control_Left_minus_Control_Right_beta,11,9.356790904513589e-10,1.4172638336615412e-08
+initial,Covert_Left_minus_Covert_Right_beta,22,1.116320985419774e-09,1.0990507345267235e-08
+initial,Overt_Left_minus_Overt_Right_beta,22,-4.0615260310159135e-09,9.255735200478417e-09
+adjusted,Control_Left_minus_Control_Right_beta,26,1.8582792301655203e-09,1.557944803816591e-08
+adjusted,Covert_Left_minus_Covert_Right_beta,56,-1.5800274133386705e-09,1.1140703388567952e-08
+adjusted,Overt_Left_minus_Overt_Right_beta,53,-2.2122253952131526e-09,9.437862333955085e-09
+adjusted,Overtcontrol_Left_minus_Overtcontrol_Right_beta,24,3.7895858893838936e-09,1.0978561896516575e-08
+adjusted,overtorient_Left_minus_overtorient_Right_beta,24,-5.45804245844169e-10,1.1395636911955291e-08

@@ -1,0 +1,41 @@
+{
+  "v2_common_reference": {
+    "cases": 24,
+    "covered": 13,
+    "answerable": 4,
+    "unanswerable": 20,
+    "unresolved": 0,
+    "hit": 4,
+    "abstained": 11,
+    "conflict_candidates": 36,
+    "conflicts_not_shown": 36,
+    "displayed_claim_pairs": 4,
+    "joint_supported_pairs": 0
+  },
+  "v3_common_reference": {
+    "cases": 24,
+    "covered": 4,
+    "answerable": 4,
+    "unanswerable": 20,
+    "unresolved": 0,
+    "hit": 4,
+    "abstained": 20,
+    "conflict_candidates": 36,
+    "conflicts_not_shown": 36,
+    "displayed_claim_pairs": 4,
+    "joint_supported_pairs": 4
+  },
+  "v3_raw_reference": {
+    "cases": 24,
+    "covered": 4,
+    "answerable": 10,
+    "unanswerable": 14,
+    "unresolved": 0,
+    "hit": 4,
+    "abstained": 14,
+    "conflict_candidates": 36,
+    "conflicts_not_shown": 36,
+    "displayed_claim_pairs": 4,
+    "joint_supported_pairs": 4
+  }
+}

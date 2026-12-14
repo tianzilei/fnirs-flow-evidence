@@ -1,0 +1,8 @@
+task,entries,signal_hashes,cropped,identical,initial_completed,initial_preprocessed_no_glm,initial_qc_failed,initial_data_invalid,initial_pass,initial_subjects,initial_distinct_signals,adjusted_completed,adjusted_preprocessed_no_glm,adjusted_qc_failed,adjusted_data_invalid,adjusted_pass,adjusted_subjects,adjusted_distinct_signals
+covert,60,60,36,22,22,0,38,0,22,11,22,56,0,4,0,56,28,56
+longvisualorient,24,24,24,0,0,0,24,0,0,0,0,24,0,0,0,24,8,24
+overt,60,60,36,22,22,0,38,0,22,11,22,53,3,4,0,56,27,53
+resting,24,24,13,0,0,10,14,0,10,0,0,0,22,2,0,22,0,0
+videoattend,24,24,24,0,0,0,24,0,0,0,0,24,0,0,0,24,8,24
+visualorient,31,31,17,11,11,1,18,1,12,11,11,26,2,2,1,28,26,26
+All,223,199,150,55,55,11,156,1,66,11,55,183,27,12,1,210,36,159

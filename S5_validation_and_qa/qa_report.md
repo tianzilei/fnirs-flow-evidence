@@ -1,54 +1,37 @@
-# MethodAtom library QA report
+# Literature library quality checks
 
-**Library:** `fnirs_methodatom_library`
-**Library version:** `2.0.0`
-**Public snapshot:** `fnirs-flow-evidence`, 2026-07-16
-**Repository:** <https://github.com/tianzilei/fnirs-flow-evidence>
+The [manifest](library_manifest.json) identifies `fnirs_methodatom_library` v2.0.0, dated 16 July 2026. The original library generation passed with **zero errors and one warning**. The warning calls for expert review before promoting parameter candidates to defaults. All 562 [parameter candidates](../S3_methodatom_traceability/parameter_candidates.csv) retain `promote_to_default=no`.
 
-## Library-generation result
+## Structural readiness
 
-```text
-Status: PASS
-Errors: 0
-Warnings: 1
+The [recorded summary](library_summary.csv) reports the following statuses. No object was marked blocked.
+
+| Object | Rows | Ready | Needs attention |
+|---|---:|---:|---:|
+| Sources | 1,637 | 1,637 | 0 |
+| MethodAtoms | 114 | 114 | 0 |
+| Parameter candidates | 562 | 562 | 0 |
+| Adapters | 9 | 9 | 0 |
+| Workflow contracts | 22 | 22 | 0 |
+| Risk-rule candidates | 17 | 17 | 0 |
+| Reporting requirements | 13 | 13 | 0 |
+| Templates | 8 | 2 | 6 |
+| Evidence links | 2,108 | 2,108 | 0 |
+
+The two ready [templates](../S3_methodatom_traceability/templates.csv) are `TMPL_reporting_export` and `TMPL_spm_style_group_model`. Structural readiness and the review flag answer different questions. For example, 15 of the 17 structurally ready [risk rules](../S4_risk_and_reporting_rules/README.md) still carry a review flag.
+
+## Source and method coverage
+
+The 2,108 [link records](../S3_methodatom_traceability/atom_evidence_links.csv) resolve to the [source index](../S3_methodatom_traceability/sources.csv) except for the external NIRS-SPM v4 user guide. The library summary counts 114 methods with provenance. Two link rows identify the same method directly. The other 113 methods carry provenance in their own `evidence_refs` fields. The [worked example](../S3_methodatom_traceability/README.md#worked-example) shows the distinction.
+
+The [software registry](../execution_evidence/v1.3.3/registry/README.md) has 141 methods, 475 parameter candidates and 3,251 links. It contains all 114 earlier method identifiers. Use its own tables for the software evaluation. The library QA status does not establish scientific performance or suitability for a particular dataset.
+
+## Verify the public snapshot
+
+Run the following from the repository root with Python 3.10 or later.
+
+```sh
+python3 -B validation/validate_evidence.py
 ```
 
-The warning records that manual expert review is required before ParameterCandidates can be treated as defaults.
-
-## Object counts
-
-| Object type | Rows | Ready | Needs attention | Blocked |
-|---|---:|---:|---:|---:|
-| Sources | 1,637 | 1,637 | 0 | 0 |
-| MethodAtoms | 114 | 114 | 0 | 0 |
-| ParameterCandidates | 562 | 562 | 0 | 0 |
-| AdapterDefinitions | 9 | 9 | 0 | 0 |
-| FlowSlotContracts | 22 | 22 | 0 | 0 |
-| RiskRuleCandidates | 17 | 17 | 0 | 0 |
-| ReportingRequirements | 13 | 13 | 0 | 0 |
-| FlowTemplates | 8 | 2 | 6 | 0 |
-| AtomEvidenceLinks | 2,108 | 2,108 | 0 | 0 |
-
-## Evidence linkage
-
-- The public snapshot contains 2,108 AtomEvidenceLinks.
-- Link-level `source_id` values resolve to rows in `sources.csv`, except for one explicitly allowed external NIRS-SPM user-guide reference used by the spatial-registration MethodAtom.
-- MethodAtoms with direct target rows and MethodAtoms with fallback `evidence_refs` provenance are reported separately because they do not represent the same linkage specificity.
-
-## Runtime integration
-
-The software repository bundles the 114 MethodAtoms under `fnirs_flow/registry/methodatom_lib/`. The loader exposes them as evidence-derived templates while preserving existing handwritten template identifiers. ParameterCandidates remain provenance-linked configuration candidates and are not promoted to authoritative defaults by this snapshot.
-
-## Public-snapshot validation
-
-Run from the evidence repository root:
-
-```bash
-python validation/validate_evidence.py
-```
-
-The script checks expected row counts, identifier uniqueness, JSON parsing, evidence-link source foreign keys, the explicitly allowed external manual reference, and common private absolute-path patterns. It uses only the Python standard library and does not modify the evidence files.
-
-## Interpretation limits
-
-A `ready` status means that the generated object passed the library's structural readiness checks. It does not mean that the object or its parameters are universally appropriate, independently replicated, or expert-approved for all fNIRS analyses. The snapshot supports runtime traceability and software-object provenance; it is not a systematic review or meta-analysis of method performance.
+The [validator](../validation/validate_evidence.py) checks row counts, key uniqueness where defined, JSON parsing, source references and common private path patterns. The [repository checks](../README.md#verification) also cover execution evidence and release metadata. Local recovery scores are documented in the [execution guide](../execution_evidence/v1.3.3/REPRODUCE.md#local-trial-scores).

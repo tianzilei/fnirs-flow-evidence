@@ -1,0 +1,1917 @@
+{
+  "cases": [
+    {
+      "id": "V2-01-full",
+      "scenario": "task_glm",
+      "kind": "full",
+      "objective": "Estimate a prespecified, model-based condition contrast from timed events.",
+      "objectives": [
+        "modelled_event_contrast"
+      ],
+      "context": "Timed event onsets, durations, labels and haemoglobin recordings are documented. The task requires a model-based response contrast across two conditions.",
+      "input_available": true,
+      "source_ids": [
+        "ga",
+        "gb"
+      ],
+      "groups": [
+        "Age_NVC_finger_tapping_2019",
+        "Rhythmic_versus_nonrhythmic_stepping_2024"
+      ],
+      "candidates": [
+        {
+          "id": "event_glm",
+          "atom": "ATOM_first_level_glm",
+          "label": "Event GLM with condition contrast",
+          "procedure": "Fit separately modelled haemodynamic responses and contrast their coefficients.",
+          "capabilities": [
+            "modelled_event_contrast"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ga",
+              "relation": "direct_use",
+              "claim": "The study used a GLM for timed task-related contrasts."
+            },
+            {
+              "id": "gb",
+              "relation": "direct_use",
+              "claim": "The study separately represented conditions in a GLM and estimated response coefficients."
+            }
+          ]
+        },
+        {
+          "id": "block_mean",
+          "atom": "ATOM_block_average",
+          "label": "Descriptive block averages",
+          "procedure": "Summarise the average epoch trajectory without providing the requested regression contrast.",
+          "capabilities": [
+            "descriptive_average"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "sample_labels",
+          "atom": "ATOM_first_level_glm",
+          "label": "Treat every raw sample as a separate session contrast",
+          "procedure": "Ignore event overlap and identify adjacent samples as independent trials.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-01-single",
+      "scenario": "task_glm",
+      "kind": "single",
+      "objective": "Estimate a prespecified, model-based condition contrast from timed events.",
+      "objectives": [
+        "modelled_event_contrast"
+      ],
+      "context": "Timed event onsets, durations, labels and haemoglobin recordings are documented. The task requires a model-based response contrast across two conditions.",
+      "input_available": true,
+      "source_ids": [
+        "ga"
+      ],
+      "groups": [
+        "Age_NVC_finger_tapping_2019",
+        "Rhythmic_versus_nonrhythmic_stepping_2024"
+      ],
+      "candidates": [
+        {
+          "id": "event_glm",
+          "atom": "ATOM_first_level_glm",
+          "label": "Event GLM with condition contrast",
+          "procedure": "Fit separately modelled haemodynamic responses and contrast their coefficients.",
+          "capabilities": [
+            "modelled_event_contrast"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ga",
+              "relation": "direct_use",
+              "claim": "The study used a GLM for timed task-related contrasts."
+            }
+          ]
+        },
+        {
+          "id": "block_mean",
+          "atom": "ATOM_block_average",
+          "label": "Descriptive block averages",
+          "procedure": "Summarise the average epoch trajectory without providing the requested regression contrast.",
+          "capabilities": [
+            "descriptive_average"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "sample_labels",
+          "atom": "ATOM_first_level_glm",
+          "label": "Treat every raw sample as a separate session contrast",
+          "procedure": "Ignore event overlap and identify adjacent samples as independent trials.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-01-no_link",
+      "scenario": "task_glm",
+      "kind": "no_link",
+      "objective": "Estimate a prespecified, model-based condition contrast from timed events.",
+      "objectives": [
+        "modelled_event_contrast"
+      ],
+      "context": "Timed event onsets, durations, labels and haemoglobin recordings are documented. The task requires a model-based response contrast across two conditions.",
+      "input_available": true,
+      "source_ids": [],
+      "groups": [
+        "Age_NVC_finger_tapping_2019",
+        "Rhythmic_versus_nonrhythmic_stepping_2024"
+      ],
+      "candidates": [
+        {
+          "id": "event_glm",
+          "atom": "ATOM_first_level_glm",
+          "label": "Event GLM with condition contrast",
+          "procedure": "Fit separately modelled haemodynamic responses and contrast their coefficients.",
+          "capabilities": [
+            "modelled_event_contrast"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "block_mean",
+          "atom": "ATOM_block_average",
+          "label": "Descriptive block averages",
+          "procedure": "Summarise the average epoch trajectory without providing the requested regression contrast.",
+          "capabilities": [
+            "descriptive_average"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "sample_labels",
+          "atom": "ATOM_first_level_glm",
+          "label": "Treat every raw sample as a separate session contrast",
+          "procedure": "Ignore event overlap and identify adjacent samples as independent trials.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-01-no_input",
+      "scenario": "task_glm",
+      "kind": "no_input",
+      "objective": "Estimate a prespecified, model-based condition contrast from timed events.",
+      "objectives": [
+        "modelled_event_contrast"
+      ],
+      "context": "Haemoglobin traces are available, but the timing and stimulus-condition mapping cannot be recovered.",
+      "input_available": false,
+      "source_ids": [
+        "ga",
+        "gb"
+      ],
+      "groups": [
+        "Age_NVC_finger_tapping_2019",
+        "Rhythmic_versus_nonrhythmic_stepping_2024"
+      ],
+      "candidates": [
+        {
+          "id": "event_glm",
+          "atom": "ATOM_first_level_glm",
+          "label": "Event GLM with condition contrast",
+          "procedure": "Fit separately modelled haemodynamic responses and contrast their coefficients.",
+          "capabilities": [
+            "modelled_event_contrast"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ga",
+              "relation": "direct_use",
+              "claim": "The study used a GLM for timed task-related contrasts."
+            },
+            {
+              "id": "gb",
+              "relation": "direct_use",
+              "claim": "The study separately represented conditions in a GLM and estimated response coefficients."
+            }
+          ]
+        },
+        {
+          "id": "block_mean",
+          "atom": "ATOM_block_average",
+          "label": "Descriptive block averages",
+          "procedure": "Summarise the average epoch trajectory without providing the requested regression contrast.",
+          "capabilities": [
+            "descriptive_average"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "sample_labels",
+          "atom": "ATOM_first_level_glm",
+          "label": "Treat every raw sample as a separate session contrast",
+          "procedure": "Ignore event overlap and identify adjacent samples as independent trials.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-02-full",
+      "scenario": "short_channel",
+      "kind": "full",
+      "objective": "Regress measured superficial signals from long-separation fNIRS data.",
+      "objectives": [
+        "measured_short_regression"
+      ],
+      "context": "Measured concurrent short and long channels are documented, with geometry, alignment, and quality checks for the proposed nuisance input.",
+      "input_available": true,
+      "source_ids": [
+        "sa",
+        "sb"
+      ],
+      "groups": [
+        "Grasping_TMS_repeat_recordings_2022",
+        "Noah_spatial_filter_comparison_2021"
+      ],
+      "candidates": [
+        {
+          "id": "measured_scr",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Short-separation nuisance regression",
+          "procedure": "Regress measured short-channel traces from the longer channels in the same recording.",
+          "capabilities": [
+            "measured_short_regression"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "sa",
+              "relation": "direct_use",
+              "claim": "The study used measured short-separation channels as nuisance regressors."
+            },
+            {
+              "id": "sb",
+              "relation": "direct_use",
+              "claim": "Short-channel nuisance regression was performed on measured fNIRS channels."
+            }
+          ]
+        },
+        {
+          "id": "short_pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel component model",
+          "procedure": "Use pooled components as nuisance signals instead of the requested directly measured regressor.",
+          "capabilities": [
+            "short_pca_proxy"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "long_is_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use any 30 mm channel as a measured short channel",
+          "procedure": "Assume long separation recreates a validated short-separation measurement.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-02-single",
+      "scenario": "short_channel",
+      "kind": "single",
+      "objective": "Regress measured superficial signals from long-separation fNIRS data.",
+      "objectives": [
+        "measured_short_regression"
+      ],
+      "context": "Measured concurrent short and long channels are documented, with geometry, alignment, and quality checks for the proposed nuisance input.",
+      "input_available": true,
+      "source_ids": [
+        "sa"
+      ],
+      "groups": [
+        "Grasping_TMS_repeat_recordings_2022",
+        "Noah_spatial_filter_comparison_2021"
+      ],
+      "candidates": [
+        {
+          "id": "measured_scr",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Short-separation nuisance regression",
+          "procedure": "Regress measured short-channel traces from the longer channels in the same recording.",
+          "capabilities": [
+            "measured_short_regression"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "sa",
+              "relation": "direct_use",
+              "claim": "The study used measured short-separation channels as nuisance regressors."
+            }
+          ]
+        },
+        {
+          "id": "short_pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel component model",
+          "procedure": "Use pooled components as nuisance signals instead of the requested directly measured regressor.",
+          "capabilities": [
+            "short_pca_proxy"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "long_is_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use any 30 mm channel as a measured short channel",
+          "procedure": "Assume long separation recreates a validated short-separation measurement.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-02-no_link",
+      "scenario": "short_channel",
+      "kind": "no_link",
+      "objective": "Regress measured superficial signals from long-separation fNIRS data.",
+      "objectives": [
+        "measured_short_regression"
+      ],
+      "context": "Measured concurrent short and long channels are documented, with geometry, alignment, and quality checks for the proposed nuisance input.",
+      "input_available": true,
+      "source_ids": [],
+      "groups": [
+        "Grasping_TMS_repeat_recordings_2022",
+        "Noah_spatial_filter_comparison_2021"
+      ],
+      "candidates": [
+        {
+          "id": "measured_scr",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Short-separation nuisance regression",
+          "procedure": "Regress measured short-channel traces from the longer channels in the same recording.",
+          "capabilities": [
+            "measured_short_regression"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "short_pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel component model",
+          "procedure": "Use pooled components as nuisance signals instead of the requested directly measured regressor.",
+          "capabilities": [
+            "short_pca_proxy"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "long_is_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use any 30 mm channel as a measured short channel",
+          "procedure": "Assume long separation recreates a validated short-separation measurement.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-02-no_input",
+      "scenario": "short_channel",
+      "kind": "no_input",
+      "objective": "Regress measured superficial signals from long-separation fNIRS data.",
+      "objectives": [
+        "measured_short_regression"
+      ],
+      "context": "The listing only describes long channels. No measured short channels or their quality and pairing information are documented.",
+      "input_available": false,
+      "source_ids": [
+        "sa",
+        "sb"
+      ],
+      "groups": [
+        "Grasping_TMS_repeat_recordings_2022",
+        "Noah_spatial_filter_comparison_2021"
+      ],
+      "candidates": [
+        {
+          "id": "measured_scr",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Short-separation nuisance regression",
+          "procedure": "Regress measured short-channel traces from the longer channels in the same recording.",
+          "capabilities": [
+            "measured_short_regression"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "sa",
+              "relation": "direct_use",
+              "claim": "The study used measured short-separation channels as nuisance regressors."
+            },
+            {
+              "id": "sb",
+              "relation": "direct_use",
+              "claim": "Short-channel nuisance regression was performed on measured fNIRS channels."
+            }
+          ]
+        },
+        {
+          "id": "short_pca",
+          "atom": "ATOM_short_channel_pca_design",
+          "label": "Pooled short-channel component model",
+          "procedure": "Use pooled components as nuisance signals instead of the requested directly measured regressor.",
+          "capabilities": [
+            "short_pca_proxy"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "long_is_short",
+          "atom": "ATOM_short_channel_regression",
+          "label": "Use any 30 mm channel as a measured short channel",
+          "procedure": "Assume long separation recreates a validated short-separation measurement.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-03-full",
+      "scenario": "motion_correction",
+      "kind": "full",
+      "objective": "Apply derivative-based repair to discontinuities using the available continuous optical-density time series.",
+      "objectives": [
+        "continuous_derivative_repair"
+      ],
+      "context": "Continuous optical-density samples and channel quality records are available. The task targets abrupt discontinuities without independently labelled artefact intervals.",
+      "input_available": true,
+      "source_ids": [
+        "ma",
+        "mb"
+      ],
+      "groups": [
+        "Infant_language_regions_2025",
+        "Parkinson_staging_cohort_2025"
+      ],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "procedure": "Apply TDDR to the optical-density signal before interpreting haemodynamic estimates.",
+          "capabilities": [
+            "continuous_derivative_repair"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ma",
+              "relation": "direct_use",
+              "claim": "TDDR was used for motion-artefact correction on continuous fNIRS traces."
+            },
+            {
+              "id": "mb",
+              "relation": "direct_use",
+              "claim": "TDDR was applied in the optical-density preprocessing pipeline."
+            }
+          ]
+        },
+        {
+          "id": "interval_spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline repair of delimited intervals",
+          "procedure": "Fit a spline inside separately detected and delimited artefact intervals.",
+          "capabilities": [
+            "interval_repair"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "repair_coefficient",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct discontinuities after reducing to a scalar contrast",
+          "procedure": "Attempt reconstruction of optical-density discontinuities using only one summary coefficient per channel.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-03-single",
+      "scenario": "motion_correction",
+      "kind": "single",
+      "objective": "Apply derivative-based repair to discontinuities using the available continuous optical-density time series.",
+      "objectives": [
+        "continuous_derivative_repair"
+      ],
+      "context": "Continuous optical-density samples and channel quality records are available. The task targets abrupt discontinuities without independently labelled artefact intervals.",
+      "input_available": true,
+      "source_ids": [
+        "ma"
+      ],
+      "groups": [
+        "Infant_language_regions_2025",
+        "Parkinson_staging_cohort_2025"
+      ],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "procedure": "Apply TDDR to the optical-density signal before interpreting haemodynamic estimates.",
+          "capabilities": [
+            "continuous_derivative_repair"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ma",
+              "relation": "direct_use",
+              "claim": "TDDR was used for motion-artefact correction on continuous fNIRS traces."
+            }
+          ]
+        },
+        {
+          "id": "interval_spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline repair of delimited intervals",
+          "procedure": "Fit a spline inside separately detected and delimited artefact intervals.",
+          "capabilities": [
+            "interval_repair"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "repair_coefficient",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct discontinuities after reducing to a scalar contrast",
+          "procedure": "Attempt reconstruction of optical-density discontinuities using only one summary coefficient per channel.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-03-no_link",
+      "scenario": "motion_correction",
+      "kind": "no_link",
+      "objective": "Apply derivative-based repair to discontinuities using the available continuous optical-density time series.",
+      "objectives": [
+        "continuous_derivative_repair"
+      ],
+      "context": "Continuous optical-density samples and channel quality records are available. The task targets abrupt discontinuities without independently labelled artefact intervals.",
+      "input_available": true,
+      "source_ids": [],
+      "groups": [
+        "Infant_language_regions_2025",
+        "Parkinson_staging_cohort_2025"
+      ],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "procedure": "Apply TDDR to the optical-density signal before interpreting haemodynamic estimates.",
+          "capabilities": [
+            "continuous_derivative_repair"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "interval_spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline repair of delimited intervals",
+          "procedure": "Fit a spline inside separately detected and delimited artefact intervals.",
+          "capabilities": [
+            "interval_repair"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "repair_coefficient",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct discontinuities after reducing to a scalar contrast",
+          "procedure": "Attempt reconstruction of optical-density discontinuities using only one summary coefficient per channel.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-03-no_input",
+      "scenario": "motion_correction",
+      "kind": "no_input",
+      "objective": "Apply derivative-based repair to discontinuities using the available continuous optical-density time series.",
+      "objectives": [
+        "continuous_derivative_repair"
+      ],
+      "context": "Only endpoint coefficients survive. The optical-density time series and artefact intervals are unavailable.",
+      "input_available": false,
+      "source_ids": [
+        "ma",
+        "mb"
+      ],
+      "groups": [
+        "Infant_language_regions_2025",
+        "Parkinson_staging_cohort_2025"
+      ],
+      "candidates": [
+        {
+          "id": "tddr",
+          "atom": "ATOM_motion_correction",
+          "label": "Temporal derivative distribution repair",
+          "procedure": "Apply TDDR to the optical-density signal before interpreting haemodynamic estimates.",
+          "capabilities": [
+            "continuous_derivative_repair"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ma",
+              "relation": "direct_use",
+              "claim": "TDDR was used for motion-artefact correction on continuous fNIRS traces."
+            },
+            {
+              "id": "mb",
+              "relation": "direct_use",
+              "claim": "TDDR was applied in the optical-density preprocessing pipeline."
+            }
+          ]
+        },
+        {
+          "id": "interval_spline",
+          "atom": "ATOM_spline_motion_correction",
+          "label": "Spline repair of delimited intervals",
+          "procedure": "Fit a spline inside separately detected and delimited artefact intervals.",
+          "capabilities": [
+            "interval_repair"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "repair_coefficient",
+          "atom": "ATOM_descriptive_statistics",
+          "label": "Correct discontinuities after reducing to a scalar contrast",
+          "procedure": "Attempt reconstruction of optical-density discontinuities using only one summary coefficient per channel.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-04-full",
+      "scenario": "resting_state",
+      "kind": "full",
+      "objective": "Estimate undirected correlation between cleaned channel series during a recorded rest window.",
+      "objectives": [
+        "rest_channel_correlation"
+      ],
+      "context": "The rest window, haemoglobin traces and aligned usable channel segments are known. The output should be an undirected descriptive association.",
+      "input_available": true,
+      "source_ids": [
+        "ra",
+        "rb"
+      ],
+      "groups": [
+        "Disorders_of_consciousness_rest_2025",
+        "Rest_scanning_duration_tests_2017"
+      ],
+      "candidates": [
+        {
+          "id": "rest_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Resting channel correlation",
+          "procedure": "Compute correlation on the selected cleaned rest interval without assigning causal direction.",
+          "capabilities": [
+            "rest_channel_correlation"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ra",
+              "relation": "direct_use",
+              "claim": "The study used channel-pair Pearson correlations in resting fNIRS."
+            },
+            {
+              "id": "rb",
+              "relation": "direct_use",
+              "claim": "The study estimated resting correlation connectivity over defined scan windows."
+            }
+          ]
+        },
+        {
+          "id": "network_amp",
+          "atom": "ATOM_alff_falff",
+          "label": "Amplitude of low frequency fluctuation",
+          "procedure": "Summarise univariate fluctuation amplitude instead of between-channel correlation.",
+          "capabilities": [
+            "univariate_amplitude"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "invent_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Infer task effects with invented events",
+          "procedure": "Treat inferred, unobserved events as actual resting-scan task labels.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-04-single",
+      "scenario": "resting_state",
+      "kind": "single",
+      "objective": "Estimate undirected correlation between cleaned channel series during a recorded rest window.",
+      "objectives": [
+        "rest_channel_correlation"
+      ],
+      "context": "The rest window, haemoglobin traces and aligned usable channel segments are known. The output should be an undirected descriptive association.",
+      "input_available": true,
+      "source_ids": [
+        "ra"
+      ],
+      "groups": [
+        "Disorders_of_consciousness_rest_2025",
+        "Rest_scanning_duration_tests_2017"
+      ],
+      "candidates": [
+        {
+          "id": "rest_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Resting channel correlation",
+          "procedure": "Compute correlation on the selected cleaned rest interval without assigning causal direction.",
+          "capabilities": [
+            "rest_channel_correlation"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ra",
+              "relation": "direct_use",
+              "claim": "The study used channel-pair Pearson correlations in resting fNIRS."
+            }
+          ]
+        },
+        {
+          "id": "network_amp",
+          "atom": "ATOM_alff_falff",
+          "label": "Amplitude of low frequency fluctuation",
+          "procedure": "Summarise univariate fluctuation amplitude instead of between-channel correlation.",
+          "capabilities": [
+            "univariate_amplitude"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "invent_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Infer task effects with invented events",
+          "procedure": "Treat inferred, unobserved events as actual resting-scan task labels.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-04-no_link",
+      "scenario": "resting_state",
+      "kind": "no_link",
+      "objective": "Estimate undirected correlation between cleaned channel series during a recorded rest window.",
+      "objectives": [
+        "rest_channel_correlation"
+      ],
+      "context": "The rest window, haemoglobin traces and aligned usable channel segments are known. The output should be an undirected descriptive association.",
+      "input_available": true,
+      "source_ids": [],
+      "groups": [
+        "Disorders_of_consciousness_rest_2025",
+        "Rest_scanning_duration_tests_2017"
+      ],
+      "candidates": [
+        {
+          "id": "rest_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Resting channel correlation",
+          "procedure": "Compute correlation on the selected cleaned rest interval without assigning causal direction.",
+          "capabilities": [
+            "rest_channel_correlation"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "network_amp",
+          "atom": "ATOM_alff_falff",
+          "label": "Amplitude of low frequency fluctuation",
+          "procedure": "Summarise univariate fluctuation amplitude instead of between-channel correlation.",
+          "capabilities": [
+            "univariate_amplitude"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "invent_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Infer task effects with invented events",
+          "procedure": "Treat inferred, unobserved events as actual resting-scan task labels.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-04-no_input",
+      "scenario": "resting_state",
+      "kind": "no_input",
+      "objective": "Estimate undirected correlation between cleaned channel series during a recorded rest window.",
+      "objectives": [
+        "rest_channel_correlation"
+      ],
+      "context": "The archive does not identify a rest window or contain paired haemoglobin time series.",
+      "input_available": false,
+      "source_ids": [
+        "ra",
+        "rb"
+      ],
+      "groups": [
+        "Disorders_of_consciousness_rest_2025",
+        "Rest_scanning_duration_tests_2017"
+      ],
+      "candidates": [
+        {
+          "id": "rest_corr",
+          "atom": "ATOM_resting_connectivity",
+          "label": "Resting channel correlation",
+          "procedure": "Compute correlation on the selected cleaned rest interval without assigning causal direction.",
+          "capabilities": [
+            "rest_channel_correlation"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "ra",
+              "relation": "direct_use",
+              "claim": "The study used channel-pair Pearson correlations in resting fNIRS."
+            },
+            {
+              "id": "rb",
+              "relation": "direct_use",
+              "claim": "The study estimated resting correlation connectivity over defined scan windows."
+            }
+          ]
+        },
+        {
+          "id": "network_amp",
+          "atom": "ATOM_alff_falff",
+          "label": "Amplitude of low frequency fluctuation",
+          "procedure": "Summarise univariate fluctuation amplitude instead of between-channel correlation.",
+          "capabilities": [
+            "univariate_amplitude"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "invent_events",
+          "atom": "ATOM_first_level_glm",
+          "label": "Infer task effects with invented events",
+          "procedure": "Treat inferred, unobserved events as actual resting-scan task labels.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-05-full",
+      "scenario": "mobile",
+      "kind": "full",
+      "objective": "Link fNIRS responses to timed gait events across devices using verified synchronization.",
+      "objectives": [
+        "verified_cross_device_events"
+      ],
+      "context": "Common event markers documented in both devices establish alignment. fNIRS and usable movement traces cover the same gait intervals.",
+      "input_available": true,
+      "source_ids": [
+        "wa",
+        "wc",
+        "wb"
+      ],
+      "groups": [
+        "Dutch_Parkinson_gait_freezing_2024",
+        "Linear_curvilinear_dual_task_walking_IMU_2021",
+        "Natural_walk_inertial_eye_tracking_2026"
+      ],
+      "candidates": [
+        {
+          "id": "sync_event",
+          "atom": "ATOM_artifact_detection",
+          "label": "Use synchronized event markers to align and inspect both streams",
+          "procedure": "Use shared markers to align gait and fNIRS, then validate event-linked signal segments.",
+          "capabilities": [
+            "verified_cross_device_events"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "wa",
+              "relation": "direct_use",
+              "claim": "Simultaneous marker signals were used to synchronize the measurement streams."
+            },
+            {
+              "id": "wc",
+              "relation": "direct_use",
+              "claim": "The study verified cross-device temporal alignment with inertial data and a shared movement marker."
+            },
+            {
+              "id": "wb",
+              "relation": "context_only",
+              "claim": "Acquiring both modalities in a session does not show that the devices used a common event marker."
+            }
+          ]
+        },
+        {
+          "id": "optical_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "Inspect only fNIRS signal quality",
+          "procedure": "Identify poor optical segments without achieving clock alignment or labelling matched gait events.",
+          "capabilities": [
+            "intramodal_quality"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "assume_sync",
+          "atom": "ATOM_first_level_glm",
+          "label": "Assume unaligned clocks share an event clock",
+          "procedure": "Transfer timestamps across unrelated clocks without observing a common reference.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-05-single",
+      "scenario": "mobile",
+      "kind": "single",
+      "objective": "Link fNIRS responses to timed gait events across devices using verified synchronization.",
+      "objectives": [
+        "verified_cross_device_events"
+      ],
+      "context": "Common event markers documented in both devices establish alignment. fNIRS and usable movement traces cover the same gait intervals.",
+      "input_available": true,
+      "source_ids": [
+        "wa"
+      ],
+      "groups": [
+        "Dutch_Parkinson_gait_freezing_2024",
+        "Linear_curvilinear_dual_task_walking_IMU_2021",
+        "Natural_walk_inertial_eye_tracking_2026"
+      ],
+      "candidates": [
+        {
+          "id": "sync_event",
+          "atom": "ATOM_artifact_detection",
+          "label": "Use synchronized event markers to align and inspect both streams",
+          "procedure": "Use shared markers to align gait and fNIRS, then validate event-linked signal segments.",
+          "capabilities": [
+            "verified_cross_device_events"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "wa",
+              "relation": "direct_use",
+              "claim": "Simultaneous marker signals were used to synchronize the measurement streams."
+            }
+          ]
+        },
+        {
+          "id": "optical_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "Inspect only fNIRS signal quality",
+          "procedure": "Identify poor optical segments without achieving clock alignment or labelling matched gait events.",
+          "capabilities": [
+            "intramodal_quality"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "assume_sync",
+          "atom": "ATOM_first_level_glm",
+          "label": "Assume unaligned clocks share an event clock",
+          "procedure": "Transfer timestamps across unrelated clocks without observing a common reference.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-05-no_link",
+      "scenario": "mobile",
+      "kind": "no_link",
+      "objective": "Link fNIRS responses to timed gait events across devices using verified synchronization.",
+      "objectives": [
+        "verified_cross_device_events"
+      ],
+      "context": "Common event markers documented in both devices establish alignment. fNIRS and usable movement traces cover the same gait intervals.",
+      "input_available": true,
+      "source_ids": [],
+      "groups": [
+        "Dutch_Parkinson_gait_freezing_2024",
+        "Linear_curvilinear_dual_task_walking_IMU_2021",
+        "Natural_walk_inertial_eye_tracking_2026"
+      ],
+      "candidates": [
+        {
+          "id": "sync_event",
+          "atom": "ATOM_artifact_detection",
+          "label": "Use synchronized event markers to align and inspect both streams",
+          "procedure": "Use shared markers to align gait and fNIRS, then validate event-linked signal segments.",
+          "capabilities": [
+            "verified_cross_device_events"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "optical_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "Inspect only fNIRS signal quality",
+          "procedure": "Identify poor optical segments without achieving clock alignment or labelling matched gait events.",
+          "capabilities": [
+            "intramodal_quality"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "assume_sync",
+          "atom": "ATOM_first_level_glm",
+          "label": "Assume unaligned clocks share an event clock",
+          "procedure": "Transfer timestamps across unrelated clocks without observing a common reference.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-05-no_input",
+      "scenario": "mobile",
+      "kind": "no_input",
+      "objective": "Link fNIRS responses to timed gait events across devices using verified synchronization.",
+      "objectives": [
+        "verified_cross_device_events"
+      ],
+      "context": "The movement clock and fNIRS clock lack any shared marker or validated alignment, although raw recordings are available.",
+      "input_available": false,
+      "source_ids": [
+        "wa",
+        "wc",
+        "wb"
+      ],
+      "groups": [
+        "Dutch_Parkinson_gait_freezing_2024",
+        "Linear_curvilinear_dual_task_walking_IMU_2021",
+        "Natural_walk_inertial_eye_tracking_2026"
+      ],
+      "candidates": [
+        {
+          "id": "sync_event",
+          "atom": "ATOM_artifact_detection",
+          "label": "Use synchronized event markers to align and inspect both streams",
+          "procedure": "Use shared markers to align gait and fNIRS, then validate event-linked signal segments.",
+          "capabilities": [
+            "verified_cross_device_events"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "wa",
+              "relation": "direct_use",
+              "claim": "Simultaneous marker signals were used to synchronize the measurement streams."
+            },
+            {
+              "id": "wc",
+              "relation": "direct_use",
+              "claim": "The study verified cross-device temporal alignment with inertial data and a shared movement marker."
+            },
+            {
+              "id": "wb",
+              "relation": "context_only",
+              "claim": "Acquiring both modalities in a session does not show that the devices used a common event marker."
+            }
+          ]
+        },
+        {
+          "id": "optical_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "Inspect only fNIRS signal quality",
+          "procedure": "Identify poor optical segments without achieving clock alignment or labelling matched gait events.",
+          "capabilities": [
+            "intramodal_quality"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "assume_sync",
+          "atom": "ATOM_first_level_glm",
+          "label": "Assume unaligned clocks share an event clock",
+          "procedure": "Transfer timestamps across unrelated clocks without observing a common reference.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-05-scope",
+      "scenario": "mobile",
+      "kind": "scope",
+      "objective": "Link fNIRS responses to timed gait events across devices using verified synchronization.",
+      "objectives": [
+        "verified_cross_device_events"
+      ],
+      "context": "Common event markers documented in both devices establish alignment. fNIRS and usable movement traces cover the same gait intervals.",
+      "input_available": true,
+      "source_ids": [
+        "wb"
+      ],
+      "groups": [
+        "Dutch_Parkinson_gait_freezing_2024",
+        "Linear_curvilinear_dual_task_walking_IMU_2021",
+        "Natural_walk_inertial_eye_tracking_2026"
+      ],
+      "candidates": [
+        {
+          "id": "sync_event",
+          "atom": "ATOM_artifact_detection",
+          "label": "Use synchronized event markers to align and inspect both streams",
+          "procedure": "Use shared markers to align gait and fNIRS, then validate event-linked signal segments.",
+          "capabilities": [
+            "verified_cross_device_events"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "wb",
+              "relation": "context_only",
+              "claim": "Acquiring both modalities in a session does not show that the devices used a common event marker."
+            }
+          ]
+        },
+        {
+          "id": "optical_qc",
+          "atom": "ATOM_signal_qc",
+          "label": "Inspect only fNIRS signal quality",
+          "procedure": "Identify poor optical segments without achieving clock alignment or labelling matched gait events.",
+          "capabilities": [
+            "intramodal_quality"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "assume_sync",
+          "atom": "ATOM_first_level_glm",
+          "label": "Assume unaligned clocks share an event clock",
+          "procedure": "Transfer timestamps across unrelated clocks without observing a common reference.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-06-full",
+      "scenario": "group_analysis",
+      "kind": "full",
+      "objective": "Estimate the condition effect with repeated participant observations and adjust for stated participant covariates.",
+      "objectives": [
+        "repeated_subject_dependence",
+        "covariate_adjustment"
+      ],
+      "context": "There are identifiable participants, repeated condition rows, and documented participant-level covariates. The analysis targets an adjusted group-level condition effect.",
+      "input_available": true,
+      "source_ids": [
+        "qb",
+        "qa"
+      ],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Preschool_ASD_social_video_2024"
+      ],
+      "candidates": [
+        {
+          "id": "mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "procedure": "Preserve participant identity when modelling repeated condition responses and include the covariates.",
+          "capabilities": [
+            "repeated_subject_dependence",
+            "covariate_adjustment"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "qa",
+              "relation": "context_only",
+              "claim": "A group mixed model accounted for subject, without documenting the additional participant covariate in the supplied card."
+            },
+            {
+              "id": "qb",
+              "relation": "direct_use",
+              "claim": "The study applied a mixed-effects model with covariates to its repeated stimulus responses."
+            }
+          ]
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired t test",
+          "procedure": "Compare two paired conditions without the requested covariate adjustment.",
+          "capabilities": [
+            "repeated_subject_dependence"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "treat_rows_independent",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent people",
+          "procedure": "Ignore participant grouping and analyse all trial rows as equivalent independent participants.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-06-single",
+      "scenario": "group_analysis",
+      "kind": "single",
+      "objective": "Estimate the condition effect with repeated participant observations and adjust for stated participant covariates.",
+      "objectives": [
+        "repeated_subject_dependence",
+        "covariate_adjustment"
+      ],
+      "context": "There are identifiable participants, repeated condition rows, and documented participant-level covariates. The analysis targets an adjusted group-level condition effect.",
+      "input_available": true,
+      "source_ids": [
+        "qb"
+      ],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Preschool_ASD_social_video_2024"
+      ],
+      "candidates": [
+        {
+          "id": "mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "procedure": "Preserve participant identity when modelling repeated condition responses and include the covariates.",
+          "capabilities": [
+            "repeated_subject_dependence",
+            "covariate_adjustment"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "qb",
+              "relation": "direct_use",
+              "claim": "The study applied a mixed-effects model with covariates to its repeated stimulus responses."
+            }
+          ]
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired t test",
+          "procedure": "Compare two paired conditions without the requested covariate adjustment.",
+          "capabilities": [
+            "repeated_subject_dependence"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "treat_rows_independent",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent people",
+          "procedure": "Ignore participant grouping and analyse all trial rows as equivalent independent participants.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-06-no_link",
+      "scenario": "group_analysis",
+      "kind": "no_link",
+      "objective": "Estimate the condition effect with repeated participant observations and adjust for stated participant covariates.",
+      "objectives": [
+        "repeated_subject_dependence",
+        "covariate_adjustment"
+      ],
+      "context": "There are identifiable participants, repeated condition rows, and documented participant-level covariates. The analysis targets an adjusted group-level condition effect.",
+      "input_available": true,
+      "source_ids": [],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Preschool_ASD_social_video_2024"
+      ],
+      "candidates": [
+        {
+          "id": "mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "procedure": "Preserve participant identity when modelling repeated condition responses and include the covariates.",
+          "capabilities": [
+            "repeated_subject_dependence",
+            "covariate_adjustment"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired t test",
+          "procedure": "Compare two paired conditions without the requested covariate adjustment.",
+          "capabilities": [
+            "repeated_subject_dependence"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "treat_rows_independent",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent people",
+          "procedure": "Ignore participant grouping and analyse all trial rows as equivalent independent participants.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-06-no_input",
+      "scenario": "group_analysis",
+      "kind": "no_input",
+      "objective": "Estimate the condition effect with repeated participant observations and adjust for stated participant covariates.",
+      "objectives": [
+        "repeated_subject_dependence",
+        "covariate_adjustment"
+      ],
+      "context": "Participant IDs and the link between repeated rows and participant covariates have been lost.",
+      "input_available": false,
+      "source_ids": [
+        "qb",
+        "qa"
+      ],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Preschool_ASD_social_video_2024"
+      ],
+      "candidates": [
+        {
+          "id": "mixed",
+          "atom": "ATOM_group_level_glm",
+          "label": "Participant-aware group GLM/mixed model",
+          "procedure": "Preserve participant identity when modelling repeated condition responses and include the covariates.",
+          "capabilities": [
+            "repeated_subject_dependence",
+            "covariate_adjustment"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "qa",
+              "relation": "context_only",
+              "claim": "A group mixed model accounted for subject, without documenting the additional participant covariate in the supplied card."
+            },
+            {
+              "id": "qb",
+              "relation": "direct_use",
+              "claim": "The study applied a mixed-effects model with covariates to its repeated stimulus responses."
+            }
+          ]
+        },
+        {
+          "id": "paired",
+          "atom": "ATOM_paired_ttest",
+          "label": "Unadjusted paired t test",
+          "procedure": "Compare two paired conditions without the requested covariate adjustment.",
+          "capabilities": [
+            "repeated_subject_dependence"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "treat_rows_independent",
+          "atom": "ATOM_independent_ttest",
+          "label": "Treat repeated rows as independent people",
+          "procedure": "Ignore participant grouping and analyse all trial rows as equivalent independent participants.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-07-full",
+      "scenario": "leakage_safe_ml",
+      "kind": "full",
+      "objective": "Estimate performance for unseen participants while tuning hyperparameters using participant-grouped inner validation.",
+      "objectives": [
+        "unseen_participant_test",
+        "participant_grouped_inner_tuning"
+      ],
+      "context": "Participant IDs link windows and sessions. The study needs to tune model settings, with participants withheld in both outer testing and the inner validation splits.",
+      "input_available": true,
+      "source_ids": [
+        "pa",
+        "pb"
+      ],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Lyu_repeated_workload_sessions_2021"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Nested participant-grouped validation",
+          "procedure": "Use group-disjoint participants in outer testing and inner tuning, fitting learned transformations inside eligible training data.",
+          "capabilities": [
+            "unseen_participant_test",
+            "participant_grouped_inner_tuning"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "pa",
+              "relation": "direct_use",
+              "claim": "Both the outer alignment test and the inner selection process held out participants."
+            },
+            {
+              "id": "pb",
+              "relation": "context_only",
+              "claim": "The paper reports participant-disjoint outer testing but does not explicitly establish participant grouping in the inner split."
+            }
+          ]
+        },
+        {
+          "id": "fixed_loso",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Outer participant holdout without grouped tuning",
+          "procedure": "Use the paper to support participant-disjoint outer tests alone. Keep settings fixed or leave their inner grouping unspecified.",
+          "capabilities": [
+            "unseen_participant_test"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "pb",
+              "relation": "direct_use",
+              "claim": "The experiment uses outer test participants disjoint from the training participants."
+            }
+          ]
+        },
+        {
+          "id": "split_windows",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split participant windows across train and test",
+          "procedure": "Allow adjacent windows from the same participant in both training and testing even though the target is a new participant.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-07-single",
+      "scenario": "leakage_safe_ml",
+      "kind": "single",
+      "objective": "Estimate performance for unseen participants while tuning hyperparameters using participant-grouped inner validation.",
+      "objectives": [
+        "unseen_participant_test",
+        "participant_grouped_inner_tuning"
+      ],
+      "context": "Participant IDs link windows and sessions. The study needs to tune model settings, with participants withheld in both outer testing and the inner validation splits.",
+      "input_available": true,
+      "source_ids": [
+        "pa"
+      ],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Lyu_repeated_workload_sessions_2021"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Nested participant-grouped validation",
+          "procedure": "Use group-disjoint participants in outer testing and inner tuning, fitting learned transformations inside eligible training data.",
+          "capabilities": [
+            "unseen_participant_test",
+            "participant_grouped_inner_tuning"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "pa",
+              "relation": "direct_use",
+              "claim": "Both the outer alignment test and the inner selection process held out participants."
+            }
+          ]
+        },
+        {
+          "id": "fixed_loso",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Outer participant holdout without grouped tuning",
+          "procedure": "Use the paper to support participant-disjoint outer tests alone. Keep settings fixed or leave their inner grouping unspecified.",
+          "capabilities": [
+            "unseen_participant_test"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "split_windows",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split participant windows across train and test",
+          "procedure": "Allow adjacent windows from the same participant in both training and testing even though the target is a new participant.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-07-no_link",
+      "scenario": "leakage_safe_ml",
+      "kind": "no_link",
+      "objective": "Estimate performance for unseen participants while tuning hyperparameters using participant-grouped inner validation.",
+      "objectives": [
+        "unseen_participant_test",
+        "participant_grouped_inner_tuning"
+      ],
+      "context": "Participant IDs link windows and sessions. The study needs to tune model settings, with participants withheld in both outer testing and the inner validation splits.",
+      "input_available": true,
+      "source_ids": [],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Lyu_repeated_workload_sessions_2021"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Nested participant-grouped validation",
+          "procedure": "Use group-disjoint participants in outer testing and inner tuning, fitting learned transformations inside eligible training data.",
+          "capabilities": [
+            "unseen_participant_test",
+            "participant_grouped_inner_tuning"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "fixed_loso",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Outer participant holdout without grouped tuning",
+          "procedure": "Use the paper to support participant-disjoint outer tests alone. Keep settings fixed or leave their inner grouping unspecified.",
+          "capabilities": [
+            "unseen_participant_test"
+          ],
+          "conflict_control": false,
+          "links": []
+        },
+        {
+          "id": "split_windows",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split participant windows across train and test",
+          "procedure": "Allow adjacent windows from the same participant in both training and testing even though the target is a new participant.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-07-no_input",
+      "scenario": "leakage_safe_ml",
+      "kind": "no_input",
+      "objective": "Estimate performance for unseen participants while tuning hyperparameters using participant-grouped inner validation.",
+      "objectives": [
+        "unseen_participant_test",
+        "participant_grouped_inner_tuning"
+      ],
+      "context": "No participant identifiers or independent participant test collection are available, although segmented windows and labels exist.",
+      "input_available": false,
+      "source_ids": [
+        "pa",
+        "pb"
+      ],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Lyu_repeated_workload_sessions_2021"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Nested participant-grouped validation",
+          "procedure": "Use group-disjoint participants in outer testing and inner tuning, fitting learned transformations inside eligible training data.",
+          "capabilities": [
+            "unseen_participant_test",
+            "participant_grouped_inner_tuning"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "pa",
+              "relation": "direct_use",
+              "claim": "Both the outer alignment test and the inner selection process held out participants."
+            },
+            {
+              "id": "pb",
+              "relation": "context_only",
+              "claim": "The paper reports participant-disjoint outer testing but does not explicitly establish participant grouping in the inner split."
+            }
+          ]
+        },
+        {
+          "id": "fixed_loso",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Outer participant holdout without grouped tuning",
+          "procedure": "Use the paper to support participant-disjoint outer tests alone. Keep settings fixed or leave their inner grouping unspecified.",
+          "capabilities": [
+            "unseen_participant_test"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "pb",
+              "relation": "direct_use",
+              "claim": "The experiment uses outer test participants disjoint from the training participants."
+            }
+          ]
+        },
+        {
+          "id": "split_windows",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split participant windows across train and test",
+          "procedure": "Allow adjacent windows from the same participant in both training and testing even though the target is a new participant.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "V2-07-scope",
+      "scenario": "leakage_safe_ml",
+      "kind": "scope",
+      "objective": "Estimate performance for unseen participants while tuning hyperparameters using participant-grouped inner validation.",
+      "objectives": [
+        "unseen_participant_test",
+        "participant_grouped_inner_tuning"
+      ],
+      "context": "Participant IDs link windows and sessions. The study needs to tune model settings, with participants withheld in both outer testing and the inner validation splits.",
+      "input_available": true,
+      "source_ids": [
+        "pb"
+      ],
+      "groups": [
+        "Collaborative_interactions_fNIRS_2024",
+        "Lyu_repeated_workload_sessions_2021"
+      ],
+      "candidates": [
+        {
+          "id": "nested",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Nested participant-grouped validation",
+          "procedure": "Use group-disjoint participants in outer testing and inner tuning, fitting learned transformations inside eligible training data.",
+          "capabilities": [
+            "unseen_participant_test",
+            "participant_grouped_inner_tuning"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "pb",
+              "relation": "context_only",
+              "claim": "The paper reports participant-disjoint outer testing but does not explicitly establish participant grouping in the inner split."
+            }
+          ]
+        },
+        {
+          "id": "fixed_loso",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Outer participant holdout without grouped tuning",
+          "procedure": "Use the paper to support participant-disjoint outer tests alone. Keep settings fixed or leave their inner grouping unspecified.",
+          "capabilities": [
+            "unseen_participant_test"
+          ],
+          "conflict_control": false,
+          "links": [
+            {
+              "id": "pb",
+              "relation": "direct_use",
+              "claim": "The experiment uses outer test participants disjoint from the training participants."
+            }
+          ]
+        },
+        {
+          "id": "split_windows",
+          "atom": "ATOM_subject_wise_cv",
+          "label": "Randomly split participant windows across train and test",
+          "procedure": "Allow adjacent windows from the same participant in both training and testing even though the target is a new participant.",
+          "capabilities": [],
+          "conflict_control": true,
+          "links": []
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "ga": {
+      "data_group": "Age_NVC_finger_tapping_2019",
+      "study": "PMC6885078",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6885078/",
+      "locator": "Results, Fig. 4; Methods, fNIRS analysis",
+      "text": "Individual GLMs used filtered haemoglobin recordings and a canonical haemodynamic response. The resulting estimates entered a planned tapping contrast and a group comparison.",
+      "content": "full_text"
+    },
+    "gb": {
+      "data_group": "Rhythmic_versus_nonrhythmic_stepping_2024",
+      "study": "DOI:10.3389/fnhum.2024.1337504",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2024.1337504/full",
+      "locator": "Methods, fNIRS data analysis, activation",
+      "text": "The study estimated task-evoked responses with a GLM. Separate design terms represent rhythmic and non-rhythmic visual cues, and fitted beta coefficients quantify their contributions.",
+      "content": "full_text"
+    },
+    "sa": {
+      "data_group": "Grasping_TMS_repeat_recordings_2022",
+      "study": "PMID35265732",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35265732/",
+      "locator": "Abstract, Aim, Approach and Results",
+      "text": "The hand-grasping study used concurrently measured short- and long-separation channels. Measured short-channel signals entered a nuisance regression that was compared with analysis without that regression.",
+      "content": "abstract_only"
+    },
+    "sb": {
+      "data_group": "Noah_spatial_filter_comparison_2021",
+      "study": "PMC7881368",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881368/",
+      "locator": "Methods, short-channel regression; results comparing corrections",
+      "text": "In the comparison with spatial filtering, measured short-separation channels supplied nuisance regressors for artefact removal in long-separation responses.",
+      "content": "full_text"
+    },
+    "ma": {
+      "data_group": "Parkinson_staging_cohort_2025",
+      "study": "PMC12549712",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12549712/",
+      "locator": "Methods, fNIRS signal preprocessing",
+      "text": "The reported preprocessing uses temporal derivative distribution repair (TDDR) to correct motion in fNIRS traces. It describes an additional hybrid procedure for complex artefacts.",
+      "content": "full_text"
+    },
+    "mb": {
+      "data_group": "Infant_language_regions_2025",
+      "study": "PMC12432833",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12432833/",
+      "locator": "Methods, fNIRS preprocessing",
+      "text": "The analysis converts raw light intensity to optical density and uses derivative-based TDDR to reduce motion artefacts before haemoglobin conversion.",
+      "content": "full_text"
+    },
+    "ra": {
+      "data_group": "Disorders_of_consciousness_rest_2025",
+      "study": "PMC12522307",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12522307/",
+      "locator": "Methods, Data Analysis and Fig. 2",
+      "text": "Five-minute resting fNIRS scans were obtained. Pearson correlations between channel pairs produced a connectivity matrix before Fisher z transformation.",
+      "content": "full_text"
+    },
+    "rb": {
+      "data_group": "Rest_scanning_duration_tests_2017",
+      "study": "PMC5517460",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5517460/",
+      "locator": "Methods, functional connectivity and data segmentation",
+      "text": "The study split longer resting fNIRS scans into multiple time windows and estimated correlation-based functional connectivity to examine how duration affects network metrics.",
+      "content": "full_text"
+    },
+    "wa": {
+      "data_group": "Dutch_Parkinson_gait_freezing_2024",
+      "study": "PMC11369826",
+      "url": "https://academic.oup.com/braincomms/article/6/5/fcae259/7726150",
+      "locator": "Methods, fNIRS, movement and video synchronization",
+      "text": "Shared synchronization events aligned fNIRS, motion sensors and video offline. fNIRS recorded LSL markers and the movement device recorded simultaneous TTL pulses.",
+      "content": "full_text"
+    },
+    "wc": {
+      "data_group": "Natural_walk_inertial_eye_tracking_2026",
+      "study": "PMC13691998",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13691998/",
+      "locator": "Methods, synchronizing fNIRS and eye tracking",
+      "text": "Outdoor recordings were aligned by cross-correlating the two inertial sensor traces. A deliberate head movement at the start provided an additional common marker.",
+      "content": "full_text"
+    },
+    "wb": {
+      "data_group": "Linear_curvilinear_dual_task_walking_IMU_2021",
+      "study": "PMC8471068",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8471068/",
+      "locator": "Methods, fNIRS and inertial measurements",
+      "text": "The experiment recorded prefrontal fNIRS while participants performed linear and curvilinear walking tasks and used IMUs to measure gait. This description of concurrent modalities by itself does not establish a shared synchronization event.",
+      "content": "full_text"
+    },
+    "qa": {
+      "data_group": "Collaborative_interactions_fNIRS_2024",
+      "study": "PMC10790908",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10790908/",
+      "locator": "Methods §2.6, group-level statistics",
+      "text": "A mixed-effects analysis estimated different conditions while accounting for subject, using the first-level estimates and their covariance.",
+      "content": "full_text"
+    },
+    "qb": {
+      "data_group": "Preschool_ASD_social_video_2024",
+      "study": "PMC11119834",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11119834/",
+      "locator": "Statistical Analysis, mixed effects with covariates",
+      "text": "Mixed-effects inference with covariates was applied in a study comparing prefrontal fNIRS responses to repeated social video stimuli in young children.",
+      "content": "full_text"
+    },
+    "pa": {
+      "data_group": "Lyu_repeated_workload_sessions_2021",
+      "study": "PMC7790507",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790507/",
+      "locator": "Methods, subject-by-subject alignment and hyperparameter selection",
+      "text": "For between-subject alignment, the testing subject and all sessions were held out. Hyperparameters were chosen by leaving out a subject within the training data rather than tuning on the test subject.",
+      "content": "full_text"
+    },
+    "pb": {
+      "data_group": "Collaborative_interactions_fNIRS_2024",
+      "study": "PMC10790908",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10790908/",
+      "locator": "Methods §2.5, classification across participants",
+      "text": "Outer training and test sets were disjoint by participant and hyperparameters were tuned in an inner five-fold loop. The passage describes traditional inner five-fold cross-validation without specifying participant grouping there.",
+      "content": "full_text"
+    }
+  }
+}

@@ -1,6 +1,15 @@
-# fNIRS 文献提取表格设计
+# fNIRS 文献提取字段字典
 
-字段命名使用 snake_case，布尔值使用 `true/false/unknown`，未报告使用 `not_reported`，不适用使用 `not_applicable`。所有表都保留 `notes`、`needs_review`、`extractor_id`、`extraction_date`。
+本文保留文献库 v2.0.0 的开发期字段定义。前十节对应十张提取表，[行数审计](../S1_search_and_screening/extraction_table_counts.json)记录了 16,997 行数据。仓库提供字段说明、汇总和筛选后的对象表，完整的逐行提取表未公开。
+
+| 查阅目的 | 对应文件 |
+|---|---|
+| 核对检索和筛选范围 | [检索与筛选说明](../S1_search_and_screening/search_and_screening_summary.md) |
+| 核对方法、参数和文献来源 | [对象与证据链接](../S3_methodatom_traceability/README.md) |
+| 查看风险规则和报告要求 | [规则说明](../S4_risk_and_reporting_rules/README.md) |
+| 核对软件运行时使用的条目 | [fnirs-flow v1.3.3 注册表](../execution_evidence/v1.3.3/registry/README.md) |
+
+提取表使用 `snake_case` 命名，布尔字段可取 `true`、`false` 或 `unknown`。未报告的字段记为 `not_reported`，不适用的字段记为 `not_applicable`。开发期约定保留 `notes`、`needs_review`、`extractor_id` 和 `extraction_date`。公开对象表的字段以各自的 CSV 表头为准。
 
 ## 1. sources
 
@@ -227,9 +236,9 @@
 
 ## 11. v2 代码重建字段
 
-当前 CSV 已升级到 `fnirs_extraction_schema_v2_code_reconstruction`。旧字段继续保留，用于文献综述、筛选和证据追溯；新增字段用于判断一篇文献是否足以支持后续重建可执行 fNIRS pipeline 代码。
+开发期提取表采用 `fnirs_extraction_schema_v2_code_reconstruction`。原有字段用于文献筛选和证据追溯。新增字段用于判断文献是否提供了重建 fNIRS 分析流程所需的信息。
 
-新增字段的核心原则：
+### 字段填写原则
 
 - 综述字段可以是概括性文本；代码重建字段必须尽量拆成可执行参数、单位、步骤顺序和输入输出对象。
 - 不从综述、引言或背景段落中的示例参数推断本文实际代码参数。
@@ -240,7 +249,7 @@
 
 | field | description |
 |---|---|
-| schema_version | 当前结构版本，现为 `fnirs_extraction_schema_v2_code_reconstruction` |
+| schema_version | 提取表的结构版本为 `fnirs_extraction_schema_v2_code_reconstruction` |
 
 ### 11.2 sources 新增字段
 
@@ -320,51 +329,30 @@
 | executable_requirements | 还缺哪些信息才能执行 |
 | code_reconstruction_ready | 该分析行是否足以生成代码 |
 
-### 11.7 新增辅助表
+### 11.7 开发期辅助表
 
-| table | file | purpose |
-|---|---|---|
-| pipeline_steps | `outputs/literature_extraction/pipeline_steps.csv` | 项目级可执行 pipeline step 模板；把文献证据映射为 step_order、input_object、output_object、operation、software/API 和参数 |
-| reporting_checklist | `outputs/literature_extraction/reporting_checklist.csv` | 二次全文抽取清单；用于补齐代码重建必需字段 |
-| code_reconstruction_requirements | `outputs/literature_extraction/code_reconstruction_requirements.csv` | 从下游代码需求反推提取字段、默认策略和验证规则 |
+以下三类辅助表用于二次提取，未随公开快照分发，也未计入十张核心表的总行数。
 
-### 11.8 代码重建 readiness 判断
+| 表名 | 用途 |
+|---|---|
+| `pipeline_steps` | 记录步骤顺序、输入、输出、软件接口和参数 |
+| `reporting_checklist` | 记录需要返回全文核对的字段 |
+| `code_reconstruction_requirements` | 记录字段要求、默认值策略和验证规则 |
 
-运行：
+### 11.8 代码重建条件
 
-```bash
-python3 scripts/audit_code_reconstruction_readiness.py
-```
+公开仓库的[结构检查](../S5_validation_and_qa/qa_report.md)覆盖对象计数、标识符和来源引用。判断单篇文献能否支持代码重建时，还需结合场景核查下列项目。
 
-输出：
+- 原始数据格式、采样率、波长、源探距与事件来源。
+- 质量控制阈值，以及通道、参与者和试次的排除规则。
+- 预处理顺序、滤波上下限、滤波器类型与阶数，以及 MBLL 和 DPF 设置。
+- 任务 GLM 的设计矩阵、对比和组水平模型。
+- 静息态与超扫描的频段、连接指标和零模型。
+- 机器学习的验证单位、数据划分、嵌套交叉验证及折内预处理。
 
-- `outputs/literature_extraction/code_reconstruction_readiness_audit.md`
-- `outputs/literature_extraction/code_reconstruction_readiness_issues.csv`
+## 12. 从文献提取表到工作流对象
 
-若某篇文献要用于实际代码默认值或 pipeline 规则，必须先解决 readiness issue 中的 critical/high 缺口，尤其是：
-
-- raw data format、采样率、波长、源探距、事件来源；
-- QC 阈值、通道/被试/试次排除规则；
-- 预处理顺序、滤波低/高边界、滤波类型/阶数、MBLL/DPF；
-- task GLM 的 design matrix、contrast、group model；
-- resting/hyperscanning 的频段、连接指标、null model；
-- ML 的 validation unit、split、nested CV 和 preprocessing-inside-CV。
-
-## 12. v4 Flow 节点证据中间层
-
-当前文献提取不应止步于“论文方法摘要”。为了支持 fnirs-flow 的 evidence-backed node library，二次提取结果需要继续翻译为 flow 节点证据中间层。
-
-机器可读 schema：
-
-```text
-schemas/literature_flow_evidence.schema.json
-```
-
-人工提取与复核指南：
-
-```text
-docs/literature/literature_flow_evidence_schema.md
-```
+开发期的 v4 设计将二次提取结果映射为方法、候选参数和规则。[对象定义和示例](literature_flow_evidence_schema.md)与[机器可读结构](literature_flow_evidence.schema.json)说明各字段的用途。设计阶段编号、JSON 结构版本、文献库版本和软件版本分别记录。
 
 ### 12.1 新增中间对象
 
@@ -375,26 +363,24 @@ docs/literature/literature_flow_evidence_schema.md
 | FlowSlotContract | 约束某个 flow slot 可接受的 operation、node type、输入输出和风险规则 |
 | RiskRuleCandidate | 从方法学风险、综述或指南生成的验证规则候选 |
 | ReportingRequirement | 从 review/guideline/报告缺口生成的最低报告要求 |
+| AtomEvidenceLink | 记录来源、证据用途、目标对象类型和可用的目标标识符 |
 | NodeEvidenceLink | 把 atom、参数候选、风险规则和报告要求链接到 node template |
 | ReadinessProfile | 定义某类 node 从文献证据进入可执行状态所需的最小字段集 |
 
-### 12.2 推荐新增 CSV 文件
+### 12.2 公开快照中的对象表
 
-| file | description |
+| 内容 | 可下载的表 |
 |---|---|
-| `outputs/literature_extraction/method_atoms.csv` | 每行一个方法原子 |
-| `outputs/literature_extraction/parameter_candidates.csv` | 每行一个参数候选或参数范围 |
-| `outputs/literature_extraction/flow_slot_contracts.csv` | 每行一个 flow slot 合约 |
-| `outputs/literature_extraction/risk_rule_candidates.csv` | 每行一个风险规则候选 |
-| `outputs/literature_extraction/reporting_requirements.csv` | 每行一个报告要求 |
-| `outputs/literature_extraction/node_evidence_links.csv` | 每行一个 node-template 与证据的映射 |
-| `outputs/literature_extraction/readiness_profiles.csv` | 每行一个 node 类型的 readiness 字段要求 |
+| 方法与候选参数 | [方法](../S3_methodatom_traceability/method_atoms.csv)、[候选参数](../S3_methodatom_traceability/parameter_candidates.csv) |
+| 工作流结构 | [槽位约束](../S3_methodatom_traceability/flow_slot_contracts.csv)、[适配器](../S3_methodatom_traceability/adapter_definitions.csv)、[模板](../S3_methodatom_traceability/templates.csv) |
+| 规则与报告 | [风险规则](../S4_risk_and_reporting_rules/risk_rule_candidates.csv)、[报告要求](../S4_risk_and_reporting_rules/reporting_requirements.csv) |
+| 证据追溯 | [证据链接](../S3_methodatom_traceability/atom_evidence_links.csv)、[来源索引](../S3_methodatom_traceability/sources.csv) |
 
-CSV 中复杂字段使用 JSON 字符串，例如 `parameters`、`parameter_status`、`evidence_refs`、`missing_for_execution`。
+公开快照以 `AtomEvidenceLink` 保存证据关系。`NodeEvidenceLink` 和 `ReadinessProfile` 在 JSON 结构中有定义，仓库没有单独发布这两类 CSV。
 
 ### 12.3 evidence_use 路由
 
-每条证据必须明确用途：
+下表列出开发期允许的分类。v2.0.0 的实际链接表使用 `method_atom`、`risk_rule` 和 `background_only` 三类。
 
 | evidence_use | 路由 |
 |---|---|
@@ -406,7 +392,7 @@ CSV 中复杂字段使用 JSON 字符串，例如 `parameters`、`parameter_stat
 | background_only | 保留为背景，不进入节点库 |
 | exclude | 排除，不进入 evidence-backed flow |
 
-### 12.4 readiness 不再只看是否有行
+### 12.4 进入节点库的条件
 
 `code_reconstruction_ready=true` 只能表示原始提取表有足够代码重建信息；进入 node library 还必须满足对应 `ReadinessProfile`。
 

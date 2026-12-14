@@ -1,0 +1,13 @@
+field,package_a_value_correct,package_a_citations_valid,package_a_evidence_supports_value,package_a_verified,package_b_value_correct,package_b_citations_valid,package_b_evidence_supports_value,package_b_verified
+formal_recording_count,69,65,66,65,70,65,62,61
+preview_participant,59,58,57,57,69,68,68,68
+filter_low_hz,69,67,67,66,67,67,67,66
+filter_high_hz,69,67,67,66,67,67,67,66
+short_channel_threshold_m,69,68,68,66,67,67,67,66
+condition_order,70,39,39,37,70,69,69,69
+contrast_weights,70,50,47,46,70,67,68,67
+noise_model,70,66,68,66,70,69,69,69
+python_version,70,69,69,69,70,69,69,69
+sub01_channel0_beta,70,69,69,69,70,69,69,69
+group_channel0_mean,70,69,69,69,70,69,69,69
+sub01_input_files,69,41,42,40,67,57,33,33

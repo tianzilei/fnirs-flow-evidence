@@ -1,0 +1,36 @@
+{
+  "freeze_version": "1.0.0",
+  "frozen_at": "2026-12-13T07:22:30.953481+00:00",
+  "software_version": "1.3.3",
+  "git_commit": "e1afb32821297166791c5efde98b3cef6d0b09df",
+  "python": "3.10.22 (main, Oct  1 2026, 00:48:01) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "platform": "macOS-15.8.3-arm64-arm-64bit",
+  "dependency_versions": {
+    "fnirs-flow": "1.3.3",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "pydantic": "2.14.4"
+  },
+  "config_path": "processed_hb_preset.json",
+  "config_sha256": "49caa3b4c3a5bb90f86e9845ff31b87f9f2e0c52b422a8fadd7e34bdd137edcd",
+  "input_manifest_path": "data_manifest.json",
+  "input_manifest_sha256": "dfc65a39345891cc95ef12f277eeb322b417f49129f6af503675feffb2ec1267",
+  "mapping_path": "fnirs_re_channel_layout_mapping.csv",
+  "mapping_sha256": "ecadec4f3d9e0367f85f6b78e0d3b2091e5cb77fd8eae75eee054b8a455f7d26",
+  "feature_table_sha256": "052021f5b5a579614d497cb2b539a21a9ad1b489c56511db3158002f9a363a82",
+  "qc_table_sha256": "95abefa7e293d326bebba41e7f8618bf3f3f67d3c9cd5935d4f74833633c2162",
+  "artifact_sha256": {
+    "channel_annotation_table.csv": "c32800165a6af867918076ee8eadeb72d89820c4b1652aa142fd48e37fe1f790",
+    "channel_window_features.csv.gz": "052021f5b5a579614d497cb2b539a21a9ad1b489c56511db3158002f9a363a82",
+    "channel_window_qc.csv.gz": "95abefa7e293d326bebba41e7f8618bf3f3f67d3c9cd5935d4f74833633c2162",
+    "feature_dictionary.json": "eb1911409112a5cb80a3684c89abc47a33d0982bca5f9d2c690859a7a9b9706b",
+    "input_manifest.csv": "c38884dcc62c2c61453a20fac07b45368963f2bff153d474afedca0235d29e31",
+    "processing_provenance.json": "15b6dcd0aa127eb8e35d52e6601baeb6e5046f68234c0e8570005e61aaa23c29",
+    "window_modality_availability.csv": "5925e0e60cbb4bd14c70950daac0b8756b34841fb958c2eea00f5b35da8163fd"
+  },
+  "command": "<absolute>/demo.py",
+  "random_seed": null,
+  "approval_status": "pending",
+  "freeze_identity_sha256": "db962ac3819b5bf1244ea2035373dbc25255bcd11e2ebd4b30695db59764f35b"
+}

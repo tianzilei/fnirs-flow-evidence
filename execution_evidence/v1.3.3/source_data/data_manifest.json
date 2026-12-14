@@ -1,0 +1,422 @@
+{
+  "schema_version": "0.1.0",
+  "dataset_id": "project-local-data",
+  "source": {
+    "kind": "local_bids_nirs",
+    "url": "",
+    "doi": "",
+    "citation": ""
+  },
+  "local_root": "",
+  "external_data_uri_prefix": "external-data://project-local-data/",
+  "files": [
+    {
+      "path": "external-data://project-local-data/.gitignore",
+      "uri": "external-data://project-local-data/.gitignore",
+      "size_bytes": 22,
+      "modified_at": "2026-12-13T07:17:56.919892+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/CITATION.cff",
+      "uri": "external-data://project-local-data/CITATION.cff",
+      "size_bytes": 350,
+      "modified_at": "2026-12-13T07:17:56.920882+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/README.md",
+      "uri": "external-data://project-local-data/README.md",
+      "size_bytes": 2624,
+      "modified_at": "2026-12-13T07:17:56.924359+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/dataset_description.json",
+      "uri": "external-data://project-local-data/dataset_description.json",
+      "size_bytes": 139,
+      "modified_at": "2026-12-13T07:17:56.922028+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/participants.json",
+      "uri": "external-data://project-local-data/participants.json",
+      "size_bytes": 553,
+      "modified_at": "2026-12-13T07:17:56.922598+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/participants.tsv",
+      "uri": "external-data://project-local-data/participants.tsv",
+      "size_bytes": 110,
+      "modified_at": "2026-12-13T07:17:56.923367+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-01/nirs/sub-01_coordsystem.json",
+      "uri": "external-data://project-local-data/sub-01/nirs/sub-01_coordsystem.json",
+      "size_bytes": 521,
+      "modified_at": "2026-12-13T07:17:56.928375+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-01/nirs/sub-01_optodes.tsv",
+      "uri": "external-data://project-local-data/sub-01/nirs/sub-01_optodes.tsv",
+      "size_bytes": 1765,
+      "modified_at": "2026-12-13T07:17:56.929143+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_channels.tsv",
+      "uri": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_channels.tsv",
+      "size_bytes": 6490,
+      "modified_at": "2026-12-13T07:17:56.929779+00:00",
+      "role": "channels"
+    },
+    {
+      "path": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_events.tsv",
+      "uri": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_events.tsv",
+      "size_bytes": 2929,
+      "modified_at": "2026-12-13T07:17:56.930814+00:00",
+      "role": "events"
+    },
+    {
+      "path": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_nirs.json",
+      "uri": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_nirs.json",
+      "size_bytes": 480,
+      "modified_at": "2026-12-13T07:17:56.931904+00:00",
+      "role": "nirs_sidecar"
+    },
+    {
+      "path": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_nirs.snirf",
+      "size_bytes": 10765840,
+      "modified_at": "2026-12-13T07:17:56.975558+00:00",
+      "role": "raw_snirf"
+    },
+    {
+      "path": "external-data://project-local-data/sub-01/sub-01_scans.tsv",
+      "uri": "external-data://project-local-data/sub-01/sub-01_scans.tsv",
+      "size_bytes": 85,
+      "modified_at": "2026-12-13T07:17:56.926139+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-02/nirs/sub-02_coordsystem.json",
+      "uri": "external-data://project-local-data/sub-02/nirs/sub-02_coordsystem.json",
+      "size_bytes": 521,
+      "modified_at": "2026-12-13T07:17:56.979410+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-02/nirs/sub-02_optodes.tsv",
+      "uri": "external-data://project-local-data/sub-02/nirs/sub-02_optodes.tsv",
+      "size_bytes": 1765,
+      "modified_at": "2026-12-13T07:17:56.980093+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_channels.tsv",
+      "uri": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_channels.tsv",
+      "size_bytes": 6490,
+      "modified_at": "2026-12-13T07:17:56.980866+00:00",
+      "role": "channels"
+    },
+    {
+      "path": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_events.tsv",
+      "uri": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_events.tsv",
+      "size_bytes": 2905,
+      "modified_at": "2026-12-13T07:17:56.981737+00:00",
+      "role": "events"
+    },
+    {
+      "path": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_nirs.json",
+      "uri": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_nirs.json",
+      "size_bytes": 480,
+      "modified_at": "2026-12-13T07:17:56.982991+00:00",
+      "role": "nirs_sidecar"
+    },
+    {
+      "path": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_nirs.snirf",
+      "size_bytes": 8777224,
+      "modified_at": "2026-12-13T07:17:57.013089+00:00",
+      "role": "raw_snirf"
+    },
+    {
+      "path": "external-data://project-local-data/sub-02/sub-02_scans.tsv",
+      "uri": "external-data://project-local-data/sub-02/sub-02_scans.tsv",
+      "size_bytes": 85,
+      "modified_at": "2026-12-13T07:17:56.977718+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-03/nirs/sub-03_coordsystem.json",
+      "uri": "external-data://project-local-data/sub-03/nirs/sub-03_coordsystem.json",
+      "size_bytes": 521,
+      "modified_at": "2026-12-13T07:17:57.022554+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-03/nirs/sub-03_optodes.tsv",
+      "uri": "external-data://project-local-data/sub-03/nirs/sub-03_optodes.tsv",
+      "size_bytes": 1765,
+      "modified_at": "2026-12-13T07:17:57.023337+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_channels.tsv",
+      "uri": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_channels.tsv",
+      "size_bytes": 6490,
+      "modified_at": "2026-12-13T07:17:57.025535+00:00",
+      "role": "channels"
+    },
+    {
+      "path": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_events.tsv",
+      "uri": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_events.tsv",
+      "size_bytes": 2916,
+      "modified_at": "2026-12-13T07:17:57.026210+00:00",
+      "role": "events"
+    },
+    {
+      "path": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_nirs.json",
+      "uri": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_nirs.json",
+      "size_bytes": 480,
+      "modified_at": "2026-12-13T07:17:57.028446+00:00",
+      "role": "nirs_sidecar"
+    },
+    {
+      "path": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_nirs.snirf",
+      "size_bytes": 8775856,
+      "modified_at": "2026-12-13T07:17:57.060913+00:00",
+      "role": "raw_snirf"
+    },
+    {
+      "path": "external-data://project-local-data/sub-03/sub-03_scans.tsv",
+      "uri": "external-data://project-local-data/sub-03/sub-03_scans.tsv",
+      "size_bytes": 85,
+      "modified_at": "2026-12-13T07:17:57.015569+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-04/nirs/sub-04_coordsystem.json",
+      "uri": "external-data://project-local-data/sub-04/nirs/sub-04_coordsystem.json",
+      "size_bytes": 521,
+      "modified_at": "2026-12-13T07:17:57.598498+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-04/nirs/sub-04_optodes.tsv",
+      "uri": "external-data://project-local-data/sub-04/nirs/sub-04_optodes.tsv",
+      "size_bytes": 1765,
+      "modified_at": "2026-12-13T07:17:57.599504+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_channels.tsv",
+      "uri": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_channels.tsv",
+      "size_bytes": 6490,
+      "modified_at": "2026-12-13T07:17:57.600340+00:00",
+      "role": "channels"
+    },
+    {
+      "path": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_events.tsv",
+      "uri": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_events.tsv",
+      "size_bytes": 2930,
+      "modified_at": "2026-12-13T07:17:57.601011+00:00",
+      "role": "events"
+    },
+    {
+      "path": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_nirs.json",
+      "uri": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_nirs.json",
+      "size_bytes": 479,
+      "modified_at": "2026-12-13T07:17:57.601668+00:00",
+      "role": "nirs_sidecar"
+    },
+    {
+      "path": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_nirs.snirf",
+      "size_bytes": 10712032,
+      "modified_at": "2026-12-13T07:17:57.637087+00:00",
+      "role": "raw_snirf"
+    },
+    {
+      "path": "external-data://project-local-data/sub-04/sub-04_scans.tsv",
+      "uri": "external-data://project-local-data/sub-04/sub-04_scans.tsv",
+      "size_bytes": 85,
+      "modified_at": "2026-12-13T07:17:57.112848+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-05/nirs/sub-05_coordsystem.json",
+      "uri": "external-data://project-local-data/sub-05/nirs/sub-05_coordsystem.json",
+      "size_bytes": 521,
+      "modified_at": "2026-12-13T07:17:57.641361+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-05/nirs/sub-05_optodes.tsv",
+      "uri": "external-data://project-local-data/sub-05/nirs/sub-05_optodes.tsv",
+      "size_bytes": 1765,
+      "modified_at": "2026-12-13T07:17:57.641859+00:00",
+      "role": "metadata"
+    },
+    {
+      "path": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_channels.tsv",
+      "uri": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_channels.tsv",
+      "size_bytes": 6490,
+      "modified_at": "2026-12-13T07:17:57.642888+00:00",
+      "role": "channels"
+    },
+    {
+      "path": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_events.tsv",
+      "uri": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_events.tsv",
+      "size_bytes": 2941,
+      "modified_at": "2026-12-13T07:17:57.643677+00:00",
+      "role": "events"
+    },
+    {
+      "path": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_nirs.json",
+      "uri": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_nirs.json",
+      "size_bytes": 480,
+      "modified_at": "2026-12-13T07:17:57.644512+00:00",
+      "role": "nirs_sidecar"
+    },
+    {
+      "path": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_nirs.snirf",
+      "size_bytes": 10660048,
+      "modified_at": "2026-12-13T07:17:57.688126+00:00",
+      "role": "raw_snirf"
+    },
+    {
+      "path": "external-data://project-local-data/sub-05/sub-05_scans.tsv",
+      "uri": "external-data://project-local-data/sub-05/sub-05_scans.tsv",
+      "size_bytes": 85,
+      "modified_at": "2026-12-13T07:17:57.639784+00:00",
+      "role": "metadata"
+    }
+  ],
+  "subject_session_runs": [
+    {
+      "subject": "01",
+      "session": "",
+      "run": "",
+      "task": "tapping",
+      "path": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_nirs.snirf",
+      "relative_path": "sub-01/nirs/sub-01_task-tapping_nirs.snirf",
+      "size_bytes": 10765840,
+      "modified_at": "2026-12-13T07:17:56.975558+00:00",
+      "source_file_role": "raw_snirf",
+      "events_path": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_events.tsv",
+      "events_uri": "external-data://project-local-data/sub-01/nirs/sub-01_task-tapping_events.tsv"
+    },
+    {
+      "subject": "02",
+      "session": "",
+      "run": "",
+      "task": "tapping",
+      "path": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_nirs.snirf",
+      "relative_path": "sub-02/nirs/sub-02_task-tapping_nirs.snirf",
+      "size_bytes": 8777224,
+      "modified_at": "2026-12-13T07:17:57.013089+00:00",
+      "source_file_role": "raw_snirf",
+      "events_path": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_events.tsv",
+      "events_uri": "external-data://project-local-data/sub-02/nirs/sub-02_task-tapping_events.tsv"
+    },
+    {
+      "subject": "03",
+      "session": "",
+      "run": "",
+      "task": "tapping",
+      "path": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_nirs.snirf",
+      "relative_path": "sub-03/nirs/sub-03_task-tapping_nirs.snirf",
+      "size_bytes": 8775856,
+      "modified_at": "2026-12-13T07:17:57.060913+00:00",
+      "source_file_role": "raw_snirf",
+      "events_path": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_events.tsv",
+      "events_uri": "external-data://project-local-data/sub-03/nirs/sub-03_task-tapping_events.tsv"
+    },
+    {
+      "subject": "04",
+      "session": "",
+      "run": "",
+      "task": "tapping",
+      "path": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_nirs.snirf",
+      "relative_path": "sub-04/nirs/sub-04_task-tapping_nirs.snirf",
+      "size_bytes": 10712032,
+      "modified_at": "2026-12-13T07:17:57.637087+00:00",
+      "source_file_role": "raw_snirf",
+      "events_path": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_events.tsv",
+      "events_uri": "external-data://project-local-data/sub-04/nirs/sub-04_task-tapping_events.tsv"
+    },
+    {
+      "subject": "05",
+      "session": "",
+      "run": "",
+      "task": "tapping",
+      "path": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_nirs.snirf",
+      "uri": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_nirs.snirf",
+      "relative_path": "sub-05/nirs/sub-05_task-tapping_nirs.snirf",
+      "size_bytes": 10660048,
+      "modified_at": "2026-12-13T07:17:57.688126+00:00",
+      "source_file_role": "raw_snirf",
+      "events_path": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_events.tsv",
+      "events_uri": "external-data://project-local-data/sub-05/nirs/sub-05_task-tapping_events.tsv"
+    }
+  ],
+  "metadata_tables": [
+    {
+      "path": "external-data://project-local-data/participants.tsv",
+      "uri": "external-data://project-local-data/participants.tsv",
+      "table_kind": "participant",
+      "format": "tsv",
+      "id_column": "participant_id",
+      "include_column": "include",
+      "encoding": "utf-8-sig",
+      "delimiter": "tab",
+      "id_normalization": "bids_exact",
+      "size_bytes": 110,
+      "modified_at": "2026-12-13T07:17:56.923367+00:00",
+      "columns": [
+        {
+          "name": "participant_id",
+          "inferred_type": "categorical",
+          "missing_count": 0,
+          "unique_count": 5,
+          "possible_sensitive": false
+        },
+        {
+          "name": "age",
+          "inferred_type": "numeric",
+          "missing_count": 0,
+          "unique_count": 5,
+          "possible_sensitive": false
+        },
+        {
+          "name": "sex",
+          "inferred_type": "categorical",
+          "missing_count": 0,
+          "unique_count": 2,
+          "possible_sensitive": false
+        },
+        {
+          "name": "hand",
+          "inferred_type": "empty",
+          "missing_count": 5,
+          "unique_count": 0,
+          "possible_sensitive": false
+        }
+      ]
+    }
+  ],
+  "access_instructions": "Bind external-data://project-local-data/ to the local BIDS-NIRS dataset directory.",
+  "license": "",
+  "created_at": "2026-12-13T07:18:59.607996+00:00",
+  "requires_data_binding": true
+}

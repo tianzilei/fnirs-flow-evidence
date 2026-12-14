@@ -1,0 +1,58 @@
+{
+  "atoms": [
+    {
+      "atom_type": "optical_density",
+      "operation": "optical_density",
+      "category": "preprocessing",
+      "config": {
+        "parameters": {}
+      },
+      "source": "homer3_import",
+      "source_function": "hmrR_Intensity2OD"
+    },
+    {
+      "atom_type": "tddr_motion",
+      "operation": "motion_correction",
+      "category": "preprocessing",
+      "config": {
+        "parameters": {
+          "method": "tddr"
+        }
+      },
+      "source": "homer3_import",
+      "source_function": "hmrR_MotionCorrectTD"
+    },
+    {
+      "atom_type": "bandpass_filter",
+      "operation": "filtering",
+      "category": "preprocessing",
+      "config": {
+        "parameters": {
+          "h_freq": 0.2,
+          "l_freq": 0.01,
+          "filter_type": "bandpass"
+        }
+      },
+      "source": "homer3_import",
+      "source_function": "hmrR_BandpassFilt"
+    },
+    {
+      "atom_type": "beer_lambert_law",
+      "operation": "beer_lambert_law",
+      "category": "preprocessing",
+      "config": {
+        "parameters": {
+          "ppf": 6.0
+        }
+      },
+      "source": "homer3_import",
+      "source_function": "hmrR_OD2Conc"
+    }
+  ],
+  "unmapped_functions": [],
+  "warnings": [
+    "UNMAPPED_HOMER3_PARAMETERS: hmrR_BandpassFilt: Order (no fnirs-flow equivalent; values were not imported)"
+  ],
+  "source_format": "homer3_json",
+  "source_path": "source_data/adapters/homer3_process_config.json"
+}

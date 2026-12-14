@@ -1,0 +1,1753 @@
+{
+  "schema_version": "0.1.0",
+  "flow_id": "imaging",
+  "atoms": [
+    {
+      "atom_id": "model760",
+      "atom_type": "dot_adjoint_sensitivity",
+      "template_id": "atom_dot_adjoint_sensitivity",
+      "operation": "dot_adjoint_sensitivity",
+      "description": "Combine paired source and detector fluences with reciprocal readings and voxel volume at one wavelength. Photon simulation runs upstream.",
+      "reference": "EQ_HarmeningDOT_dot_adjoint_sensitivity",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_dot_adjoint_sensitivity",
+        "name": "Adjoint DOT sensitivity from matched fluences",
+        "category": "analysis",
+        "atom_type": "dot_adjoint_sensitivity",
+        "operation": "dot_adjoint_sensitivity",
+        "description": "Combine paired source and detector fluences with reciprocal readings and voxel volume at one wavelength. Photon simulation runs upstream.",
+        "default_config": {
+          "voxel_volume_mm3": null,
+          "observations": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "voxel_volume_mm3": {
+            "type": "number",
+            "control": "number",
+            "exclusiveMinimum": 0
+          },
+          "observations": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "voxel_volume_mm3": null,
+            "observations": null
+          },
+          "parameter_status": {
+            "voxel_volume_mm3": "candidate",
+            "observations": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_dot_adjoint_sensitivity",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "PairedFluences",
+            "required": false,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "OpticalSensitivity",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_dot_adjoint_sensitivity"
+        ],
+        "reference": "EQ_HarmeningDOT_dot_adjoint_sensitivity",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "e450738df11fefa03114415bf18bc9fa71c6cb57f11577b908e8b84929ec20b2",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "voxel_volume_mm3": 1,
+        "observations": "{\"channel_names\": [\"S1_D1 760\", \"S2_D2 760\", \"S3_D3 760\"], \"wavelength_nm\": 760, \"mni_mm\": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]], \"brain_mask\": [true, true, true], \"source_fluence\": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]], \"detector_fluence\": [[1.0, 1.0, 1.0], [1.0, 1.0, 1.0], [1.0, 1.0, 1.0]], \"reciprocal_fluence\": [[1.0, 1.0], [1.0, 1.0], [1.0, 1.0]]}"
+      },
+      "parameter_sources": {
+        "voxel_volume_mm3": "flow_config",
+        "observations": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_dot_adjoint_sensitivity"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": []
+    },
+    {
+      "atom_id": "model850",
+      "atom_type": "dot_adjoint_sensitivity",
+      "template_id": "atom_dot_adjoint_sensitivity",
+      "operation": "dot_adjoint_sensitivity",
+      "description": "Combine paired source and detector fluences with reciprocal readings and voxel volume at one wavelength. Photon simulation runs upstream.",
+      "reference": "EQ_HarmeningDOT_dot_adjoint_sensitivity",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_dot_adjoint_sensitivity",
+        "name": "Adjoint DOT sensitivity from matched fluences",
+        "category": "analysis",
+        "atom_type": "dot_adjoint_sensitivity",
+        "operation": "dot_adjoint_sensitivity",
+        "description": "Combine paired source and detector fluences with reciprocal readings and voxel volume at one wavelength. Photon simulation runs upstream.",
+        "default_config": {
+          "voxel_volume_mm3": null,
+          "observations": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "voxel_volume_mm3": {
+            "type": "number",
+            "control": "number",
+            "exclusiveMinimum": 0
+          },
+          "observations": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "voxel_volume_mm3": null,
+            "observations": null
+          },
+          "parameter_status": {
+            "voxel_volume_mm3": "candidate",
+            "observations": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_dot_adjoint_sensitivity",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "PairedFluences",
+            "required": false,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "OpticalSensitivity",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_dot_adjoint_sensitivity"
+        ],
+        "reference": "EQ_HarmeningDOT_dot_adjoint_sensitivity",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "e450738df11fefa03114415bf18bc9fa71c6cb57f11577b908e8b84929ec20b2",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "voxel_volume_mm3": 1,
+        "observations": "{\"channel_names\": [\"S1_D1 850\", \"S2_D2 850\", \"S3_D3 850\"], \"wavelength_nm\": 850, \"mni_mm\": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]], \"brain_mask\": [true, true, true], \"source_fluence\": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]], \"detector_fluence\": [[1.0, 1.0, 1.0], [1.0, 1.0, 1.0], [1.0, 1.0, 1.0]], \"reciprocal_fluence\": [[1.0, 1.0], [1.0, 1.0], [1.0, 1.0]]}"
+      },
+      "parameter_sources": {
+        "voxel_volume_mm3": "flow_config",
+        "observations": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_dot_adjoint_sensitivity"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": []
+    },
+    {
+      "atom_id": "coverage760",
+      "atom_type": "cortical_reachability",
+      "template_id": "atom_cortical_reachability",
+      "operation": "cortical_reachability",
+      "description": "Apply an explicit threshold to summed channel sensitivities in mm and retain brain locations only.",
+      "reference": "EQ_HarmeningDOT_cortical_reachability",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_cortical_reachability",
+        "name": "Cortical sensitivity mask",
+        "category": "analysis",
+        "atom_type": "cortical_reachability",
+        "operation": "cortical_reachability",
+        "description": "Apply an explicit threshold to summed channel sensitivities in mm and retain brain locations only.",
+        "default_config": {
+          "minimum_sensitivity_mm": null,
+          "observations": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "minimum_sensitivity_mm": {
+            "type": "number",
+            "control": "number",
+            "minimum": 0
+          },
+          "observations": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "minimum_sensitivity_mm": null,
+            "observations": null
+          },
+          "parameter_status": {
+            "minimum_sensitivity_mm": "candidate",
+            "observations": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_cortical_reachability",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "OpticalSensitivity",
+            "required": false,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "CoveredSensitivity",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_cortical_reachability"
+        ],
+        "reference": "EQ_HarmeningDOT_cortical_reachability",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "602b418a74627adc6c337fab35aaa241f3314cad42c2646cfda5f9fadba8594b",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "minimum_sensitivity_mm": 0,
+        "observations": null
+      },
+      "parameter_sources": {
+        "minimum_sensitivity_mm": "flow_config",
+        "observations": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_cortical_reachability"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "model760"
+      ]
+    },
+    {
+      "atom_id": "coverage850",
+      "atom_type": "cortical_reachability",
+      "template_id": "atom_cortical_reachability",
+      "operation": "cortical_reachability",
+      "description": "Apply an explicit threshold to summed channel sensitivities in mm and retain brain locations only.",
+      "reference": "EQ_HarmeningDOT_cortical_reachability",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_cortical_reachability",
+        "name": "Cortical sensitivity mask",
+        "category": "analysis",
+        "atom_type": "cortical_reachability",
+        "operation": "cortical_reachability",
+        "description": "Apply an explicit threshold to summed channel sensitivities in mm and retain brain locations only.",
+        "default_config": {
+          "minimum_sensitivity_mm": null,
+          "observations": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "minimum_sensitivity_mm": {
+            "type": "number",
+            "control": "number",
+            "minimum": 0
+          },
+          "observations": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "minimum_sensitivity_mm": null,
+            "observations": null
+          },
+          "parameter_status": {
+            "minimum_sensitivity_mm": "candidate",
+            "observations": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_cortical_reachability",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "OpticalSensitivity",
+            "required": false,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "CoveredSensitivity",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_cortical_reachability"
+        ],
+        "reference": "EQ_HarmeningDOT_cortical_reachability",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "602b418a74627adc6c337fab35aaa241f3314cad42c2646cfda5f9fadba8594b",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "minimum_sensitivity_mm": 0,
+        "observations": null
+      },
+      "parameter_sources": {
+        "minimum_sensitivity_mm": "flow_config",
+        "observations": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_cortical_reachability"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "model850"
+      ]
+    },
+    {
+      "atom_id": "inverse760",
+      "atom_type": "dot_spatial_inverse",
+      "template_id": "atom_dot_spatial_inverse",
+      "operation": "dot_spatial_inverse",
+      "description": "Solve the spatially regularized inverse per wavelength using separate brain and scalp depth penalties.",
+      "reference": "EQ_HarmeningDOT_dot_spatial_inverse",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_dot_spatial_inverse",
+        "name": "Two-compartment DOT inverse",
+        "category": "analysis",
+        "atom_type": "dot_spatial_inverse",
+        "operation": "dot_spatial_inverse",
+        "description": "Solve the spatially regularized inverse per wavelength using separate brain and scalp depth penalties.",
+        "default_config": {
+          "lambda1": null,
+          "lambda2_brain": null,
+          "lambda2_scalp": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "lambda1": {
+            "type": "number",
+            "control": "number",
+            "exclusiveMinimum": 0
+          },
+          "lambda2_brain": {
+            "type": "number",
+            "control": "number",
+            "minimum": 0
+          },
+          "lambda2_scalp": {
+            "type": "number",
+            "control": "number",
+            "minimum": 0,
+            "description": "Required if the sensitivity matrix contains any scalp columns. Zero is valid."
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "lambda1": null,
+            "lambda2_brain": null,
+            "lambda2_scalp": null
+          },
+          "parameter_status": {
+            "lambda1": "candidate",
+            "lambda2_brain": "candidate",
+            "lambda2_scalp": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_dot_spatial_inverse",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "CoveredSensitivity",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "SpatialInverse",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_dot_spatial_inverse"
+        ],
+        "reference": "EQ_HarmeningDOT_dot_spatial_inverse",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "4ae52f5ade2f295e748b171b43044e50cee9b716e417966d3a799771067eb1dc",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "lambda1": 0.5,
+        "lambda2_brain": 0.1,
+        "lambda2_scalp": null
+      },
+      "parameter_sources": {
+        "lambda1": "flow_config",
+        "lambda2_brain": "flow_config",
+        "lambda2_scalp": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_dot_spatial_inverse"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "coverage760"
+      ]
+    },
+    {
+      "atom_id": "inverse850",
+      "atom_type": "dot_spatial_inverse",
+      "template_id": "atom_dot_spatial_inverse",
+      "operation": "dot_spatial_inverse",
+      "description": "Solve the spatially regularized inverse per wavelength using separate brain and scalp depth penalties.",
+      "reference": "EQ_HarmeningDOT_dot_spatial_inverse",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_dot_spatial_inverse",
+        "name": "Two-compartment DOT inverse",
+        "category": "analysis",
+        "atom_type": "dot_spatial_inverse",
+        "operation": "dot_spatial_inverse",
+        "description": "Solve the spatially regularized inverse per wavelength using separate brain and scalp depth penalties.",
+        "default_config": {
+          "lambda1": null,
+          "lambda2_brain": null,
+          "lambda2_scalp": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "lambda1": {
+            "type": "number",
+            "control": "number",
+            "exclusiveMinimum": 0
+          },
+          "lambda2_brain": {
+            "type": "number",
+            "control": "number",
+            "minimum": 0
+          },
+          "lambda2_scalp": {
+            "type": "number",
+            "control": "number",
+            "minimum": 0,
+            "description": "Required if the sensitivity matrix contains any scalp columns. Zero is valid."
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "lambda1": null,
+            "lambda2_brain": null,
+            "lambda2_scalp": null
+          },
+          "parameter_status": {
+            "lambda1": "candidate",
+            "lambda2_brain": "candidate",
+            "lambda2_scalp": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_dot_spatial_inverse",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "CoveredSensitivity",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "SpatialInverse",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_dot_spatial_inverse"
+        ],
+        "reference": "EQ_HarmeningDOT_dot_spatial_inverse",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "4ae52f5ade2f295e748b171b43044e50cee9b716e417966d3a799771067eb1dc",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "lambda1": 0.5,
+        "lambda2_brain": 0.1,
+        "lambda2_scalp": null
+      },
+      "parameter_sources": {
+        "lambda1": "flow_config",
+        "lambda2_brain": "flow_config",
+        "lambda2_scalp": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_dot_spatial_inverse"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "coverage850"
+      ]
+    },
+    {
+      "atom_id": "image760",
+      "atom_type": "dot_absorption_reconstruction",
+      "template_id": "atom_dot_absorption_reconstruction",
+      "operation": "dot_absorption_reconstruction",
+      "description": "Map natural-log OD rows by channel name. Output absorption change per mm at covered brain locations.",
+      "reference": "EQ_HarmeningDOT_dot_absorption_reconstruction",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_dot_absorption_reconstruction",
+        "name": "DOT absorption image from a labelled inverse",
+        "category": "analysis",
+        "atom_type": "dot_absorption_reconstruction",
+        "operation": "dot_absorption_reconstruction",
+        "description": "Map natural-log OD rows by channel name. Output absorption change per mm at covered brain locations.",
+        "default_config": {
+          "channel_names": null,
+          "alignment_id": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "channel_names": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          },
+          "alignment_id": {
+            "type": "text",
+            "control": "text",
+            "description": "For arrays, supply the same unique recording and retained-sample ID on both branches."
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "channel_names": null,
+            "alignment_id": null
+          },
+          "parameter_status": {
+            "channel_names": "candidate",
+            "alignment_id": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_dot_absorption_reconstruction",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "inverse",
+            "direction": "in",
+            "schema": "SpatialInverse",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "AbsorptionImage",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_dot_absorption_reconstruction"
+        ],
+        "reference": "EQ_HarmeningDOT_dot_absorption_reconstruction",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "fa38edd4a3cef67d3206ff9fa87ee325782e0de93f6616e828405b2ae36baa39",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "channel_names": null,
+        "alignment_id": null
+      },
+      "parameter_sources": {
+        "channel_names": "flow_config",
+        "alignment_id": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_dot_absorption_reconstruction"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "inverse760"
+      ]
+    },
+    {
+      "atom_id": "image850",
+      "atom_type": "dot_absorption_reconstruction",
+      "template_id": "atom_dot_absorption_reconstruction",
+      "operation": "dot_absorption_reconstruction",
+      "description": "Map natural-log OD rows by channel name. Output absorption change per mm at covered brain locations.",
+      "reference": "EQ_HarmeningDOT_dot_absorption_reconstruction",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_dot_absorption_reconstruction",
+        "name": "DOT absorption image from a labelled inverse",
+        "category": "analysis",
+        "atom_type": "dot_absorption_reconstruction",
+        "operation": "dot_absorption_reconstruction",
+        "description": "Map natural-log OD rows by channel name. Output absorption change per mm at covered brain locations.",
+        "default_config": {
+          "channel_names": null,
+          "alignment_id": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "channel_names": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          },
+          "alignment_id": {
+            "type": "text",
+            "control": "text",
+            "description": "For arrays, supply the same unique recording and retained-sample ID on both branches."
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "channel_names": null,
+            "alignment_id": null
+          },
+          "parameter_status": {
+            "channel_names": "candidate",
+            "alignment_id": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_dot_absorption_reconstruction",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "OpticalDensityData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "inverse",
+            "direction": "in",
+            "schema": "SpatialInverse",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "AbsorptionImage",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_dot_absorption_reconstruction"
+        ],
+        "reference": "EQ_HarmeningDOT_dot_absorption_reconstruction",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "fa38edd4a3cef67d3206ff9fa87ee325782e0de93f6616e828405b2ae36baa39",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "channel_names": null,
+        "alignment_id": null
+      },
+      "parameter_sources": {
+        "channel_names": "flow_config",
+        "alignment_id": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_dot_absorption_reconstruction"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "inverse850"
+      ]
+    },
+    {
+      "atom_id": "mix",
+      "atom_type": "dot_spectral_unmixing",
+      "template_id": "atom_dot_spectral_unmixing",
+      "operation": "dot_spectral_unmixing",
+      "description": "Project spectral conversion on common locations. Provide Napierian extinction rows in inverse mm per molar, HbO then HbR.",
+      "reference": "EQ_HarmeningDOT_dot_spectral_unmixing",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_dot_spectral_unmixing",
+        "name": "Two-wavelength cortical HbO and HbR",
+        "category": "analysis",
+        "atom_type": "dot_spectral_unmixing",
+        "operation": "dot_spectral_unmixing",
+        "description": "Project spectral conversion on common locations. Provide Napierian extinction rows in inverse mm per molar, HbO then HbR.",
+        "default_config": {
+          "wavelengths_nm": null,
+          "extinction_per_mm_molar": null
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "wavelengths_nm": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          },
+          "extinction_per_mm_molar": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_HarmeningDOT",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "wavelengths_nm": null,
+            "extinction_per_mm_molar": null
+          },
+          "parameter_status": {
+            "wavelengths_nm": "candidate",
+            "extinction_per_mm_molar": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_dot_spectral_unmixing",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "AbsorptionImage",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "second_image",
+            "direction": "in",
+            "schema": "AbsorptionImage",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "output_data",
+            "direction": "out",
+            "schema": "CorticalConcentrations",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_HarmeningDOT_dot_spectral_unmixing"
+        ],
+        "reference": "EQ_HarmeningDOT_dot_spectral_unmixing",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "1f67593e4fb514919d95506ccd0c78699ca33ff2188bea24b341f6e49996e45c",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "wavelengths_nm": [
+          760,
+          850
+        ],
+        "extinction_per_mm_molar": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "parameter_sources": {
+        "wavelengths_nm": "flow_config",
+        "extinction_per_mm_molar": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_HarmeningDOT_dot_spectral_unmixing"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "image760",
+        "image850"
+      ]
+    },
+    {
+      "atom_id": "parcels",
+      "atom_type": "cortical_parcellation",
+      "template_id": "atom_cortical_parcellation",
+      "operation": "cortical_parcellation",
+      "description": "Pool covered locations in atlas order, reporting unobserved parcels separately. Sensitivity weighting is an optional project extension.",
+      "reference": "EQ_FischerParcel_cortical_parcellation",
+      "tags": [
+        "literature_derived",
+        "methodatom_library",
+        "analysis",
+        "dot",
+        "research"
+      ],
+      "template_snapshot": {
+        "template_id": "atom_cortical_parcellation",
+        "name": "Cortical parcel time series",
+        "category": "analysis",
+        "atom_type": "cortical_parcellation",
+        "operation": "cortical_parcellation",
+        "description": "Pool covered locations in atlas order, reporting unobserved parcels separately. Sensitivity weighting is an optional project extension.",
+        "default_config": {
+          "chromophore": null,
+          "parcel_labels": null,
+          "weighting": null
+        },
+        "parameter_options": {
+          "chromophore": [
+            "hbo",
+            "hbr"
+          ],
+          "weighting": [
+            "uniform",
+            "sensitivity"
+          ]
+        },
+        "parameter_specs": {
+          "chromophore": {
+            "type": "text",
+            "control": "select"
+          },
+          "parcel_labels": {
+            "type": "text",
+            "control": "text",
+            "description": "JSON array, object or project file reference with array_file and sha256"
+          },
+          "weighting": {
+            "type": "text",
+            "control": "select"
+          }
+        },
+        "default_readiness_status": "needs_attention",
+        "default_execution_scope": "run",
+        "metadata": {
+          "review_required": "true",
+          "source_study_id": "STU_FischerParcel",
+          "confidence": "medium",
+          "target_flow_slot": "source_imaging_slot",
+          "parameter_candidates": {
+            "chromophore": null,
+            "parcel_labels": null,
+            "weighting": null
+          },
+          "parameter_status": {
+            "chromophore": "candidate",
+            "parcel_labels": "candidate",
+            "weighting": "candidate"
+          },
+          "missing_for_execution": "",
+          "scenario": "dot",
+          "source_atom_id": "ATOM_cortical_parcellation",
+          "execution_readiness": "needs_attention",
+          "evidence_conditions": {
+            "evidence_use": "method_atom",
+            "method_readiness": "needs_attention"
+          }
+        },
+        "ports": [
+          {
+            "name": "input_data",
+            "direction": "in",
+            "schema": "CorticalConcentrations",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "haemoglobin",
+            "direction": "out",
+            "schema": "HaemoglobinData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "evidence_derived",
+        "evidence_refs": [
+          "EQ_FischerParcel_cortical_parcellation"
+        ],
+        "reference": "EQ_FischerParcel_cortical_parcellation",
+        "tags": [
+          "literature_derived",
+          "methodatom_library",
+          "analysis",
+          "dot",
+          "research"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "6c0f08d7c0a450f870cd69ddf71f3f0eb156537879ce207536c43930927088ec",
+      "origin": "evidence_derived",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "chromophore": "hbo",
+        "parcel_labels": [
+          "a",
+          "b",
+          "c"
+        ],
+        "weighting": "uniform"
+      },
+      "parameter_sources": {
+        "chromophore": "flow_config",
+        "parcel_labels": "flow_config",
+        "weighting": "flow_config"
+      },
+      "evidence_refs": [
+        "EQ_FischerParcel_cortical_parcellation"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "mix"
+      ]
+    },
+    {
+      "atom_id": "fc",
+      "atom_type": "resting_connectivity",
+      "template_id": "connectivity_analysis",
+      "operation": "pearson",
+      "description": "Compute functional connectivity between channels/ROIs (Pearson correlation)",
+      "reference": "MNE-NIRS; resting-state FC common in 29/45 hyperscanning studies",
+      "tags": [
+        "analysis",
+        "connectivity",
+        "resting_state",
+        "pearson"
+      ],
+      "template_snapshot": {
+        "template_id": "connectivity_analysis",
+        "name": "Functional Connectivity Analysis",
+        "category": "analysis",
+        "atom_type": "resting_connectivity",
+        "operation": "pearson",
+        "description": "Compute functional connectivity between channels/ROIs (Pearson correlation)",
+        "default_config": {
+          "method": "pearson"
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "method": {
+            "type": "text",
+            "control": "text"
+          }
+        },
+        "metadata": {},
+        "ports": [
+          {
+            "name": "haemoglobin",
+            "direction": "in",
+            "schema": "HaemoglobinData",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "connectivity_matrix",
+            "direction": "out",
+            "schema": "ConnectivityMatrix",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "builtin",
+        "evidence_refs": [
+          "ana-fc-pearson"
+        ],
+        "reference": "MNE-NIRS; resting-state FC common in 29/45 hyperscanning studies",
+        "tags": [
+          "analysis",
+          "connectivity",
+          "resting_state",
+          "pearson"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "c2515aa585505ec831cb630646755a11d5b5faf59288302875c42f63989f3963",
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "method": "pearson"
+      },
+      "parameter_sources": {
+        "method": "flow_config"
+      },
+      "evidence_refs": [
+        "ana-fc-pearson"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "parcels"
+      ]
+    },
+    {
+      "atom_id": "network",
+      "atom_type": "resting_connectivity",
+      "template_id": "graph_theory",
+      "operation": "graph_theory",
+      "description": "Report degree, clustering and density after absolute-weight thresholding",
+      "reference": "NetworkX; BCT; 2/16 rsfNIRS studies",
+      "tags": [
+        "analysis",
+        "connectivity",
+        "graph_theory"
+      ],
+      "template_snapshot": {
+        "template_id": "graph_theory",
+        "name": "Graph Theory Analysis",
+        "category": "analysis",
+        "atom_type": "resting_connectivity",
+        "operation": "graph_theory",
+        "description": "Report degree, clustering and density after absolute-weight thresholding",
+        "default_config": {
+          "threshold": 0.15
+        },
+        "parameter_options": {},
+        "parameter_specs": {
+          "threshold": {
+            "type": "number",
+            "control": "number"
+          }
+        },
+        "metadata": {},
+        "ports": [
+          {
+            "name": "connectivity_matrix",
+            "direction": "in",
+            "schema": "ConnectivityMatrix",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          },
+          {
+            "name": "graph_metrics",
+            "direction": "out",
+            "schema": "GraphMetrics",
+            "required": true,
+            "contract": {
+              "allowed_statuses": [],
+              "blocked_statuses": [],
+              "required_config_keys": [],
+              "required_metadata_keys": []
+            }
+          }
+        ],
+        "origin": "builtin",
+        "evidence_refs": [
+          "ana-graph-theory"
+        ],
+        "reference": "NetworkX; BCT; 2/16 rsfNIRS studies",
+        "tags": [
+          "analysis",
+          "connectivity",
+          "graph_theory"
+        ],
+        "required_capabilities": [],
+        "dependency_optional": false,
+        "implementation_status": "managed"
+      },
+      "template_definition_sha256": "5e876e29f3f1abd1cf02d6386b1bc111b92842c6c9f42bb4c91355838277eef5",
+      "origin": "builtin",
+      "execution_trust_level": "builtin_managed",
+      "security_status": "trusted",
+      "capability_manifest": null,
+      "category": "analysis",
+      "execution_scope": "run",
+      "adapter_id": null,
+      "backend_id": null,
+      "backend_operation": null,
+      "backend_version_spec": null,
+      "dependency_profile_id": null,
+      "required_capabilities": [],
+      "dependency_optional": false,
+      "parameters": {
+        "threshold": 0
+      },
+      "parameter_sources": {
+        "threshold": "flow_config"
+      },
+      "evidence_refs": [
+        "ana-graph-theory"
+      ],
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "dependencies": [
+        "fc"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge0",
+      "source": "model760",
+      "target": "coverage760",
+      "source_handle": "output_data",
+      "target_handle": "input_data"
+    },
+    {
+      "id": "edge1",
+      "source": "coverage760",
+      "target": "inverse760",
+      "source_handle": "output_data",
+      "target_handle": "input_data"
+    },
+    {
+      "id": "edge2",
+      "source": "inverse760",
+      "target": "image760",
+      "source_handle": "output_data",
+      "target_handle": "inverse"
+    },
+    {
+      "id": "edge3",
+      "source": "model850",
+      "target": "coverage850",
+      "source_handle": "output_data",
+      "target_handle": "input_data"
+    },
+    {
+      "id": "edge4",
+      "source": "coverage850",
+      "target": "inverse850",
+      "source_handle": "output_data",
+      "target_handle": "input_data"
+    },
+    {
+      "id": "edge5",
+      "source": "inverse850",
+      "target": "image850",
+      "source_handle": "output_data",
+      "target_handle": "inverse"
+    },
+    {
+      "id": "edge6",
+      "source": "image760",
+      "target": "mix",
+      "source_handle": "output_data",
+      "target_handle": "input_data"
+    },
+    {
+      "id": "edge7",
+      "source": "image850",
+      "target": "mix",
+      "source_handle": "output_data",
+      "target_handle": "second_image"
+    },
+    {
+      "id": "edge8",
+      "source": "mix",
+      "target": "parcels",
+      "source_handle": "output_data",
+      "target_handle": "input_data"
+    },
+    {
+      "id": "edge9",
+      "source": "parcels",
+      "target": "fc",
+      "source_handle": "haemoglobin",
+      "target_handle": "haemoglobin"
+    },
+    {
+      "id": "edge10",
+      "source": "fc",
+      "target": "network",
+      "source_handle": "connectivity_matrix",
+      "target_handle": "connectivity_matrix"
+    }
+  ],
+  "execution_layers": [
+    [
+      "model760",
+      "model850"
+    ],
+    [
+      "coverage760",
+      "coverage850"
+    ],
+    [
+      "inverse760",
+      "inverse850"
+    ],
+    [
+      "image760",
+      "image850"
+    ],
+    [
+      "mix"
+    ],
+    [
+      "parcels"
+    ],
+    [
+      "fc"
+    ],
+    [
+      "network"
+    ]
+  ]
+}

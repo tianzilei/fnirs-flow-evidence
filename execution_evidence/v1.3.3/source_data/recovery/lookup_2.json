@@ -1,0 +1,21 @@
+{
+  "result": {
+    "mode": "lookup",
+    "trial": 2,
+    "project": "711c0902d982",
+    "plan_id": "40373dcc278cd934c3e577168b4062e40ab82982134ad484d80b65f966609f9c",
+    "completed": true,
+    "dropped": 1,
+    "preview": "attempt-20261213T072454788671-cd02e295",
+    "formal": "attempt-20261213T072457056304-7ce46e2b",
+    "tables": 6,
+    "archive_sha": "ad50dd1c3f368c7fcd8ff38feca44488cce1cad9acec4e4aff3a15407938142a"
+  },
+  "dropped": [
+    {
+      "method": "POST",
+      "route": "/confirmation",
+      "status": 200
+    }
+  ]
+}
